@@ -1,6 +1,6 @@
 # Re;HoloCure
 
-An unofficial Android (arm64) port of the Windows version of **HoloCure**, made by recompilation.
+An unofficial Android (arm64) port of the Windows version of **HoloCure**, made by recompilation. **Beta** version - not fully tested.
 
 The APK contains **no game data**. On first launch you give it your own copy of the game (Windows build: **5/7/2025**), and it unpacks the files into app storage.
 
