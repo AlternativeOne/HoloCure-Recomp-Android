@@ -1,0 +1,7 @@
+build 5/7/2025
+holocure.exe HoloCure.exe 94892032 8c9eb4c6042dfbe2e136fc9f96e3fcaddf9bdcf7cc6b59327ee9ac24fe315b36 required
+game.droid data.win 23029436 0e40d7d70d835ff9786500c0d345da481fdac34aee6efd95142108ccc6d876c3 required
+audiogroup1.dat audiogroup1.dat 178161208 63c03862e54c0ee7d5708558b6c34e3a0448c572f825346ba182f9021e1d66ce required
+audiogroup2.dat audiogroup2.dat 53063286 cc3fd6c56130fc0683cab705c714e6ee6388982a5d3016433bb3dd877203b2bf required
+controllertypes.csv controllertypes.csv 10948 - optional
+controllerblacklist.csv controllerblacklist.csv 2333 - optional

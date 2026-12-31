@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ draws its own launch splash from these -->
+    <style name="LauncherTheme" parent="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/launcher_bg</item>
+        <item name="android:windowSplashScreenBackground">#56BDF5</item>
+    </style>
+</resources>

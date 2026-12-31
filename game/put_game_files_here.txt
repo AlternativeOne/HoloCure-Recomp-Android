@@ -1,0 +1,9 @@
+Put these files from the HoloCure Windows zip (itch.io, build 5/7/2025) here:
+
+HoloCure.exe
+data.win
+audiogroup1.dat
+audiogroup2.dat
+controllertypes.csv
+controllerblacklist.csv
+CHANGELOG.txt

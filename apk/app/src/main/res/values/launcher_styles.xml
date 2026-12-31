@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LauncherActivity: blue window background, so nothing flashes white while it opens -->
+    <style name="LauncherTheme" parent="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/launcher_bg</item>
+    </style>
+</resources>

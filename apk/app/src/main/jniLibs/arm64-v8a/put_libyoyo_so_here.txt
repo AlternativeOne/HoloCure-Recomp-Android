@@ -1,0 +1,1 @@
+libyoyo.so goes here. You do not need to supply it: ./build.sh creates it.

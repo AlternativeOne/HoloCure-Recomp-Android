@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:layout_width="fill_parent"
+  android:layout_height="fill_parent">
+
+  <com.holocure.recomp.DemoGLSurfaceView
+    android:id="@+id/demogl"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"/>
+
+  
+  
+  
+  <RelativeLayout
+    android:id="@+id/controls_layout"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:visibility="visible">
+    <com.holocure.recomp.JoystickView
+      android:id="@+id/left_joystick"
+      android:layout_width="400px"
+      android:layout_height="400px"
+      android:layout_alignParentLeft="true"
+      android:layout_alignParentBottom="true"
+      android:layout_marginStart="35dp"
+      android:layout_marginBottom="25dp" />
+      
+      <com.holocure.recomp.DPadView
+      android:id="@+id/dpad"
+      android:layout_width="300px"
+      android:layout_height="300px"
+      android:layout_above="@id/left_joystick"
+      android:layout_alignLeft="@id/left_joystick"
+      android:layout_marginLeft="-30px"
+      android:layout_marginBottom="45px" />
+
+      <com.holocure.recomp.JoystickView
+      android:id="@+id/right_joystick"
+      android:layout_width="400px"
+      android:layout_height="400px"
+      android:layout_alignParentRight="true"
+      android:layout_alignParentBottom="true"
+      android:layout_marginEnd="105px"
+      android:layout_marginBottom="75px" />
+      <!-- ult_btn and enter_btn sit 65px off this ring (centre 305,275 from the
+           bottom-right corner, radius 200): keep that if anything moves -->
+
+      <ImageView
+        android:id="@+id/pause_btn"
+        android:layout_width="150px"
+        android:layout_height="150px"
+        android:src="@drawable/pause"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginRight="15px"
+        />
+        
+      <ImageView
+        android:id="@+id/keyboard_btn"
+        android:layout_width="100px"
+        android:layout_height="100px"
+        android:src="@drawable/keyboard"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        />
+      
+      <ImageView
+        android:id="@+id/ult_btn"
+        android:layout_width="100px"
+        android:layout_height="100px"
+        android:src="@drawable/ult"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="515px"
+        android:layout_marginBottom="47px"
+        />
+        
+      <ImageView
+        android:id="@+id/enter_btn"
+        android:layout_width="100px"
+        android:layout_height="100px"
+        android:src="@drawable/enter"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="96px"
+        android:layout_marginBottom="497px"
+        />
+
+  </RelativeLayout>
+
+</merge>
