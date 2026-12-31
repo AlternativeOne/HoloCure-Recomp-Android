@@ -1,0 +1,906 @@
+[
+{
+"addr": "0x143774890",
+"sites": 36353,
+"size": 38,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143774d90",
+"sites": 7498,
+"size": 184,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437605a0",
+"sites": 7130,
+"size": 775,
+"strings": [
+"argument is not a method, unable to call",
+"attempting to call invalid function with script index %d"
+],
+"best": "_Z16YYGML_CallMethodP9CInstanceS0_R8YYRValueiRKS1_PPS1_",
+"score": 1.3333333333333333,
+"runner_up": 0.3333333333333333
+},
+{
+"addr": "0x1437743a0",
+"sites": 6442,
+"size": 518,
+"strings": [
+"No error",
+"Writing reference to unmanaged object '%s' to variable '%s' in managed object '%s'.",
+"Writing to variable '%s' in managed object '%s' which is read-only. %s",
+"unable to set built in variable %s\n"
+],
+"best": "_Z24Variable_SetValue_DirectP12YYObjectBaseiiP6RValue",
+"score": 2.0,
+"runner_up": 0
+},
+{
+"addr": "0x1437745b0",
+"sites": 5659,
+"size": 224,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143774020",
+"sites": 3165,
+"size": 204,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143773540",
+"sites": 1827,
+"size": 46,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437952b0",
+"sites": 1103,
+"size": 24,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787a40",
+"sites": 1039,
+"size": 63,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6980",
+"sites": 973,
+"size": 116,
+"strings": [
+"Unable to render sprite %d\n"
+],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6960",
+"sites": 800,
+"size": 5,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143795260",
+"sites": 764,
+"size": 66,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143766150",
+"sites": 726,
+"size": 7,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6a00",
+"sites": 704,
+"size": 66,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143762290",
+"sites": 679,
+"size": 644,
+"strings": [
+"D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Code\\Code_Main.cpp",
+"Unable to write to immutable array"
+],
+"best": "_Z17ARRAY_LVAL_RValueP8YYRValuei",
+"score": 0.5,
+"runner_up": 0.5
+},
+{
+"addr": "0x143787840",
+"sites": 663,
+"size": 117,
+"strings": [
+"array_get :: Index [%d] out of range [%d]"
+],
+"best": "_Z10F_ArrayGetR6RValueP9CInstanceS2_iPS_",
+"score": 0.5,
+"runner_up": 0.5
+},
+{
+"addr": "0x1437b6950",
+"sites": 582,
+"size": 5,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c1a30",
+"sites": 508,
+"size": 604,
+"strings": [
+"Data structure with index does not exist.",
+"Grid %d, index out of bounds writing [%d,%d] - size is [%d,%d]\n"
+],
+"best": "_Z21F_DsListSize_Internali",
+"score": 0.07692307692307693,
+"runner_up": 0.07692307692307693
+},
+{
+"addr": "0x143787f00",
+"sites": 493,
+"size": 39,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143791c10",
+"sites": 468,
+"size": 165,
+"strings": [
+"Attempt to dispatch event on non-instance object"
+],
+"best": "_Z21YYGML_event_inheritedP9CInstanceS0_",
+"score": 0.2,
+"runner_up": 0.2
+},
+{
+"addr": "0x143b44038",
+"sites": 381,
+"size": 23,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143b43c20",
+"sites": 381,
+"size": 103,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143b43bc0",
+"sites": 381,
+"size": 96,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787bd0",
+"sites": 344,
+"size": 43,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787830",
+"sites": 332,
+"size": 8,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143760be0",
+"sites": 320,
+"size": 872,
+"strings": [
+"D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Code\\VM_Exec.cpp",
+"invalid with reference"
+],
+"best": "_Z9DoPushEnvjPhPKhP6VMExec",
+"score": 0.5,
+"runner_up": 0.5
+},
+{
+"addr": "0x1437608b0",
+"sites": 320,
+"size": 77,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437612c0",
+"sites": 306,
+"size": 33,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c18c0",
+"sites": 255,
+"size": 363,
+"strings": [
+"Data structure with index does not exist.",
+"Grid %d, index out of bounds reading [%d,%d] - size is [%d,%d]\n"
+],
+"best": "_Z21F_DsListSize_Internali",
+"score": 0.07692307692307693,
+"runner_up": 0.07692307692307693
+},
+{
+"addr": "0x143795230",
+"sites": 240,
+"size": 48,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437a0080",
+"sites": 227,
+"size": 113,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787d10",
+"sites": 204,
+"size": 43,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143b60270",
+"sites": 201,
+"size": 724,
+"strings": [
+"fmod"
+],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143791fe0",
+"sites": 198,
+"size": 221,
+"strings": [
+"illegal to use internal names (names that start with @@)",
+"variable_struct_set: illegal to use empty names"
+],
+"best": "_Z25YYGML_variable_struct_setP9CInstanceS0_R8YYRValueRKS1_S4_",
+"score": 0.3333333333333333,
+"runner_up": 0.3333333333333333
+},
+{
+"addr": "0x143787b50",
+"sites": 164,
+"size": 127,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787ad0",
+"sites": 163,
+"size": 120,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b8a30",
+"sites": 152,
+"size": 338,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143791eb0",
+"sites": 134,
+"size": 294,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787e50",
+"sites": 134,
+"size": 163,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b89a0",
+"sites": 108,
+"size": 136,
+"strings": [
+"Illegal shader handle"
+],
+"best": "_Z16YYGML_shader_seti",
+"score": 0.2,
+"runner_up": 0.2
+},
+{
+"addr": "0x1437b8950",
+"sites": 104,
+"size": 74,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437a66b0",
+"sites": 100,
+"size": 73,
+"strings": [
+"Illegal Buffer Index %d"
+],
+"best": "_Z21F_BUFFER_Load_PartialR6RValueP9CInstanceS2_iPS_",
+"score": 0.037037037037037035,
+"runner_up": 0.037037037037037035
+},
+{
+"addr": "0x143787a00",
+"sites": 87,
+"size": 12,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x14379fe40",
+"sites": 84,
+"size": 92,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143791ce0",
+"sites": 78,
+"size": 15,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437602a0",
+"sites": 69,
+"size": 459,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437878c0",
+"sites": 49,
+"size": 117,
+"strings": [
+"array_set :: argument 0 is not an array",
+"array_set :: takes 3 arguments",
+"array_set :: variable Index [%d] out of range [%d]"
+],
+"best": "_Z10F_ArraySetR6RValueP9CInstanceS2_iPS_",
+"score": 1.5,
+"runner_up": 1.5
+},
+{
+"addr": "0x143787f80",
+"sites": 38,
+"size": 56,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c1c90",
+"sites": 37,
+"size": 176,
+"strings": [
+"Data structure with index %d, does not exist",
+"DsMutex"
+],
+"best": "_Z16YYGML_ds_map_addiRK8YYRValueS1_",
+"score": 1.024390243902439,
+"runner_up": 0.024390243902439025
+},
+{
+"addr": "0x1437a0100",
+"sites": 37,
+"size": 63,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787a80",
+"sites": 37,
+"size": 72,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6ca0",
+"sites": 35,
+"size": 19,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c6f30",
+"sites": 33,
+"size": 26,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437a1b50",
+"sites": 33,
+"size": 10,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143773ff0",
+"sites": 31,
+"size": 38,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c5980",
+"sites": 30,
+"size": 56,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6880",
+"sites": 24,
+"size": 4,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6870",
+"sites": 24,
+"size": 8,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6860",
+"sites": 24,
+"size": 8,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c5a50",
+"sites": 23,
+"size": 46,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6890",
+"sites": 21,
+"size": 184,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787a10",
+"sites": 20,
+"size": 5,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143b49410",
+"sites": 19,
+"size": 1653,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143765f30",
+"sites": 19,
+"size": 24,
+"strings": [
+"D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Code\\Code_Main.cpp"
+],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c57f0",
+"sites": 18,
+"size": 56,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c5730",
+"sites": 17,
+"size": 46,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c54d0",
+"sites": 17,
+"size": 30,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c58c0",
+"sites": 16,
+"size": 46,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c51c0",
+"sites": 15,
+"size": 44,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437a0010",
+"sites": 13,
+"size": 102,
+"strings": [
+"No error",
+"Unable to change managed object: %s"
+],
+"best": "_Z16F_InstanceChangeR6RValueP9CInstanceS2_iPS_",
+"score": 0.5,
+"runner_up": 0.5
+},
+{
+"addr": "0x1437b8b90",
+"sites": 12,
+"size": 237,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c1790",
+"sites": 11,
+"size": 301,
+"strings": [
+"D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Function\\Function_Data_Structures.cpp",
+"ds_grid_create :: invalid ds_grid size (%d, %d)"
+],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6b00",
+"sites": 11,
+"size": 227,
+"strings": [
+"Unable to render sprite %d\n"
+],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787f30",
+"sites": 10,
+"size": 78,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143774690",
+"sites": 10,
+"size": 509,
+"strings": [
+"(null)",
+"Unable to find any instance for object index '%d' name '%s'"
+],
+"best": "_Z17Variable_SetValueiiiP6RValue",
+"score": 0.6666666666666666,
+"runner_up": 0.6666666666666666
+},
+{
+"addr": "0x1437c56d0",
+"sites": 9,
+"size": 90,
+"strings": [
+"Illegal vertex buffer specified.",
+"Must finish writing vertex before end."
+],
+"best": "_Z16YYGML_vertex_endi",
+"score": 1.0,
+"runner_up": 1.0
+},
+{
+"addr": "0x1437c5570",
+"sites": 8,
+"size": 128,
+"strings": [
+"Illegal vertex buffer specified",
+"Illegal vertex format specified"
+],
+"best": "_Z20F_Vertex_Begin_debugR6RValueP9CInstanceS2_iPS_",
+"score": 1.0,
+"runner_up": 1.0
+},
+{
+"addr": "0x1437b6970",
+"sites": 8,
+"size": 5,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437a0140",
+"sites": 7,
+"size": 11,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787a20",
+"sites": 7,
+"size": 17,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437c55f0",
+"sites": 6,
+"size": 42,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143791cd0",
+"sites": 6,
+"size": 11,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b8910",
+"sites": 5,
+"size": 55,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6bf0",
+"sites": 5,
+"size": 14,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437b6c00",
+"sites": 4,
+"size": 158,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for skeleton based sprites",
+"sprite_get_texture: not supported for vector sprites"
+],
+"best": "_Z18F_SpriteGetTextureR6RValueP9CInstanceS2_iPS_",
+"score": 2.5,
+"runner_up": 0.5
+},
+{
+"addr": "0x143b49c50",
+"sites": 3,
+"size": 160,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143791cc0",
+"sites": 3,
+"size": 5,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437877f0",
+"sites": 3,
+"size": 56,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143756ee0",
+"sites": 3,
+"size": 73,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x14379fdb0",
+"sites": 2,
+"size": 117,
+"strings": [
+"###game_end###%d\n"
+],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x1437cdd50",
+"sites": 1,
+"size": 161,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x14379fe30",
+"sites": 1,
+"size": 5,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+},
+{
+"addr": "0x143787940",
+"sites": 1,
+"size": 34,
+"strings": [],
+"best": null,
+"score": 0,
+"runner_up": 0
+}
+]

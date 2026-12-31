@@ -1,0 +1,67 @@
+[
+ {
+  "addr": "0x1402f7910",
+  "sites": 280095,
+  "name": "FREE_RValue__Pre(RValue*)"
+ },
+ {
+  "addr": "0x1402f7ab0",
+  "sites": 230674,
+  "name": "RValue::operator=(RValue const&)"
+ },
+ {
+  "addr": "0x1402f7890",
+  "sites": 107549,
+  "name": "RValue::RValue(RValue const&)"
+ },
+ {
+  "addr": "0x1402f79f0",
+  "sites": 48268,
+  "name": "FREE_RValue_guard(RValue*)"
+ },
+ {
+  "addr": "0x143772840",
+  "sites": 10138,
+  "name": "YYCompareVal(RValue const&, RValue const&, double, bool)"
+ },
+ {
+  "addr": "0x1437625c0",
+  "sites": 9342,
+  "name": "BOOL_RValue(RValue const*)"
+ },
+ {
+  "addr": "0x1437605a0",
+  "sites": 7128,
+  "name": "YYGML_CallMethod(CInstance*, CInstance*, YYRValue&, int, YYRValue const&, YYRValue**)"
+ },
+ {
+  "addr": "0x1437645a0",
+  "sites": 6788,
+  "name": "REAL_RValue_Ex(RValue const*)"
+ },
+ {
+  "addr": "0x143763c70",
+  "sites": 2986,
+  "name": "INT32_RValue(RValue const*)"
+ },
+ {
+  "addr": "0x140317a40",
+  "sites": 2741,
+  "name": "SequenceColorTrackKey_prop_SetColor(CInstance*, CInstance*, RValue&, int, RValue**)"
+ },
+ {
+  "addr": "0x143763df0",
+  "sites": 394,
+  "name": "INT64_RValue(RValue const*)"
+ },
+ {
+  "addr": "0x1437c1c90",
+  "sites": 37,
+  "name": "YYGML_ds_map_add(int, YYRValue const&, YYRValue const&)"
+ },
+ {
+  "addr": "0x1437b6c00",
+  "sites": 4,
+  "name": "F_SpriteGetTexture(RValue&, CInstance*, CInstance*, int, RValue*)"
+ }
+]

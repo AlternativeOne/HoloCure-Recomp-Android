@@ -1,0 +1,706 @@
+[
+ {
+  "addr": "0x143760470",
+  "sites": 42145,
+  "conf": "high",
+  "sem": "GML script-call trampoline. Signature (Win64): f(CInstance* self /*rcx*/, CInstance* other /*rdx*/, RValue* result /*r8*/, int argc /*r9d*/, int script_index /*arg5 @rbp+0x60*/, RValue** args /*arg6 @rbp+0x68*/) -> returns result in rax. Steps: (1) entry = *(char**)0x1459a4a10 + script_index*24 -- a table of 24-byte descriptors; (2) alloca(argc*16) via __chkstk at 0x143b444b0, giving a flat RValue[] on the stack; (3) for i<argc copy 16 bytes from *args[i] into flat[i] (movups) -- flattens RValue** into the RValue* the callee ABI wants; (4) if result->kind is refcounted ((1<<(kind&0x1f)) & 0x46) call FREE_RValue__Pre(result) at 0x1402f7910; (5) result->value=0, result->flags=0, result->kind=5 (VALUE_UNDEFINED); (6) save global 0x145781968, set it to entry (current-script context); (7) call through entry+0x8 with (result, self, other, argc, flatargs); (8) restore global 0x145781968; (9) return result.",
+  "bindable": true,
+  "src": "results_1.json"
+ },
+ {
+  "addr": "0x1437609e0",
+  "sites": 10561,
+  "conf": "high",
+  "sem": "void* LookupByID(int id). For id>=0x186a0 (100000, GameMaker instance-ID base) indexes a robin-hood hash table at global 0x145781990 keyed on (id-100000); hash via 0x14385a1e0, bucket array at [tbl+0x10], 16-byte entries {ptr@0, key@8, hash@0xc}, capacity mask at [tbl+8]. Returns entry[0] on hit; on miss falls back to 0x1438777a0 then a linked-list walk comparing [node+0x88]==id returning [node+0xb0].",
+  "bindable": false,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x1437612b0",
+  "sites": 10284,
+  "conf": "high",
+  "sem": "Field setter: *(uint64*)(rcx+0x20) = rdx. Two instructions, no side effects.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x1402f8180",
+  "sites": 9320,
+  "conf": "high",
+  "sem": "RValue default-construct. dst=rcx. Sets kind(+0xc)=0xffffff (VALUE_UNSET) and value(+0)=0; returns dst in rax.",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f7a90",
+  "sites": 8507,
+  "conf": "high",
+  "sem": "RValue* f(RValue* dest /*rcx*/, X /*rdx*/, Y /*r8*/): calls 0x143761370 then returns dest unchanged in rax.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143b43d30",
+  "sites": 8280,
+  "conf": "high",
+  "sem": "void ehvec_dtor_iter(void* base /*rcx*/, size_t elemsize /*rdx*/, size_t count /*r8*/, void(*dtor)(void*) /*r9*/): walk the array backwards from base+elemsize*count, calling dtor on each element pointer via the CFG dispatch thunk at [0x14419cb70]. Sets an EH unwind state byte before/after.",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x140307990",
+  "sites": 8270,
+  "conf": "high",
+  "sem": "RValue* ARRAY_RVAL(RValue* arr /*rcx*/, int index /*edx*/): if kind(arr)==VALUE_ARRAY(2) and [arr]!=NULL and 0<=index<[ref+0x24] (length), return [ref+0x8] + index*16 (element address). Otherwise branches to error/fallback paths.",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x143774d90",
+  "sites": 7498,
+  "conf": "medium",
+  "sem": "Resolve an RValue receiver to an instance, then delegate. Jump table on kind&0xffffff: kind==6 (OBJECT) -> rcx=v->value, tail-call 0x1437743a0(obj,edx,r8d,r9); every other kind -> ecx=INT32_RValue(v), tail-call 0x143774e50(id,edx,r8d,r9).",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x143761370",
+  "sites": 7384,
+  "conf": "high",
+  "sem": "Construct a YYObjectBase (224 bytes) into dest as kind VALUE_OBJECT(6); optional 3rd arg stored at obj+0xb0 with obj+0xbc=6; 2nd arg stored at obj+0x98; sets obj+0xc0 and may OR 4 into obj+0x60.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143760080",
+  "sites": 6580,
+  "conf": "high",
+  "sem": "Variadic diagnostic/error reporter: YYError-style. Spills rcx/rdx/r8/r9 to shadow space (varargs), 0x450 stack buffer for formatting, stack cookie, gated on global byte 0x14577b693, sets sticky flag 0x1459a4962=1.",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x1437743a0",
+  "sites": 6433,
+  "conf": "high",
+  "sem": "bool managed-object write barrier(YYObjectBase* obj /*rcx*/, int varindex /*edx*/, int /*r8d*/, RValue* val /*r9*/): gated on global byte [0x145781c1c]; when the object is managed ([obj+0x7c]==1) and flagged ([obj+0x90][0x80]&0x80), validates the write and reports a diagnostic, else falls through to a range check on varindex.",
+  "bindable": false,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x1437745b0",
+  "sites": 5653,
+  "conf": "medium",
+  "sem": "Same receiver-resolution family as 0x143774d90, additionally honouring GML special instance ids. kind==6 -> tail-call 0x143773750(obj,...). Otherwise id=INT32_RValue(v); id==-1 selects stack arg 5 (self), id==-2 selects stack arg 6 (other); instance id then read from inst+0xbc; calls 0x143760900(id,edx,r8d,r9).",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f7880",
+  "sites": 4957,
+  "conf": "high",
+  "sem": "Vtable thunk: mov rax,[rcx]; jmp [rax+0x10]. Tail-dispatch through receiver vtable slot +0x10.",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x14030ba20",
+  "sites": 4807,
+  "conf": "high",
+  "sem": "Copy-initialise RValue: dest(rcx) kind/flags := src(rdx) kind/flags; if kind refcounted (mask 0x46) call RValue copy-ctor 0x1402f7890 else raw 8-byte value copy; then call 0x14030b950(dest, r8d). Returns dest in rax.",
+  "bindable": false,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x1402fa260",
+  "sites": 4791,
+  "conf": "high",
+  "sem": "RValue* MakeTaggedHandle(RValue* dst /*rcx*/, uint32 packed /*edx*/): dst->kind=0xf; tag = ((packed>>24)&0xff)==0x0e ? 0x4000001 : (1<<24); dst->value = ((uint64)tag<<32) | (packed & 0xffffff). Returns dst.",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x1402fa550",
+  "sites": 4119,
+  "conf": "medium",
+  "sem": "RValue* f(RValue* dest, RValue const* src, X extra): copies src kind+flags into dest; if kind refcounted calls copy-ctor 0x1402f7890 else copies raw value; then applies 0x1402fa400(dest, extra); returns dest. 0x1402fa400 carries 'unable to add a number to string' so the op is arithmetic add/concat.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x1402fa400",
+  "sites": 3577,
+  "conf": "high",
+  "sem": "RValue in-place ADDITION: rcx += rdx. Kind dispatch on (kind&0xffffff): 0=REAL addsd, 1=STRING concat path, 7=INT32, 10=INT64 (cvtsi2sd then addsd, result kind forced to 0=REAL), 13=BOOL. Unsupported combos call error reporter 0x1402fa840. Returns rcx in rax.",
+  "bindable": false,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x140305b70",
+  "sites": 3502,
+  "conf": "medium",
+  "sem": "Dispatch on dest->kind & 0xffffff across REAL(0)/STRING(1)/INT32(7)/INT64(10)/PTR(3); default path calls 0x1402fa840(typeNameString, dest, arg2) i.e. a type-error report. Returns rcx.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x1402fa2a0",
+  "sites": 3431,
+  "conf": "high",
+  "sem": "RValue* SET_RValue_Real_FromInt(RValue* dst /*rcx*/, int32 v /*edx*/): if kind(dst) is refcounted ((1<<kind)&0x46) call FREE_RValue__Pre(dst); then dst->value = (double)v (cvtdq2pd), dst->kind = VALUE_REAL(0). Returns dst.",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x140317a40",
+  "sites": 2741,
+  "conf": "high",
+  "sem": "String-to-numeric coercion guard. If dst kind <= 13 AND bit(dst kind) set in mask 0x2481 (= REAL|INT32|INT64|BOOL) AND src kind == VALUE_STRING, call 0x143765f50(dst). Returns dst in rax.",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402fa350",
+  "sites": 2298,
+  "conf": "high",
+  "sem": "Tail-jump thunk to 0x143763c70 == INT32_RValue(RValue const*). Identical semantics.",
+  "bindable": true,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x140317c40",
+  "sites": 1876,
+  "conf": "medium",
+  "sem": "RValue copy variant taking an extra int arg (r8d). Copies kind(+0xc) and flags(+0x8) from src(rdx) to dst(rcx), then branches on the refcounted-kind mask 0x46 for the reference-taking path.",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x143773540",
+  "sites": 1827,
+  "conf": "high",
+  "sem": "bool DispatchIndexed(rcx, int index /*edx*/, r8d, RValue* out /*r9*/): sets out->kind=0xffffff (VALUE_UNSET); if (unsigned)index > 0x270f (9999) return false; else tail-jump through table at 0x145781c28 with 32-byte stride (entry[0] is the handler pointer).",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x1402fa360",
+  "sites": 1777,
+  "conf": "high",
+  "sem": "RValue* RValue_Increment(RValue* v /*rcx*/): the '++' operator. REAL: value += 1.0. STRING: value = REAL_RValue_Ex(v) + 1.0 and kind becomes REAL(0). INT32: inc the int32 in place. INT64/BOOL have their own cases. Unsupported kinds call the operator-error helper 0x1402fa840 with the literal '++'. Returns v.",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x140317620",
+  "sites": 1734,
+  "conf": "medium",
+  "sem": "RValue copy variant taking an extra int arg (r8d). Copies kind(+0xc) and flags(+0x8) from src(rdx) to dst(rcx), then branches on the refcounted-kind mask 0x46 for the reference-taking path. [alias]",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f81a0",
+  "sites": 1609,
+  "conf": "medium",
+  "sem": "RValue* (RValue* dst /*rcx*/, RValue* src /*rdx*/): copies src->kind into dst->kind and src->flags into dst->flags, then if that kind is refcounted calls RValue copy-ctor 0x1402f7890(dst,src). Returns dst. NOTE: it does NOT itself copy the 8-byte value field for non-refcounted kinds, so the caller must already have stored it.",
+  "bindable": false,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x14030b950",
+  "sites": 1525,
+  "conf": "high",
+  "sem": "RValue* RValue_AddInt(RValue* v /*rcx*/, int32 n /*edx*/): in-place add dispatching on kind&0xffffff \u2014 REAL(0): kind=0, val += (double)n; INT32(7): 32-bit add; INT64(10): += (int64)n; STRING(1)/other: calls error reporter 0x143760080 with 'unable to add a number to string'. Returns v.",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x1403078f0",
+  "sites": 1237,
+  "conf": "high",
+  "sem": "RValue construct-from-bool. dst=rcx, bool in dl. kind=0xd (VALUE_BOOL); value stored as DOUBLE via cvtdq2pd (not an integer). Returns dst in rax.",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1437952b0",
+  "sites": 1103,
+  "conf": "high",
+  "sem": "Packs a colour: global32[0x1455aff48] = (byte global[0x1455aff4c] << 24) | (ecx & 0xffffff). Sets current packed ARGB draw colour from RGB arg + global alpha.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x140317bd0",
+  "sites": 1064,
+  "conf": "medium",
+  "sem": "RValue* f(RValue* dest, RValue const* src, X extra): copies src kind+flags into dest; if kind refcounted calls copy-ctor 0x1402f7890 else copies raw value; then applies 0x1402fa400(dest, extra); returns dest. 0x1402fa400 carries 'unable to add a number to string' so the op is arithmetic add/concat. [alias]",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143787a40",
+  "sites": 1039,
+  "conf": "medium",
+  "sem": "Integer round-away-from-zero then delegate. rcx(int64) -> (double); adds +1 or -1 by sign; truncates back to int64; calls 0x143788e70; converts the int64 result to double in xmm0.",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f7ba0",
+  "sites": 1032,
+  "conf": "high",
+  "sem": "bool RValue_Equal(RValue* a /*rcx*/, RValue* b /*rdx*/): returns YYCompareVal(a, b, epsilon=[0x1455af068], false) == 0.",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x1403176d0",
+  "sites": 936,
+  "conf": "high",
+  "sem": "RValue in-place DIVISION: rcx /= rdx. Same kind-dispatch family as 0x1402fa400 but divsd. REAL path divsd xmm1,xmm0; INT64 path cvtsi2sd then divide, kind forced to REAL. PTR(3) operands jump to error path.",
+  "bindable": false,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x1402f8170",
+  "sites": 837,
+  "conf": "high",
+  "sem": "Alias of BOOL_RValue. Single unconditional tail-jump to 0x1437625c0.",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f7bc0",
+  "sites": 806,
+  "conf": "high",
+  "sem": "bool RValue_EqualsInt(const RValue* v /*rcx*/, int32 n /*edx*/): builds temp RValue{kind=0, val=(double)n}, calls YYCompareVal(0x143772840)(v, &temp, eps, 0), returns (result==0); releases temp if refcounted.",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x1437b6960",
+  "sites": 800,
+  "conf": "high",
+  "sem": "Pure tail-jump thunk to 0x1439081c0. No own behaviour.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x143795260",
+  "sites": 764,
+  "conf": "medium",
+  "sem": "void (float v /*xmm0*/): clamps v to [0,1] (minss 1.0, maxss 0), scales by 255.0, truncates to int, stores that int to global [0x1455aff4c], then calls 0x143891630(ecx=previous handle [0x1455aff48], edx=new int) and stores the returned handle back to [0x1455aff48]. Looks like a 0..1 level setter backed by a system handle, but the callee is unidentified so the effect is not fully pinned.",
+  "bindable": false,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x14030bea0",
+  "sites": 753,
+  "conf": "medium",
+  "sem": "Compare RValue against a 32-bit int promoted to REAL. Temp RValue {kind=0 REAL, value=(double)edx}, epsilon 1e-05, mode r9b=1, then YYCompareVal.",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f7a70",
+  "sites": 751,
+  "conf": "high",
+  "sem": "RValue* SetRealFromInt(RValue* dest /*rcx*/, int32 v /*edx*/): dest->kind=VALUE_REAL(0); dest->val=(double)v; returns dest.",
+  "bindable": true,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143766150",
+  "sites": 726,
+  "conf": "high",
+  "sem": "Thunk: sets edx=0 then tail-jumps to the argument validator 0x143767e40, i.e. 'check that argument 0 is an array'. The target reads kind at [rcx+index*16+0xc], requires VALUE_ARRAY(2), and otherwise reports via 0x143760080.",
+  "bindable": false,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x1402f7a40",
+  "sites": 722,
+  "conf": "high",
+  "sem": "RValue copy-construct, same semantics as already-bound 0x1402f7890: dest(rcx) kind/flags := src(rdx); if refcounted tail-jumps to 0x1402f7890 else raw value copy. Bind as alias of 0x1402f7890.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x143762290",
+  "sites": 679,
+  "conf": "high",
+  "sem": "Array copy-on-write clone: for an RValue of kind VALUE_ARRAY(2), if the backing array is shared (owner [ref+0x10] differs from global [0x1457819d0], or refcount [ref+0x18] != 1) allocate a fresh 0x90-byte array object (0x143767920 + ctor 0x143740540), copy the length from [old+0x24] and re-own it, so the array becomes uniquely owned before mutation. Gated on COW global [0x1455af280].",
+  "bindable": false,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x1403175a0",
+  "sites": 664,
+  "conf": "high",
+  "sem": "YYObjectBase* RValue_AsObject(const RValue* v): return ((v->kind & 0xffffff) == 6 /*VALUE_OBJECT*/) ? (void*)v->value : NULL.",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x143787840",
+  "sites": 663,
+  "conf": "medium",
+  "sem": "If arg2->kind==VALUE_PTR(3): deref [rdx] and require kind==VALUE_ARRAY(2); otherwise alternate path. A PTR->ARRAY unwrap/validate.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x140305d20",
+  "sites": 616,
+  "conf": "medium",
+  "sem": "RValue* f(RValue* dest, RValue const* src, X extra): copies src kind+flags into dest; if kind refcounted calls copy-ctor 0x1402f7890 else copies raw value; then applies 0x1402fa400(dest, extra); returns dest. 0x1402fa400 carries 'unable to add a number to string' so the op is arithmetic add/concat. [alias]",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x14037d2c0",
+  "sites": 597,
+  "conf": "high",
+  "sem": "Same as 0x1402f7a70: dest->kind=VALUE_REAL(0); dest->val=(double)(int32)edx. Extra stack bookkeeping only.",
+  "bindable": true,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x14030bf10",
+  "sites": 585,
+  "conf": "medium",
+  "sem": "Same shape as 0x14030bea0 (int32-vs-RValue compare, epsilon 1e-05, mode r9b=1); differs only in the comparison predicate passed on.",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1437b6950",
+  "sites": 582,
+  "conf": "high",
+  "sem": "Pure tail-jump thunk to 0x143908150.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x1402fa340",
+  "sites": 570,
+  "conf": "high",
+  "sem": "Tail-jump thunk: jmp BOOL_RValue (0x1437625c0). Same semantics as BOOL_RValue(RValue const*).",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x1403d5a20",
+  "sites": 429,
+  "conf": "high",
+  "sem": "RValue* RValue_Increment(RValue* v /*rcx*/): the '++' operator. REAL: value += 1.0. STRING: value = REAL_RValue_Ex(v) + 1.0 and kind becomes REAL(0). INT32: inc the int32 in place. INT64/BOOL have their own cases. Unsupported kinds call the operator-error helper 0x1402fa840 with the literal '++'. Returns v. [alias]",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x1403175d0",
+  "sites": 410,
+  "conf": "high",
+  "sem": "RValue* SET_RValue_Real(RValue* dst /*rcx*/, double v /*xmm1*/): if kind(dst) is refcounted call FREE_RValue__Pre(dst); then dst->value = v, dst->kind = VALUE_REAL(0). Returns dst.",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x143b43bc0",
+  "sites": 381,
+  "conf": "high",
+  "sem": "Mutex/critical-section acquire: EnterCriticalSection(&global CS at 0x1459dfa40), then reads global 0x145631bd0. Plausibly LOCK_RVALUE_MUTEX.",
+  "bindable": true,
+  "src": "results_2.json"
+ },
+ {
+  "addr": "0x143b43c20",
+  "sites": 381,
+  "conf": "high",
+  "sem": "MSVC thread-safe static initialisation guard (_Init_thread_header style): takes lock via IAT 0x14419c268, tests guard int at [rcx], sets -1 when 0, spins via 0x143b43ccc(100) while -1, otherwise records TLS epoch from gs:0x58, tail-jumps to unlock IAT 0x14419c270. CRT internal, not a GameMaker runner primitive.",
+  "bindable": false,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x143b44038",
+  "sites": 381,
+  "conf": "high",
+  "sem": "int (\u2026): calls 0x143b43ffc and maps its result to an error code: returns 0 when the callee returned non-zero, -1 when it returned zero (neg/sbb/neg/dec idiom).",
+  "bindable": false,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x14030be70",
+  "sites": 353,
+  "conf": "high",
+  "sem": "RValue LESS-THAN: calls YYCompareVal(0x143772840) with epsilon from [0x1455af068] and r9b=1; if result == -2 (incomparable) returns 0, else returns (result < 0) via sets al.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x143787bd0",
+  "sites": 342,
+  "conf": "medium",
+  "sem": "Writes dest->kind=0 (VALUE_REAL) then uses edx and r8; a REAL setter variant with a third argument.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143787830",
+  "sites": 332,
+  "conf": "high",
+  "sem": "fabs(double). xmm0 = xmm0 & 0x7fffffffffffffff.",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402fa5c0",
+  "sites": 313,
+  "conf": "high",
+  "sem": "bool RValue_NotEqual(RValue* a /*rcx*/, RValue* b /*rdx*/): returns YYCompareVal(a, b, epsilon=[0x1455af068], false) != 0. Identical to 0x1402f7ba0 except setne.",
+  "bindable": true,
+  "src": "results_6.json"
+ },
+ {
+  "addr": "0x1437612c0",
+  "sites": 306,
+  "conf": "high",
+  "sem": "Guarded pop from a pointer stack: if [rcx+0x10]==0 return false; [rcx+0x18] -= 8; load v=*[rcx+0x18]; if v==0 return false; *rdx = v; return true. Returns bool in al, pops into out-param rdx.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x140320bb0",
+  "sites": 252,
+  "conf": "high",
+  "sem": "Same as 0x1402f7a70: dest->kind=VALUE_REAL(0); dest->val=(double)(int32)edx. Extra stack bookkeeping only. [alias]",
+  "bindable": true,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143787d10",
+  "sites": 204,
+  "conf": "medium",
+  "sem": "Writes dest->kind=0 (VALUE_REAL) then uses edx and r8; a REAL setter variant with a third argument. [alias]",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x14030bdb0",
+  "sites": 185,
+  "conf": "high",
+  "sem": "Compare RValue against an int64. Builds a temp RValue on stack {kind=0xa INT64, value=rdx}, then calls YYCompareVal(0x143772840) with epsilon and mode r9d=0.",
+  "bindable": false,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x140317930",
+  "sites": 168,
+  "conf": "medium",
+  "sem": "RValue* f(RValue* dest, RValue const* src, X extra): copies src kind+flags into dest; if kind refcounted calls copy-ctor 0x1402f7890 else copies raw value; then applies 0x1402fa400(dest, extra); returns dest. 0x1402fa400 carries 'unable to add a number to string' so the op is arithmetic add/concat. [alias]",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143787ad0",
+  "sites": 163,
+  "conf": "medium",
+  "sem": "Float scaling helper: xmm1 *= const[0x14421b910] then /= const[0x144f4d58c]; further float math on xmm0.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x1402f7870",
+  "sites": 162,
+  "conf": "high",
+  "sem": "Unwind frame pop. MEM64(0x1459e3a70) = MEM64(rcx) -- restores the saved SEH frame-list head from the frame record. No other effects.",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x14030bf80",
+  "sites": 149,
+  "conf": "high",
+  "sem": "RValue LESS-THAN: calls YYCompareVal(0x143772840) with epsilon from [0x1455af068] and r9b=1; if result == -2 (incomparable) returns 0, else returns (result < 0) via sets al. [alias]",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x140320af0",
+  "sites": 140,
+  "conf": "high",
+  "sem": "RValue construct-from-double. dst=rcx, double in xmm1. kind=0 (VALUE_REAL); value=xmm1.",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f7b30",
+  "sites": 132,
+  "conf": "high",
+  "sem": "Set RValue to boolean: release old value if refcounted (call 0x1402f7910), set kind=0xd (BOOL), store 1.0 (constant at 0x144f4c6c0) when dl!=0 else 0.0. Args rcx=RValue*, dl=bool. Returns rcx.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x140317cf0",
+  "sites": 119,
+  "conf": "medium",
+  "sem": "Converts int32 edx to double into a stack RValue (kind slot zeroed) and passes r9b=1 onward.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x140305d90",
+  "sites": 112,
+  "conf": "high",
+  "sem": "RValue LESS-THAN: calls YYCompareVal(0x143772840) with epsilon from [0x1455af068] and r9b=1; if result == -2 (incomparable) returns 0, else returns (result < 0) via sets al. [alias]",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x140320b30",
+  "sites": 98,
+  "conf": "high",
+  "sem": "Same as 0x1402f7a70: dest->kind=VALUE_REAL(0); dest->val=(double)(int32)edx. Extra stack bookkeeping only. [alias]",
+  "bindable": true,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x143787a00",
+  "sites": 87,
+  "conf": "high",
+  "sem": "double clamp(double v /*xmm0*/, double lo /*xmm1*/, double hi /*xmm2*/) = min(max(lo,v),hi); result in xmm0.",
+  "bindable": true,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x140320b70",
+  "sites": 80,
+  "conf": "high",
+  "sem": "RValue construct-from-double. dst=rcx, double in xmm1. kind=0 (VALUE_REAL); value=xmm1. [alias]",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x143791ce0",
+  "sites": 70,
+  "conf": "high",
+  "sem": "Thunk: calls 0x1438f13c0 with r8d=7 and r9d=(original r8)+10; other args pass through.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x1402fa610",
+  "sites": 40,
+  "conf": "medium",
+  "sem": "Converts int arg edx to double (movd xmm0,edx; cvtdq2pd) and stores into an RValue; tail not fully traced.",
+  "bindable": false,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x1402fa1e0",
+  "sites": 37,
+  "conf": "high",
+  "sem": "Release member pointer: p=[rcx+0x10]; if(p) free via 0x143766150(p); [rcx+0x10]=0.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x1437c1c90",
+  "sites": 37,
+  "conf": "high",
+  "sem": "YYGML_ds_map_add(int mapid /*ecx*/, RValue const& key /*rdx*/, RValue const& val /*r8*/).",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x140328cd0",
+  "sites": 15,
+  "conf": "high",
+  "sem": "RValue construct-from-double. dst=rcx, double in xmm1. kind=0 (VALUE_REAL); value=xmm1. [alias]",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402f7a20",
+  "sites": 14,
+  "conf": "high",
+  "sem": "FREE_RValue guard, tail-jump form. If (1<<(kind&0x1f)) & 0x46 then tail-jump FREE_RValue__Pre(rcx), else return. Same semantics as the already-bound 0x1402f79f0.",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x1402fa5e0",
+  "sites": 14,
+  "conf": "high",
+  "sem": "RValue LESS-THAN: calls YYCompareVal(0x143772840) with epsilon from [0x1455af068] and r9b=1; if result == -2 (incomparable) returns 0, else returns (result < 0) via sets al. [alias]",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x1404464a0",
+  "sites": 13,
+  "conf": "medium",
+  "sem": "RValue* f(RValue* dest, RValue const* src, X extra): copies src kind+flags into dest; if kind refcounted calls copy-ctor 0x1402f7890 else copies raw value; then applies 0x1402fa400(dest, extra); returns dest. 0x1402fa400 carries 'unable to add a number to string' so the op is arithmetic add/concat. [alias]",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x14036ba80",
+  "sites": 11,
+  "conf": "high",
+  "sem": "RValue construct-from-double. dst=rcx, double in xmm1. kind=0 (VALUE_REAL); value=xmm1. [alias]",
+  "bindable": true,
+  "src": "results_4.json"
+ },
+ {
+  "addr": "0x143787f30",
+  "sites": 10,
+  "conf": "medium",
+  "sem": "Double comparison helper: comisd xmm1,xmm0 then branches; selects one of the two operands.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x1437c56d0",
+  "sites": 9,
+  "conf": "high",
+  "sem": "Bounds-checked table lookup: if(0<=ecx<[0x14578beb0]) return [[0x14578beb8]+ecx*8] else null/err path.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x1437b6970",
+  "sites": 8,
+  "conf": "high",
+  "sem": "Pure tail-jump thunk to 0x1439081f0.",
+  "bindable": true,
+  "src": "results_3.json"
+ },
+ {
+  "addr": "0x1437a0140",
+  "sites": 7,
+  "conf": "high",
+  "sem": "Thunk: ecx = global [0x1459a2c8c]; jmp 0x143847a30.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x140379010",
+  "sites": 7,
+  "conf": "medium",
+  "sem": "Same shape as 0x140317cf0 but takes a double directly in xmm1 instead of an int.",
+  "bindable": false,
+  "src": "results_5.json"
+ },
+ {
+  "addr": "0x14030bd00",
+  "sites": 2,
+  "conf": "medium",
+  "sem": "RValue copy variant taking an extra int arg (r8d). Copies kind(+0xc) and flags(+0x8) from src(rdx) to dst(rcx), then branches on the refcounted-kind mask 0x46 for the reference-taking path. [alias]",
+  "bindable": false,
+  "src": "results_4.json"
+ }
+]

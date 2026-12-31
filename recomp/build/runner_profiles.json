@@ -1,0 +1,5851 @@
+[
+ {
+  "addr": "0x1402f7910",
+  "sites": 280095,
+  "size": 224,
+  "insns": 61,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rdi, rcx",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "and eax, 0xffffff"
+  ]
+ },
+ {
+  "addr": "0x1402f7ab0",
+  "sites": 230674,
+  "size": 23,
+  "insns": 8,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "cmp rdx, rcx",
+   "je 0x1402f7b23",
+   "movups xmm0, xmmword ptr [rdx]"
+  ]
+ },
+ {
+  "addr": "0x1402f7890",
+  "sites": 107549,
+  "size": 128,
+  "insns": 41,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov eax, dword ptr [rdx + 0xc]",
+   "mov rbx, rdx",
+   "and eax, 0xffffff",
+   "sub eax, 1"
+  ]
+ },
+ {
+  "addr": "0x1402f79f0",
+  "sites": 48268,
+  "size": 39,
+  "insns": 13,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "mov r8, rcx",
+   "mov ecx, dword ptr [rcx + 0xc]",
+   "and ecx, 0x1f",
+   "mov edx, 1",
+   "shl edx, cl"
+  ]
+ },
+ {
+  "addr": "0x143760470",
+  "sites": 42145,
+  "size": 290,
+  "insns": 80,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "push rbp",
+   "push r12",
+   "push r13",
+   "push r14",
+   "push r15",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x14375d940",
+  "sites": 36373,
+  "size": 158,
+  "insns": 38,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Platform\\MemoryManager.h"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "cmp byte ptr [rip + 0x1e51773], 0",
+   "mov rbx, rcx",
+   "je 0x14375d9d8",
+   "mov eax, dword ptr [rip + 0x201df8c]"
+  ]
+ },
+ {
+  "addr": "0x143774890",
+  "sites": 36288,
+  "size": 38,
+  "insns": 10,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40",
+   "mov r10d, dword ptr [rcx + 0xc]",
+   "mov rdi, r9"
+  ]
+ },
+ {
+  "addr": "0x14375d890",
+  "sites": 35825,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402fa230",
+  "sites": 20305,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140307910",
+  "sites": 15856,
+  "size": 23,
+  "insns": 8,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "cmp rdx, rcx",
+   "je 0x140307983",
+   "movups xmm0, xmmword ptr [rdx]"
+  ]
+ },
+ {
+  "addr": "0x1437609e0",
+  "sites": 10561,
+  "size": 497,
+  "insns": 143,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Platform\\MemoryManager.h"
+  ],
+  "imports": [],
+  "n_callees": 7,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "push rdi",
+   "push r12",
+   "push r13"
+  ]
+ },
+ {
+  "addr": "0x1437612b0",
+  "sites": 10284,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143772840",
+  "sites": 10138,
+  "size": 2124,
+  "insns": 462,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "Cannot compare unset variables",
+   "Illegal array use"
+  ],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x60",
+   "movaps xmmword ptr [rsp + 0x50], xmm6",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1437625c0",
+  "sites": 9342,
+  "size": 372,
+  "insns": 106,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [
+   "bool argument incorrect type %d",
+   "bool argument is array",
+   "bool argument is unset",
+   "unable to convert string \"%s\" to bool"
+  ],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov r9d, dword ptr [rcx + 0xc]",
+   "xor r8b, r8b",
+   "and r9d, 0xffffff",
+   "mov byte ptr [rsp + 0x30], r8b"
+  ]
+ },
+ {
+  "addr": "0x1402f8180",
+  "sites": 9320,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402f7a90",
+  "sites": 8507,
+  "size": 23,
+  "insns": 8,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "call 0x143761370",
+   "mov rax, rbx",
+   "add rsp, 0x20"
+  ]
+ },
+ {
+  "addr": "0x143b43d30",
+  "sites": 8280,
+  "size": 107,
+  "insns": 36,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov rax, rsp",
+   "mov qword ptr [rax + 0x20], r9",
+   "mov qword ptr [rax + 0x18], r8",
+   "mov qword ptr [rax + 0x10], rdx",
+   "push rbx",
+   "push rsi"
+  ]
+ },
+ {
+  "addr": "0x140307990",
+  "sites": 8270,
+  "size": 101,
+  "insns": 33,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, rcx",
+   "and eax, 0xffffff",
+   "cmp eax, 2"
+  ]
+ },
+ {
+  "addr": "0x143b44050",
+  "sites": 8256,
+  "size": 112,
+  "insns": 35,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov rax, rsp",
+   "mov qword ptr [rax + 0x18], rbx",
+   "mov qword ptr [rax + 0x20], rsi",
+   "mov qword ptr [rax + 0x10], rdx",
+   "mov qword ptr [rax + 8], rcx",
+   "push rdi"
+  ]
+ },
+ {
+  "addr": "0x143774d90",
+  "sites": 7498,
+  "size": 184,
+  "insns": 66,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, r9"
+  ]
+ },
+ {
+  "addr": "0x143761370",
+  "sites": 7384,
+  "size": 220,
+  "insns": 55,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x20",
+   "mov rdi, r8"
+  ]
+ },
+ {
+  "addr": "0x1437605a0",
+  "sites": 7128,
+  "size": 775,
+  "insns": 199,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "argument is not a method, unable to call",
+   "attempting to call invalid function with script index %d"
+  ],
+  "imports": [],
+  "n_callees": 10,
+  "first": [
+   "push rbp",
+   "push r12",
+   "push r13",
+   "push r14",
+   "push r15",
+   "sub rsp, 0x90"
+  ]
+ },
+ {
+  "addr": "0x1437645a0",
+  "sites": 6788,
+  "size": 324,
+  "insns": 71,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "REAL argument incorrect type %s",
+   "REAL argument is unset",
+   "unable to convert string \"%s\" to number"
+  ],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "xorps xmm0, xmm0",
+   "and eax, 0xffffff",
+   "movsd qword ptr [rsp + 0x40], xmm0"
+  ]
+ },
+ {
+  "addr": "0x1402fa210",
+  "sites": 6605,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143760080",
+  "sites": 6580,
+  "size": 67,
+  "insns": 14,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "mov qword ptr [rsp + 0x18], r8",
+   "mov qword ptr [rsp + 0x20], r9",
+   "push rbx",
+   "sub rsp, 0x450"
+  ]
+ },
+ {
+  "addr": "0x1437743a0",
+  "sites": 6433,
+  "size": 518,
+  "insns": 137,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "No error",
+   "Writing reference to unmanaged object '%s' to variable '%s' in managed object '%s'.",
+   "Writing to variable '%s' in managed object '%s' which is read-only. %s"
+  ],
+  "imports": [],
+  "n_callees": 8,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x20"
+  ]
+ },
+ {
+  "addr": "0x1437745b0",
+  "sites": 5653,
+  "size": 224,
+  "insns": 45,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, r9"
+  ]
+ },
+ {
+  "addr": "0x1402f7880",
+  "sites": 4957,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14030ba20",
+  "sites": 4807,
+  "size": 104,
+  "insns": 31,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov edi, r8d",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x1402fa260",
+  "sites": 4791,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402fa550",
+  "sites": 4119,
+  "size": 105,
+  "insns": 31,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r8",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x1402fa400",
+  "sites": 3577,
+  "size": 336,
+  "insns": 102,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "unable to add a number to string"
+  ],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, rcx",
+   "and eax, 0xffffff",
+   "je 0x1402fa451"
+  ]
+ },
+ {
+  "addr": "0x140305b70",
+  "sites": 3502,
+  "size": 288,
+  "insns": 82,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rdi, rdx",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x1402fa2a0",
+  "sites": 3431,
+  "size": 77,
+  "insns": 22,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov r8d, 1",
+   "mov ecx, dword ptr [rcx + 0xc]"
+  ]
+ },
+ {
+  "addr": "0x143774020",
+  "sites": 3165,
+  "size": 204,
+  "insns": 72,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, r9"
+  ]
+ },
+ {
+  "addr": "0x143763c70",
+  "sites": 2986,
+  "size": 376,
+  "insns": 95,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "I32 argument incorrect type %d",
+   "I32 argument is array",
+   "I32 argument is undefined",
+   "I32 argument is unset",
+   "unable to convert string \"%s\" to integer"
+  ],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov r9d, dword ptr [rcx + 0xc]",
+   "xor r8d, r8d",
+   "and r9d, 0xffffff",
+   "mov dword ptr [rsp + 0x40], r8d"
+  ]
+ },
+ {
+  "addr": "0x140317a40",
+  "sites": 2741,
+  "size": 388,
+  "insns": 117,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov ecx, dword ptr [rcx + 0xc]",
+   "cmp ecx, 0xd",
+   "ja 0x140317a79"
+  ]
+ },
+ {
+  "addr": "0x1402fa350",
+  "sites": 2298,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140317c40",
+  "sites": 1876,
+  "size": 164,
+  "insns": 47,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov esi, r8d"
+  ]
+ },
+ {
+  "addr": "0x143773540",
+  "sites": 1827,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402fa360",
+  "sites": 1777,
+  "size": 154,
+  "insns": 48,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, rcx",
+   "and eax, 0xffffff",
+   "je 0x1402fa3a9"
+  ]
+ },
+ {
+  "addr": "0x140317620",
+  "sites": 1734,
+  "size": 164,
+  "insns": 47,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov esi, r8d"
+  ]
+ },
+ {
+  "addr": "0x1402fa840",
+  "sites": 1702,
+  "size": 213,
+  "insns": 54,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "invalid type for %s lhs=%s (type=%d), rhs=%s (type=%d)"
+  ],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov rax, rsp",
+   "mov qword ptr [rax + 8], rbx",
+   "mov qword ptr [rax + 0x10], rbp",
+   "mov qword ptr [rax + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x50"
+  ]
+ },
+ {
+  "addr": "0x1402f81a0",
+  "sites": 1609,
+  "size": 67,
+  "insns": 24,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov ecx, dword ptr [rdx + 0xc]",
+   "mov dword ptr [rbx + 0xc], ecx",
+   "and ecx, 0x1f"
+  ]
+ },
+ {
+  "addr": "0x14030b950",
+  "sites": 1525,
+  "size": 204,
+  "insns": 62,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "unable to add a number to string"
+  ],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "mov ecx, dword ptr [rcx + 0xc]",
+   "test ecx, ecx",
+   "je 0x14030b9d4"
+  ]
+ },
+ {
+  "addr": "0x1403078f0",
+  "sites": 1237,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437952b0",
+  "sites": 1103,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140317bd0",
+  "sites": 1064,
+  "size": 105,
+  "insns": 31,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r8",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x143787a40",
+  "sites": 1039,
+  "size": 63,
+  "insns": 16,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "test rcx, rcx",
+   "mov eax, 1",
+   "mov edx, 0xffffffff",
+   "xorps xmm0, xmm0",
+   "cvtsi2sd xmm0, rcx"
+  ]
+ },
+ {
+  "addr": "0x1402f7ba0",
+  "sites": 1032,
+  "size": 30,
+  "insns": 8,
+  "argregs": [
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "movsd xmm2, qword ptr [rip + 0x52b74bc]",
+   "xor r9d, r9d",
+   "call 0x143772840",
+   "test eax, eax",
+   "sete al"
+  ]
+ },
+ {
+  "addr": "0x1437b6980",
+  "sites": 973,
+  "size": 116,
+  "insns": 32,
+  "argregs": [
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "xorps xmm0, xmm0",
+   "comiss xmm0, xmm2",
+   "mov ebx, edx"
+  ]
+ },
+ {
+  "addr": "0x1403176d0",
+  "sites": 936,
+  "size": 433,
+  "insns": 125,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "divide by zero"
+  ],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, rdx",
+   "mov rdi, rcx"
+  ]
+ },
+ {
+  "addr": "0x1402f8170",
+  "sites": 837,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140499b60",
+  "sites": 826,
+  "size": 226,
+  "insns": 65,
+  "argregs": [
+   0
+  ],
+  "strings": [
+   "unable to add a number to string"
+  ],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "mov ecx, dword ptr [rcx + 0xc]",
+   "test ecx, ecx",
+   "je 0x140499bdc"
+  ]
+ },
+ {
+  "addr": "0x1402f7bc0",
+  "sites": 806,
+  "size": 93,
+  "insns": 25,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, edx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x1437b6960",
+  "sites": 800,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143795260",
+  "sites": 764,
+  "size": 66,
+  "insns": 14,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "movss xmm1, dword ptr [rip + 0x17b7284]",
+   "xorps xmm2, xmm2",
+   "mov ecx, dword ptr [rip + 0x1e1acd3]",
+   "minss xmm1, xmm0",
+   "maxss xmm2, xmm1"
+  ]
+ },
+ {
+  "addr": "0x14030bea0",
+  "sites": 753,
+  "size": 102,
+  "insns": 29,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, edx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x1402f7a70",
+  "sites": 751,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143766150",
+  "sites": 726,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402f7a40",
+  "sites": 722,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437b6a00",
+  "sites": 704,
+  "size": 66,
+  "insns": 19,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "push rdi",
+   "sub rsp, 0x70",
+   "movaps xmmword ptr [rsp + 0x60], xmm6",
+   "xorps xmm0, xmm0",
+   "comiss xmm0, xmm2"
+  ]
+ },
+ {
+  "addr": "0x143762290",
+  "sites": 679,
+  "size": 644,
+  "insns": 171,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Code\\Code_Main.cpp",
+   "Unable to write to immutable array"
+  ],
+  "imports": [],
+  "n_callees": 10,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "push rdi",
+   "push r12",
+   "push r13"
+  ]
+ },
+ {
+  "addr": "0x1403175a0",
+  "sites": 664,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143787840",
+  "sites": 663,
+  "size": 117,
+  "insns": 31,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "array_get :: Index [%d] out of range [%d]"
+  ],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "cmp dword ptr [rdx + 0xc], 3",
+   "mov rbx, rcx",
+   "jne 0x143787852",
+   "mov rdx, qword ptr [rdx]"
+  ]
+ },
+ {
+  "addr": "0x140305d20",
+  "sites": 616,
+  "size": 105,
+  "insns": 31,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r8",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x14037d2c0",
+  "sites": 597,
+  "size": 60,
+  "insns": 18,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "xor eax, eax",
+   "mov dword ptr [rsp + 0x20], eax"
+  ]
+ },
+ {
+  "addr": "0x14030bf10",
+  "sites": 585,
+  "size": 102,
+  "insns": 29,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, edx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x1437b6950",
+  "sites": 582,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402fa340",
+  "sites": 570,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1403179a0",
+  "sites": 553,
+  "size": 156,
+  "insns": 45,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x50",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2"
+  ]
+ },
+ {
+  "addr": "0x1437c1a30",
+  "sites": 508,
+  "size": 604,
+  "insns": 160,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "Data structure with index does not exist."
+  ],
+  "imports": [],
+  "n_callees": 7,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x50"
+  ]
+ },
+ {
+  "addr": "0x143787f00",
+  "sites": 493,
+  "size": 39,
+  "insns": 9,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x38",
+   "movaps xmmword ptr [rsp + 0x20], xmm6",
+   "movaps xmm6, xmm0",
+   "movsd xmm0, qword ptr [rip + 0x17c47ac]",
+   "call 0x143898bb0",
+   "mulsd xmm0, xmm6"
+  ]
+ },
+ {
+  "addr": "0x143791c10",
+  "sites": 468,
+  "size": 165,
+  "insns": 43,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "Attempt to dispatch event on non-instance object"
+  ],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, rcx",
+   "mov rbx, rdx",
+   "mov ecx, dword ptr [rip + 0x1e1fffa]"
+  ]
+ },
+ {
+  "addr": "0x1405d1a60",
+  "sites": 459,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402fa920",
+  "sites": 432,
+  "size": 14,
+  "insns": 5,
+  "argregs": [
+   0,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov qword ptr [rsp + 0x20], r9",
+   "push rsi",
+   "push rdi",
+   "sub rsp, 0x38",
+   "mov rdi, rcx"
+  ]
+ },
+ {
+  "addr": "0x1403d5a20",
+  "sites": 429,
+  "size": 154,
+  "insns": 48,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov rbx, rcx",
+   "and eax, 0xffffff",
+   "je 0x1403d5a69"
+  ]
+ },
+ {
+  "addr": "0x1403175d0",
+  "sites": 410,
+  "size": 68,
+  "insns": 20,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "movaps xmmword ptr [rsp + 0x20], xmm6",
+   "mov ecx, dword ptr [rcx + 0xc]",
+   "mov edx, 1"
+  ]
+ },
+ {
+  "addr": "0x143763df0",
+  "sites": 394,
+  "size": 512,
+  "insns": 129,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "I64 argument incorrect type %d",
+   "I64 argument is undefined",
+   "I64 argument is unset",
+   "INT64 argument is array",
+   "unable to convert string \"%s\" to int64"
+  ],
+  "imports": [],
+  "n_callees": 7,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, rcx",
+   "xor ebx, ebx",
+   "mov ecx, dword ptr [rcx + 0xc]"
+  ]
+ },
+ {
+  "addr": "0x143b43c20",
+  "sites": 381,
+  "size": 103,
+  "insns": 24,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [
+   "KERNEL32.dll!EnterCriticalSection",
+   "KERNEL32.dll!LeaveCriticalSection"
+  ],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "lea rcx, [rip + 0x1e9be10]",
+   "call qword ptr [rip + 0x658632]",
+   "cmp dword ptr [rbx], 0"
+  ]
+ },
+ {
+  "addr": "0x143b44038",
+  "sites": 381,
+  "size": 23,
+  "insns": 8,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "call 0x143b43ffc",
+   "neg rax",
+   "sbb eax, eax",
+   "neg eax",
+   "dec eax"
+  ]
+ },
+ {
+  "addr": "0x143b43bc0",
+  "sites": 381,
+  "size": 96,
+  "insns": 20,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [
+   "KERNEL32.dll!EnterCriticalSection",
+   "KERNEL32.dll!LeaveCriticalSection"
+  ],
+  "n_callees": 0,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "lea rcx, [rip + 0x1e9be70]",
+   "call qword ptr [rip + 0x658692]",
+   "mov eax, dword ptr [rip + 0x1aedff4]"
+  ]
+ },
+ {
+  "addr": "0x14030be70",
+  "sites": 353,
+  "size": 44,
+  "insns": 14,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "movsd xmm2, qword ptr [rip + 0x52a31ec]",
+   "mov r9b, 1",
+   "call 0x143772840",
+   "mov ecx, eax",
+   "cmp eax, -2"
+  ]
+ },
+ {
+  "addr": "0x143787bd0",
+  "sites": 342,
+  "size": 43,
+  "insns": 13,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov qword ptr [rsp + 0x18], rbx",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40",
+   "xor eax, eax",
+   "mov r14, r8"
+  ]
+ },
+ {
+  "addr": "0x143787830",
+  "sites": 332,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143760be0",
+  "sites": 320,
+  "size": 872,
+  "insns": 210,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Code\\VM_Exec.cpp",
+   "invalid with reference"
+  ],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "push r12",
+   "push r13"
+  ]
+ },
+ {
+  "addr": "0x1437608b0",
+  "sites": 320,
+  "size": 77,
+  "insns": 22,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov rdi, r8"
+  ]
+ },
+ {
+  "addr": "0x14033bb60",
+  "sites": 319,
+  "size": 46,
+  "insns": 14,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rdi, rcx",
+   "call 0x143762290",
+   "mov rcx, qword ptr [rdi]"
+  ]
+ },
+ {
+  "addr": "0x1402fa5c0",
+  "sites": 313,
+  "size": 30,
+  "insns": 8,
+  "argregs": [
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "movsd xmm2, qword ptr [rip + 0x52b4a9c]",
+   "xor r9d, r9d",
+   "call 0x143772840",
+   "test eax, eax",
+   "setne al"
+  ]
+ },
+ {
+  "addr": "0x1437612c0",
+  "sites": 306,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14030be10",
+  "sites": 280,
+  "size": 96,
+  "insns": 26,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, edx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x1437c18c0",
+  "sites": 255,
+  "size": 363,
+  "insns": 99,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "Data structure with index does not exist."
+  ],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "xor ebx, ebx",
+   "mov esi, r8d"
+  ]
+ },
+ {
+  "addr": "0x140320bb0",
+  "sites": 252,
+  "size": 60,
+  "insns": 18,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "xor eax, eax",
+   "mov dword ptr [rsp + 0x20], eax"
+  ]
+ },
+ {
+  "addr": "0x143795230",
+  "sites": 240,
+  "size": 48,
+  "insns": 11,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x58",
+   "movzx eax, byte ptr [rsp + 0x80]",
+   "mov byte ptr [rsp + 0x40], al",
+   "mov eax, dword ptr [rip + 0x1e1ad02]",
+   "mov dword ptr [rsp + 0x38], eax",
+   "mov dword ptr [rsp + 0x30], eax"
+  ]
+ },
+ {
+  "addr": "0x1437a0080",
+  "sites": 227,
+  "size": 113,
+  "insns": 32,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r9"
+  ]
+ },
+ {
+  "addr": "0x143787d10",
+  "sites": 204,
+  "size": 43,
+  "insns": 13,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov qword ptr [rsp + 0x18], rbx",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40",
+   "xor eax, eax",
+   "mov r14, r8"
+  ]
+ },
+ {
+  "addr": "0x143b60270",
+  "sites": 201,
+  "size": 724,
+  "insns": 137,
+  "argregs": [
+   2,
+   3
+  ],
+  "strings": [
+   "fmod"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0xb8",
+   "movdqa xmmword ptr [rsp + 0x50], xmm6",
+   "movdqa xmmword ptr [rsp + 0x60], xmm7",
+   "mov r10, qword ptr [rip + 0x7e3966]",
+   "movq r8, xmm0",
+   "movq r9, xmm1"
+  ]
+ },
+ {
+  "addr": "0x143791fe0",
+  "sites": 198,
+  "size": 221,
+  "insns": 62,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "illegal to use internal names (names that start with @@)",
+   "variable_struct_set: illegal to use empty names"
+  ],
+  "imports": [],
+  "n_callees": 8,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x70",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x14030b940",
+  "sites": 195,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140320ae0",
+  "sites": 187,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14030bdb0",
+  "sites": 185,
+  "size": 84,
+  "insns": 23,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0xa",
+   "mov qword ptr [rsp + 0x20], rdx",
+   "xor r9d, r9d",
+   "movsd xmm2, qword ptr [rip + 0x52a329a]"
+  ]
+ },
+ {
+  "addr": "0x1402fa2f0",
+  "sites": 176,
+  "size": 69,
+  "insns": 20,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov r8d, 1",
+   "mov ecx, dword ptr [rcx + 0xc]"
+  ]
+ },
+ {
+  "addr": "0x1403245d0",
+  "sites": 174,
+  "size": 156,
+  "insns": 45,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x50",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2"
+  ]
+ },
+ {
+  "addr": "0x140317930",
+  "sites": 168,
+  "size": 105,
+  "insns": 31,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r8",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x143787b50",
+  "sites": 164,
+  "size": 127,
+  "insns": 28,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "sub rsp, 0x48",
+   "mulss xmm1, dword ptr [rip + 0xa93db4]",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm0",
+   "movaps xmmword ptr [rsp + 0x20], xmm7",
+   "divss xmm1, dword ptr [rip + 0x17c5a1b]"
+  ]
+ },
+ {
+  "addr": "0x143787ad0",
+  "sites": 163,
+  "size": 120,
+  "insns": 27,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "sub rsp, 0x48",
+   "mulss xmm1, dword ptr [rip + 0xa93e34]",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm0",
+   "movaps xmmword ptr [rsp + 0x20], xmm7",
+   "divss xmm1, dword ptr [rip + 0x17c5a9b]"
+  ]
+ },
+ {
+  "addr": "0x1402f7870",
+  "sites": 162,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437b8a30",
+  "sites": 152,
+  "size": 338,
+  "insns": 84,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov rax, rsp",
+   "mov qword ptr [rax + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x90",
+   "movaps xmmword ptr [rax - 0x18], xmm6",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x14030bf80",
+  "sites": 149,
+  "size": 44,
+  "insns": 14,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "movsd xmm2, qword ptr [rip + 0x52a30dc]",
+   "mov r9b, 1",
+   "call 0x143772840",
+   "mov ecx, eax",
+   "cmp eax, -2"
+  ]
+ },
+ {
+  "addr": "0x140320af0",
+  "sites": 140,
+  "size": 52,
+  "insns": 16,
+  "argregs": [
+   0,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "xor eax, eax",
+   "mov dword ptr [rsp + 0x20], eax"
+  ]
+ },
+ {
+  "addr": "0x143791eb0",
+  "sites": 134,
+  "size": 294,
+  "insns": 88,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 10,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x70",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1402f7b30",
+  "sites": 132,
+  "size": 101,
+  "insns": 29,
+  "argregs": [
+   0,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov r8d, 1",
+   "mov ecx, dword ptr [rcx + 0xc]"
+  ]
+ },
+ {
+  "addr": "0x143787e50",
+  "sites": 132,
+  "size": 163,
+  "insns": 42,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x38",
+   "subss xmm2, xmm0",
+   "movaps xmmword ptr [rsp + 0x20], xmm6",
+   "xorps xmm6, xmm6",
+   "subss xmm3, xmm1",
+   "ucomiss xmm2, xmm6"
+  ]
+ },
+ {
+  "addr": "0x140446490",
+  "sites": 124,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140317cf0",
+  "sites": 119,
+  "size": 102,
+  "insns": 29,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, edx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x140305d90",
+  "sites": 112,
+  "size": 44,
+  "insns": 14,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "movsd xmm2, qword ptr [rip + 0x52a92cc]",
+   "mov r9b, 1",
+   "call 0x143772840",
+   "mov ecx, eax",
+   "cmp eax, -2"
+  ]
+ },
+ {
+  "addr": "0x1437b89a0",
+  "sites": 108,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437b8950",
+  "sites": 104,
+  "size": 74,
+  "insns": 16,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "call 0x1438fcd80",
+   "cmp qword ptr [rip + 0x1fd34bf], 0",
+   "je 0x1437b8981",
+   "cmp qword ptr [rip + 0x1fd34ad], 0",
+   "mov qword ptr [rip + 0x1fd34aa], 0"
+  ]
+ },
+ {
+  "addr": "0x1437a66b0",
+  "sites": 100,
+  "size": 73,
+  "insns": 20,
+  "argregs": [
+   0,
+   3
+  ],
+  "strings": [
+   "Illegal Buffer Index %d"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "test ecx, ecx",
+   "js 0x1437a66e1",
+   "cmp ecx, dword ptr [rip + 0x1fe56da]",
+   "jge 0x1437a66e1",
+   "mov rax, qword ptr [rip + 0x1fe56c9]"
+  ]
+ },
+ {
+  "addr": "0x1403175c0",
+  "sites": 99,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140320b30",
+  "sites": 98,
+  "size": 60,
+  "insns": 18,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "xor eax, eax",
+   "mov dword ptr [rsp + 0x20], eax"
+  ]
+ },
+ {
+  "addr": "0x143787a00",
+  "sites": 87,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14379fe40",
+  "sites": 84,
+  "size": 92,
+  "insns": 22,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "movsxd rbx, r8d",
+   "cmp ebx, -1",
+   "jne 0x14379fe71",
+   "test rcx, rcx"
+  ]
+ },
+ {
+  "addr": "0x140499c50",
+  "sites": 84,
+  "size": 105,
+  "insns": 31,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm2",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x140320b70",
+  "sites": 80,
+  "size": 52,
+  "insns": 16,
+  "argregs": [
+   0,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "xor eax, eax",
+   "mov dword ptr [rsp + 0x20], eax"
+  ]
+ },
+ {
+  "addr": "0x143791ce0",
+  "sites": 70,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437602a0",
+  "sites": 69,
+  "size": 459,
+  "insns": 129,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 7,
+  "first": [
+   "push rbp",
+   "push r12",
+   "push r13",
+   "push r14",
+   "push r15",
+   "sub rsp, 0x50"
+  ]
+ },
+ {
+  "addr": "0x143b444b0",
+  "sites": 61,
+  "size": 78,
+  "insns": 19,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "sub rsp, 0x10",
+   "mov qword ptr [rsp], r10",
+   "mov qword ptr [rsp + 8], r11",
+   "xor r11, r11",
+   "lea r10, [rsp + 0x18]",
+   "sub r10, rax"
+  ]
+ },
+ {
+  "addr": "0x1402f7850",
+  "sites": 54,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437878c0",
+  "sites": 49,
+  "size": 117,
+  "insns": 28,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "array_set :: argument 0 is not an array",
+   "array_set :: takes 3 arguments",
+   "array_set :: variable Index [%d] out of range [%d]"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "cmp dword ptr [rcx + 0xc], 3",
+   "mov rax, r8",
+   "jne 0x1437878d0",
+   "mov rcx, qword ptr [rcx]",
+   "cmp dword ptr [rcx + 0xc], 2"
+  ]
+ },
+ {
+  "addr": "0x1404edea0",
+  "sites": 43,
+  "size": 85,
+  "insns": 23,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movsd qword ptr [rsp + 0x20], xmm1",
+   "xor r9d, r9d",
+   "movsd xmm2, qword ptr [rip + 0x50c11a9]"
+  ]
+ },
+ {
+  "addr": "0x1402fa610",
+  "sites": 40,
+  "size": 102,
+  "insns": 29,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, edx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x143787f80",
+  "sites": 38,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14030ba90",
+  "sites": 37,
+  "size": 610,
+  "insns": 168,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "unable to mod by 0"
+  ],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "mov r8, rdx",
+   "movaps xmmword ptr [rsp + 0x20], xmm6",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x1402fa1e0",
+  "sites": 37,
+  "size": 37,
+  "insns": 11,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov rcx, qword ptr [rcx + 0x10]",
+   "test rcx, rcx",
+   "je 0x1402fa1ff"
+  ]
+ },
+ {
+  "addr": "0x1437a0100",
+  "sites": 37,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143787a80",
+  "sites": 37,
+  "size": 72,
+  "insns": 22,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rdi, rcx",
+   "mov rax, rcx",
+   "sub rax, rdx"
+  ]
+ },
+ {
+  "addr": "0x1437c1c90",
+  "sites": 37,
+  "size": 176,
+  "insns": 47,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "Data structure with index %d, does not exist",
+   "DsMutex"
+  ],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r8",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1437b6ca0",
+  "sites": 35,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437a1b50",
+  "sites": 33,
+  "size": 10,
+  "insns": 4,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "test ecx, ecx",
+   "jne 0x1437a1b9e"
+  ]
+ },
+ {
+  "addr": "0x1437c6f30",
+  "sites": 33,
+  "size": 26,
+  "insns": 5,
+  "argregs": [
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov rax, rsp",
+   "sub rsp, 0xa8",
+   "mov r8d, dword ptr [rip + 0x1fc4f97]",
+   "test r8d, r8d",
+   "jle 0x1437c727b"
+  ]
+ },
+ {
+  "addr": "0x143773ff0",
+  "sites": 31,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437c5980",
+  "sites": 30,
+  "size": 56,
+  "insns": 13,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "sub rsp, 0x68",
+   "movaps xmmword ptr [rsp + 0x50], xmm6",
+   "movaps xmm6, xmm3",
+   "movaps xmmword ptr [rsp + 0x40], xmm7",
+   "movaps xmm7, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm8"
+  ]
+ },
+ {
+  "addr": "0x1437b6880",
+  "sites": 24,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437b6870",
+  "sites": 24,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437b6860",
+  "sites": 24,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1404e6d00",
+  "sites": 24,
+  "size": 93,
+  "insns": 27,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0xa",
+   "mov qword ptr [rsp + 0x20], rdx",
+   "mov r9b, 1",
+   "movsd xmm2, qword ptr [rip + 0x50c834a]"
+  ]
+ },
+ {
+  "addr": "0x1437c5a50",
+  "sites": 23,
+  "size": 46,
+  "insns": 11,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "sub rsp, 0x58",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm7",
+   "movaps xmm7, xmm1",
+   "test ecx, ecx"
+  ]
+ },
+ {
+  "addr": "0x140627120",
+  "sites": 22,
+  "size": 156,
+  "insns": 45,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x50",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2"
+  ]
+ },
+ {
+  "addr": "0x1437b6890",
+  "sites": 21,
+  "size": 184,
+  "insns": 34,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x50",
+   "mov rbx, rcx",
+   "mov ecx, dword ptr [rcx + 0xc4]",
+   "call 0x1438034c0"
+  ]
+ },
+ {
+  "addr": "0x143787a10",
+  "sites": 20,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143765f30",
+  "sites": 19,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143b49410",
+  "sites": 19,
+  "size": 1653,
+  "insns": 346,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov rax, rcx",
+   "lea r10, [rip - 0x3b4941a]",
+   "cmp r8, 0xf",
+   "ja 0x143b49530",
+   "nop word ptr [rax + rax]",
+   "mov r9d, dword ptr [r10 + r8*4 + 0x5d41000]"
+  ]
+ },
+ {
+  "addr": "0x140320bf0",
+  "sites": 18,
+  "size": 87,
+  "insns": 24,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0xa",
+   "mov qword ptr [rsp + 0x20], rdx",
+   "xor r9d, r9d",
+   "movsd xmm2, qword ptr [rip + 0x528e45a]"
+  ]
+ },
+ {
+  "addr": "0x1437c57f0",
+  "sites": 18,
+  "size": 56,
+  "insns": 13,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "sub rsp, 0x68",
+   "movaps xmmword ptr [rsp + 0x50], xmm6",
+   "movaps xmm6, xmm3",
+   "movaps xmmword ptr [rsp + 0x40], xmm7",
+   "movaps xmm7, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm8"
+  ]
+ },
+ {
+  "addr": "0x1437c54d0",
+  "sites": 17,
+  "size": 30,
+  "insns": 9,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov edi, edx",
+   "test ecx, ecx",
+   "jns 0x1437c54e4",
+   "cmp ecx, dword ptr [rip + 0x1fc69ce]"
+  ]
+ },
+ {
+  "addr": "0x1437c5730",
+  "sites": 17,
+  "size": 46,
+  "insns": 11,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "sub rsp, 0x58",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm7",
+   "movaps xmm7, xmm1",
+   "test ecx, ecx"
+  ]
+ },
+ {
+  "addr": "0x1437c58c0",
+  "sites": 16,
+  "size": 46,
+  "insns": 11,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "sub rsp, 0x58",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm7",
+   "movaps xmm7, xmm1",
+   "test ecx, ecx"
+  ]
+ },
+ {
+  "addr": "0x140328cd0",
+  "sites": 15,
+  "size": 52,
+  "insns": 16,
+  "argregs": [
+   0,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "xor eax, eax",
+   "mov dword ptr [rsp + 0x20], eax"
+  ]
+ },
+ {
+  "addr": "0x1437c51c0",
+  "sites": 15,
+  "size": 44,
+  "insns": 11,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "push rbx",
+   "push r15",
+   "sub rsp, 0x48",
+   "mov ebx, r9d",
+   "mov r15d, edx",
+   "test ecx, ecx"
+  ]
+ },
+ {
+  "addr": "0x1402f7a20",
+  "sites": 14,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1402fa5e0",
+  "sites": 14,
+  "size": 44,
+  "insns": 14,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x28",
+   "movsd xmm2, qword ptr [rip + 0x52b4a7c]",
+   "mov r9b, 1",
+   "call 0x143772840",
+   "mov ecx, eax",
+   "cmp eax, -2"
+  ]
+ },
+ {
+  "addr": "0x1404464a0",
+  "sites": 13,
+  "size": 105,
+  "insns": 31,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r8",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x1437a0010",
+  "sites": 13,
+  "size": 102,
+  "insns": 25,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "No error",
+   "Unable to change managed object: %s"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx + 0x90]",
+   "movzx edi, r8b"
+  ]
+ },
+ {
+  "addr": "0x1437b8b90",
+  "sites": 12,
+  "size": 237,
+  "insns": 59,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x70",
+   "movaps xmmword ptr [rsp + 0x60], xmm6",
+   "mov rdi, rdx",
+   "movaps xmmword ptr [rsp + 0x50], xmm7"
+  ]
+ },
+ {
+  "addr": "0x14036ba80",
+  "sites": 11,
+  "size": 52,
+  "insns": 16,
+  "argregs": [
+   0,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "xor eax, eax",
+   "mov dword ptr [rsp + 0x20], eax"
+  ]
+ },
+ {
+  "addr": "0x1437c1790",
+  "sites": 11,
+  "size": 301,
+  "insns": 78,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Function\\Function_Data_Structures.cpp",
+   "ds_grid_create :: invalid ds_grid size (%d, %d)"
+  ],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "push rsi",
+   "push rdi",
+   "push r14",
+   "sub rsp, 0x20"
+  ]
+ },
+ {
+  "addr": "0x1403819c0",
+  "sites": 11,
+  "size": 75,
+  "insns": 22,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "movaps xmmword ptr [rsp + 0x20], xmm6",
+   "mov ecx, dword ptr [rcx + 0xc]",
+   "mov edx, 1"
+  ]
+ },
+ {
+  "addr": "0x1437b6b00",
+  "sites": 11,
+  "size": 227,
+  "insns": 47,
+  "argregs": [
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x80",
+   "movaps xmmword ptr [rsp + 0x70], xmm6",
+   "xorps xmm0, xmm0",
+   "comiss xmm0, xmm2"
+  ]
+ },
+ {
+  "addr": "0x143774690",
+  "sites": 10,
+  "size": 509,
+  "insns": 140,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [
+   "(null)",
+   "Unable to find any instance for object index '%d' name '%s'"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push r15",
+   "sub rsp, 0x20"
+  ]
+ },
+ {
+  "addr": "0x143787f30",
+  "sites": 10,
+  "size": 78,
+  "insns": 20,
+  "argregs": [],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "sub rsp, 0x48",
+   "comisd xmm1, xmm0",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm1",
+   "movaps xmmword ptr [rsp + 0x20], xmm7",
+   "jbe 0x143787f50"
+  ]
+ },
+ {
+  "addr": "0x1437c56d0",
+  "sites": 9,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140b1c0f0",
+  "sites": 9,
+  "size": 163,
+  "insns": 47,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x50",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2"
+  ]
+ },
+ {
+  "addr": "0x1437c5570",
+  "sites": 8,
+  "size": 128,
+  "insns": 39,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [
+   "Illegal vertex buffer specified",
+   "Illegal vertex format specified"
+  ],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "test ecx, ecx",
+   "js 0x1437c55df",
+   "cmp ecx, dword ptr [rip + 0x1fc6930]",
+   "jge 0x1437c55df"
+  ]
+ },
+ {
+  "addr": "0x1402faa60",
+  "sites": 8,
+  "size": 144,
+  "insns": 40,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x20"
+  ]
+ },
+ {
+  "addr": "0x1437b6970",
+  "sites": 8,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x143787a20",
+  "sites": 7,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140328d10",
+  "sites": 7,
+  "size": 94,
+  "insns": 27,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movsd qword ptr [rsp + 0x20], xmm1",
+   "mov r9b, 1",
+   "movsd xmm2, qword ptr [rip + 0x5286339]"
+  ]
+ },
+ {
+  "addr": "0x140379010",
+  "sites": 7,
+  "size": 94,
+  "insns": 27,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movsd qword ptr [rsp + 0x20], xmm1",
+   "mov r9b, 1",
+   "movsd xmm2, qword ptr [rip + 0x5236039]"
+  ]
+ },
+ {
+  "addr": "0x1437a0140",
+  "sites": 7,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14033bbf0",
+  "sites": 6,
+  "size": 96,
+  "insns": 26,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, ecx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x143791cd0",
+  "sites": 6,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437c55f0",
+  "sites": 6,
+  "size": 42,
+  "insns": 11,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "push rdi",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm2",
+   "mov edi, edx",
+   "test ecx, ecx"
+  ]
+ },
+ {
+  "addr": "0x1437b6bf0",
+  "sites": 5,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1437b8910",
+  "sites": 5,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14040a210",
+  "sites": 5,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14033bb90",
+  "sites": 5,
+  "size": 93,
+  "insns": 25,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, ecx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x1437b6c00",
+  "sites": 4,
+  "size": 158,
+  "insns": 43,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "Trying to get texture from non-existing sprite.",
+   "sprite_get_texture: not supported for skeleton based sprites",
+   "sprite_get_texture: not supported for vector sprites"
+  ],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov esi, r8d"
+  ]
+ },
+ {
+  "addr": "0x140543040",
+  "sites": 4,
+  "size": 109,
+  "insns": 32,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm2",
+   "mov rbx, rcx"
+  ]
+ },
+ {
+  "addr": "0x1437877f0",
+  "sites": 3,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1404c91c0",
+  "sites": 3,
+  "size": 93,
+  "insns": 27,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0xa",
+   "mov qword ptr [rsp + 0x20], rdx",
+   "mov r9b, 1",
+   "movsd xmm2, qword ptr [rip + 0x50e5e8a]"
+  ]
+ },
+ {
+  "addr": "0x143756ee0",
+  "sites": 3,
+  "size": 73,
+  "insns": 26,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "xorps xmm0, xmm0",
+   "movups xmmword ptr [rcx], xmm0",
+   "mov ecx, dword ptr [rdx + 0xc]"
+  ]
+ },
+ {
+  "addr": "0x143b49c50",
+  "sites": 3,
+  "size": 160,
+  "insns": 42,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [
+   "KERNEL32.dll!RaiseException",
+   "KERNEL32.dll!RtlPcToFileHeader"
+  ],
+  "n_callees": 0,
+  "first": [
+   "mov qword ptr [rsp + 0x18], rbx",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "push rdi",
+   "sub rsp, 0x50",
+   "mov rbx, rdx",
+   "mov rsi, rcx"
+  ]
+ },
+ {
+  "addr": "0x143791cc0",
+  "sites": 3,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140499cc0",
+  "sites": 3,
+  "size": 102,
+  "insns": 29,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movd xmm0, ecx",
+   "cvtdq2pd xmm0, xmm0",
+   "movsd qword ptr [rsp + 0x20], xmm0"
+  ]
+ },
+ {
+  "addr": "0x14379fdb0",
+  "sites": 2,
+  "size": 117,
+  "insns": 27,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "sub rsp, 0x58",
+   "mov rax, qword ptr [rip + 0x1e91e2d]",
+   "xor rax, rsp",
+   "mov qword ptr [rsp + 0x48], rax",
+   "mov rax, rdx",
+   "cmp ecx, 1"
+  ]
+ },
+ {
+  "addr": "0x14030bd00",
+  "sites": 2,
+  "size": 164,
+  "insns": 47,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov esi, r8d"
+  ]
+ },
+ {
+  "addr": "0x1435b8e30",
+  "sites": 2,
+  "size": 102,
+  "insns": 28,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0",
+   "movsd xmm0, qword ptr [rip + 0x1993a0a]",
+   "movsd qword ptr [rsp + 0x20], xmm0",
+   "mov r9b, 1"
+  ]
+ },
+ {
+  "addr": "0x1403157b0",
+  "sites": 1,
+  "size": 340,
+  "insns": 98,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x140315910",
+  "sites": 1,
+  "size": 340,
+  "insns": 98,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x140315a70",
+  "sites": 1,
+  "size": 340,
+  "insns": 98,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x140315bd0",
+  "sites": 1,
+  "size": 340,
+  "insns": 98,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x140396310",
+  "sites": 1,
+  "size": 126,
+  "insns": 33,
+  "argregs": [
+   0,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rax, qword ptr [rcx]",
+   "mov rdi, rcx",
+   "mov edx, dword ptr [rip + 0x53ac172]"
+  ]
+ },
+ {
+  "addr": "0x140396390",
+  "sites": 1,
+  "size": 438,
+  "insns": 126,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x140396550",
+  "sites": 1,
+  "size": 91,
+  "insns": 30,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]",
+   "mov rbx, rdx",
+   "mov edx, dword ptr [rip + 0x53abd46]",
+   "mov rcx, qword ptr [rax]"
+  ]
+ },
+ {
+  "addr": "0x1403c0470",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1403c0340",
+  "sites": 1,
+  "size": 294,
+  "insns": 76,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x30"
+  ]
+ },
+ {
+  "addr": "0x1403c04a0",
+  "sites": 1,
+  "size": 84,
+  "insns": 25,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov ecx, dword ptr [rip + 0x52723b0]",
+   "mov rbx, rdx",
+   "mov dword ptr [rdx + 0xc], ecx",
+   "and ecx, 0x1f"
+  ]
+ },
+ {
+  "addr": "0x1403c0650",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1403c0500",
+  "sites": 1,
+  "size": 323,
+  "insns": 91,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x1403c0680",
+  "sites": 1,
+  "size": 84,
+  "insns": 25,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov ecx, dword ptr [rip + 0x52721d0]",
+   "mov rbx, rdx",
+   "mov dword ptr [rdx + 0xc], ecx",
+   "and ecx, 0x1f"
+  ]
+ },
+ {
+  "addr": "0x1403c0830",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1403c06e0",
+  "sites": 1,
+  "size": 323,
+  "insns": 91,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x1403c0860",
+  "sites": 1,
+  "size": 84,
+  "insns": 25,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov ecx, dword ptr [rip + 0x5271ff0]",
+   "mov rbx, rdx",
+   "mov dword ptr [rdx + 0xc], ecx",
+   "and ecx, 0x1f"
+  ]
+ },
+ {
+  "addr": "0x140420bc0",
+  "sites": 1,
+  "size": 463,
+  "insns": 136,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "push r14",
+   "push r15"
+  ]
+ },
+ {
+  "addr": "0x14047f230",
+  "sites": 1,
+  "size": 461,
+  "insns": 130,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x1404db4f0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1404db370",
+  "sites": 1,
+  "size": 384,
+  "insns": 110,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1404db7d0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1404db520",
+  "sites": 1,
+  "size": 675,
+  "insns": 194,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1404dbac0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1404db810",
+  "sites": 1,
+  "size": 679,
+  "insns": 194,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1404dbdb0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1404dbb00",
+  "sites": 1,
+  "size": 679,
+  "insns": 194,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1404dc0a0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1404dbdf0",
+  "sites": 1,
+  "size": 679,
+  "insns": 194,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1404c9150",
+  "sites": 1,
+  "size": 105,
+  "insns": 31,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rbx, rdx",
+   "mov rdi, rcx"
+  ]
+ },
+ {
+  "addr": "0x1404fa980",
+  "sites": 1,
+  "size": 366,
+  "insns": 108,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x50"
+  ]
+ },
+ {
+  "addr": "0x1404faaf0",
+  "sites": 1,
+  "size": 366,
+  "insns": 108,
+  "argregs": [
+   0,
+   1,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x50"
+  ]
+ },
+ {
+  "addr": "0x1405025c0",
+  "sites": 1,
+  "size": 181,
+  "insns": 53,
+  "argregs": [
+   0
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov rbx, rcx",
+   "mov eax, dword ptr [rcx + 0xc]",
+   "and eax, 0xffffff",
+   "je 0x14050263e"
+  ]
+ },
+ {
+  "addr": "0x14051d860",
+  "sites": 1,
+  "size": 561,
+  "insns": 164,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rsi",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x140603590",
+  "sites": 1,
+  "size": 330,
+  "insns": 88,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push r14",
+   "sub rsp, 0x50"
+  ]
+ },
+ {
+  "addr": "0x1407a9f70",
+  "sites": 1,
+  "size": 318,
+  "insns": 92,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x1407aa0b0",
+  "sites": 1,
+  "size": 318,
+  "insns": 92,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x40",
+   "mov rbx, qword ptr [rcx]"
+  ]
+ },
+ {
+  "addr": "0x14379fe30",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x140979850",
+  "sites": 1,
+  "size": 461,
+  "insns": 130,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x1410d40e0",
+  "sites": 1,
+  "size": 732,
+  "insns": 190,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 7,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push rbp",
+   "mov rbp, rsp",
+   "sub rsp, 0x80",
+   "movaps xmmword ptr [rsp + 0x70], xmm6"
+  ]
+ },
+ {
+  "addr": "0x14122bd70",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x14122bcd0",
+  "sites": 1,
+  "size": 157,
+  "insns": 43,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov r9, qword ptr [rcx + 8]",
+   "mov rdi, rdx",
+   "mov edx, dword ptr [rip + 0x4517e31]"
+  ]
+ },
+ {
+  "addr": "0x1412c7fb0",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1412c8180",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1412c9e20",
+  "sites": 1,
+  "size": 605,
+  "insns": 185,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push rbp",
+   "push r14",
+   "push r15"
+  ]
+ },
+ {
+  "addr": "0x1412ca080",
+  "sites": 1,
+  "size": 619,
+  "insns": 178,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rbp",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x1412d1b40",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1412d8b00",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1412d8cd0",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1412dcb50",
+  "sites": 1,
+  "size": 91,
+  "insns": 30,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]",
+   "mov rbx, rdx",
+   "mov edx, dword ptr [rip + 0x4485a96]",
+   "mov rcx, qword ptr [rax]"
+  ]
+ },
+ {
+  "addr": "0x143787940",
+  "sites": 1,
+  "size": 34,
+  "insns": 11,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 0,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "xor eax, eax",
+   "mov rdi, r8",
+   "mov dword ptr [rcx + 0xc], eax"
+  ]
+ },
+ {
+  "addr": "0x1437cdd50",
+  "sites": 1,
+  "size": 161,
+  "insns": 43,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "test rcx, rcx",
+   "je 0x1437cddf0",
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x20"
+  ]
+ },
+ {
+  "addr": "0x1423c1550",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1423c1350",
+  "sites": 1,
+  "size": 497,
+  "insns": 137,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x1423ce070",
+  "sites": 1,
+  "size": 473,
+  "insns": 133,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "push r14",
+   "push r15"
+  ]
+ },
+ {
+  "addr": "0x1423cf1e0",
+  "sites": 1,
+  "size": 473,
+  "insns": 133,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "push r14",
+   "push r15"
+  ]
+ },
+ {
+  "addr": "0x1423ed020",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1423ecfd0",
+  "sites": 1,
+  "size": 70,
+  "insns": 25,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rdx",
+   "mov rdx, qword ptr [rcx]",
+   "mov ecx, dword ptr [rdx + 0xc]",
+   "mov dword ptr [rbx + 0xc], ecx"
+  ]
+ },
+ {
+  "addr": "0x1423ed0c0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1423ed030",
+  "sites": 1,
+  "size": 140,
+  "insns": 41,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rax, qword ptr [rcx]",
+   "mov rbx, rcx",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1423ed120",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1423ed0d0",
+  "sites": 1,
+  "size": 70,
+  "insns": 25,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rdx",
+   "mov rdx, qword ptr [rcx]",
+   "mov ecx, dword ptr [rdx + 0xc]",
+   "mov dword ptr [rbx + 0xc], ecx"
+  ]
+ },
+ {
+  "addr": "0x1423e0100",
+  "sites": 1,
+  "size": 97,
+  "insns": 27,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0xa",
+   "mov qword ptr [rsp + 0x20], 0",
+   "mov r9b, 1",
+   "movsd xmm2, qword ptr [rip + 0x31cef46]"
+  ]
+ },
+ {
+  "addr": "0x1428b9e80",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428b9d80",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1428b9f40",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428b9e90",
+  "sites": 1,
+  "size": 162,
+  "insns": 46,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1428ba050",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428b9f50",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1428ba110",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba060",
+  "sites": 1,
+  "size": 162,
+  "insns": 46,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1428ba180",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba120",
+  "sites": 1,
+  "size": 91,
+  "insns": 30,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]",
+   "mov rbx, rdx",
+   "mov edx, dword ptr [rip + 0x2e96e26]",
+   "mov rcx, qword ptr [rax]"
+  ]
+ },
+ {
+  "addr": "0x1428ba290",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba190",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1428ba350",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba2a0",
+  "sites": 1,
+  "size": 162,
+  "insns": 46,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1428ba460",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba360",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1428ba520",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba470",
+  "sites": 1,
+  "size": 162,
+  "insns": 46,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1428ba5e0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba530",
+  "sites": 1,
+  "size": 171,
+  "insns": 46,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1428ba770",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba610",
+  "sites": 1,
+  "size": 339,
+  "insns": 95,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rsi",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x1428ba830",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba780",
+  "sites": 1,
+  "size": 171,
+  "insns": 46,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40",
+   "mov rdi, rdx"
+  ]
+ },
+ {
+  "addr": "0x1428ba9c0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba860",
+  "sites": 1,
+  "size": 339,
+  "insns": 95,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rsi",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x1428baa30",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x1428ba9d0",
+  "sites": 1,
+  "size": 91,
+  "insns": 30,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]",
+   "mov rbx, rdx",
+   "mov edx, dword ptr [rip + 0x2e96576]",
+   "mov rcx, qword ptr [rax]"
+  ]
+ },
+ {
+  "addr": "0x142be6e50",
+  "sites": 1,
+  "size": 533,
+  "insns": 153,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x142be7290",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x142be7070",
+  "sites": 1,
+  "size": 533,
+  "insns": 153,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x142de53d0",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x142de5000",
+  "sites": 1,
+  "size": 974,
+  "insns": 279,
+  "argregs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r12",
+   "push rbp",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x142df3950",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x142df3860",
+  "sites": 1,
+  "size": 234,
+  "insns": 70,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 3,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]",
+   "mov rdi, rcx"
+  ]
+ },
+ {
+  "addr": "0x142df3a20",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x142df3960",
+  "sites": 1,
+  "size": 190,
+  "insns": 57,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]",
+   "mov rbx, rdx"
+  ]
+ },
+ {
+  "addr": "0x142df3a90",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x142df3a30",
+  "sites": 1,
+  "size": 91,
+  "insns": 30,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 1,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]",
+   "mov rbx, rdx",
+   "mov edx, dword ptr [rip + 0x2942c36]",
+   "mov rcx, qword ptr [rax]"
+  ]
+ },
+ {
+  "addr": "0x12bb4044d",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x12bb75259",
+  "sites": 1,
+  "unknown_range": true
+ },
+ {
+  "addr": "0x142efecf0",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f017c0",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f03ce0",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f07500",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f076d0",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f0f770",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f15180",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f19310",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f1c170",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f23e10",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f23fe0",
+  "sites": 1,
+  "size": 459,
+  "insns": 135,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rsi, rdx"
+  ]
+ },
+ {
+  "addr": "0x142f25c80",
+  "sites": 1,
+  "size": 605,
+  "insns": 185,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push rbp",
+   "push r14",
+   "push r15"
+  ]
+ },
+ {
+  "addr": "0x142f25ee0",
+  "sites": 1,
+  "size": 619,
+  "insns": 178,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rbp",
+   "push rdi",
+   "push r14"
+  ]
+ },
+ {
+  "addr": "0x1431a34e0",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1431a35e0",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1431a36e0",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1431a37e0",
+  "sites": 1,
+  "size": 249,
+  "insns": 65,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 4,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi",
+   "sub rsp, 0x40"
+  ]
+ },
+ {
+  "addr": "0x1434b1b50",
+  "sites": 1,
+  "size": 671,
+  "insns": 192,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1434b1df0",
+  "sites": 1,
+  "size": 157,
+  "insns": 43,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov r9, qword ptr [rcx + 8]",
+   "mov rdi, rdx",
+   "mov edx, dword ptr [rip + 0x22b7521]"
+  ]
+ },
+ {
+  "addr": "0x1434b1e90",
+  "sites": 1,
+  "size": 681,
+  "insns": 195,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1434b2140",
+  "sites": 1,
+  "size": 157,
+  "insns": 43,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov r9, qword ptr [rcx + 8]",
+   "mov rdi, rdx",
+   "mov edx, dword ptr [rip + 0x22b71d1]"
+  ]
+ },
+ {
+  "addr": "0x1434b21e0",
+  "sites": 1,
+  "size": 671,
+  "insns": 192,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1434b2480",
+  "sites": 1,
+  "size": 157,
+  "insns": 43,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov r9, qword ptr [rcx + 8]",
+   "mov rdi, rdx",
+   "mov edx, dword ptr [rip + 0x22b6e91]"
+  ]
+ },
+ {
+  "addr": "0x1434b2520",
+  "sites": 1,
+  "size": 681,
+  "insns": 195,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1434b27d0",
+  "sites": 1,
+  "size": 157,
+  "insns": 43,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov r9, qword ptr [rcx + 8]",
+   "mov rdi, rdx",
+   "mov edx, dword ptr [rip + 0x22b6b41]"
+  ]
+ },
+ {
+  "addr": "0x1434b2870",
+  "sites": 1,
+  "size": 671,
+  "insns": 192,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1434b2b10",
+  "sites": 1,
+  "size": 157,
+  "insns": 43,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov r9, qword ptr [rcx + 8]",
+   "mov rdi, rdx",
+   "mov edx, dword ptr [rip + 0x22b6801]"
+  ]
+ },
+ {
+  "addr": "0x1434b2bb0",
+  "sites": 1,
+  "size": 671,
+  "insns": 192,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1434b2e50",
+  "sites": 1,
+  "size": 157,
+  "insns": 43,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 2,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov r9, qword ptr [rcx + 8]",
+   "mov rdi, rdx",
+   "mov edx, dword ptr [rip + 0x22b64c1]"
+  ]
+ },
+ {
+  "addr": "0x1434b4340",
+  "sites": 1,
+  "size": 671,
+  "insns": 192,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 5,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1434b45e0",
+  "sites": 1,
+  "size": 681,
+  "insns": 195,
+  "argregs": [
+   0,
+   1,
+   2
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 6,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push rbp",
+   "mov rbp, rsp"
+  ]
+ },
+ {
+  "addr": "0x1436964f0",
+  "sites": 1,
+  "size": 732,
+  "insns": 190,
+  "argregs": [
+   0,
+   1
+  ],
+  "strings": [],
+  "imports": [],
+  "n_callees": 7,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "push rbp",
+   "mov rbp, rsp",
+   "sub rsp, 0x80",
+   "movaps xmmword ptr [rsp + 0x70], xmm6"
+  ]
+ }
+]

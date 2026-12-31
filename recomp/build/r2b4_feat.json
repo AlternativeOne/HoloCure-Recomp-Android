@@ -1,0 +1,2012 @@
+[
+ {
+  "addr": "0x1437b6980",
+  "sites": 973,
+  "size": 116,
+  "ninsn": 32,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6"
+  ],
+  "strs": [
+   "Unable to render sprite %d"
+  ],
+  "calls": [
+   [
+    "call",
+    "0x143747160",
+    ""
+   ],
+   [
+    "call",
+    "0x1438034c0",
+    ""
+   ],
+   [
+    "jmp",
+    "0x1437f5f50",
+    ""
+   ],
+   [
+    "jmp",
+    "0x143760080",
+    "YYError"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   64
+  ]
+ },
+ {
+  "addr": "0x1403179a0",
+  "sites": 553,
+  "size": 156,
+  "ninsn": 45,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1403176d0",
+    ""
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   70,
+   80
+  ]
+ },
+ {
+  "addr": "0x1437c1a30",
+  "sites": 508,
+  "size": 604,
+  "ninsn": 160,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi"
+  ],
+  "strs": [
+   "Data structure with index does not exist.",
+   "Grid %d, index out of bounds writing [%d,%d] - size is [%d,%d]"
+  ],
+  "calls": [
+   [
+    "call",
+    "0x143767920",
+    ""
+   ],
+   [
+    "call",
+    "0x1437694b0",
+    ""
+   ],
+   [
+    "call",
+    "0x14375d940",
+    "GCroot_push"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1437b8d40",
+    ""
+   ],
+   [
+    "call",
+    "0x14375d890",
+    "GCroot_pop"
+   ],
+   [
+    "call",
+    "0x14375d890",
+    "GCroot_pop"
+   ],
+   [
+    "call",
+    "0x143767920",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   11,
+   31,
+   70,
+   80,
+   152,
+   2116,
+   16777215
+  ]
+ },
+ {
+  "addr": "0x1402fa920",
+  "sites": 432,
+  "size": 14,
+  "ninsn": 5,
+  "first": [
+   "mov qword ptr [rsp + 0x20], r9",
+   "push rsi",
+   "push rdi"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": [
+   56
+  ]
+ },
+ {
+  "addr": "0x1437608b0",
+  "sites": 320,
+  "size": 77,
+  "ninsn": 22,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x143767e40",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   32
+  ]
+ },
+ {
+  "addr": "0x143795230",
+  "sites": 240,
+  "size": 48,
+  "ninsn": 11,
+  "first": [
+   "sub rsp, 0x58",
+   "movzx eax, byte ptr [rsp + 0x80]",
+   "mov byte ptr [rsp + 0x40], al"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x143794460",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   88
+  ]
+ },
+ {
+  "addr": "0x143791fe0",
+  "sites": 198,
+  "size": 221,
+  "ninsn": 62,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi"
+  ],
+  "strs": [
+   "illegal to use internal names (names that start with @@)",
+   "variable_struct_set: illegal to use empty names"
+  ],
+  "calls": [
+   [
+    "call",
+    "0x143766c10",
+    ""
+   ],
+   [
+    "call",
+    "0x1437664b0",
+    ""
+   ],
+   [
+    "call",
+    "0x1437d1d60",
+    ""
+   ],
+   [
+    "call",
+    "0x1437d1fa0",
+    ""
+   ],
+   [
+    "call",
+    "0x143760080",
+    "YYError"
+   ],
+   [
+    "call",
+    "0x143773460",
+    ""
+   ],
+   [
+    "call",
+    "0x1437d6e70",
+    ""
+   ],
+   [
+    "call",
+    "0x1437743a0",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   6,
+   64,
+   112,
+   16777215,
+   2147483648
+  ]
+ },
+ {
+  "addr": "0x1403245d0",
+  "sites": 174,
+  "size": 156,
+  "ninsn": 45,
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 8], rcx",
+   "push rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x140317a40",
+    ""
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   70,
+   80
+  ]
+ },
+ {
+  "addr": "0x143787e50",
+  "sites": 132,
+  "size": 163,
+  "ninsn": 42,
+  "first": [
+   "sub rsp, 0x38",
+   "subss xmm2, xmm0",
+   "movaps xmmword ptr [rsp + 0x20], xmm6"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x143b59390",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   56
+  ]
+ },
+ {
+  "addr": "0x1403175c0",
+  "sites": 99,
+  "size": 288,
+  "ninsn": 4,
+  "first": [
+   "movsd qword ptr [rcx], xmm1",
+   "mov rax, rcx",
+   "mov dword ptr [rcx + 0xc], 0"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x143b444b0",
+  "sites": 61,
+  "size": 78,
+  "ninsn": 19,
+  "first": [
+   "sub rsp, 0x10",
+   "mov qword ptr [rsp], r10",
+   "mov qword ptr [rsp + 8], r11"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": [
+   16,
+   61440
+  ]
+ },
+ {
+  "addr": "0x1402f7850",
+  "sites": 54,
+  "size": 288,
+  "ninsn": 7,
+  "first": [
+   "mov qword ptr [rcx + 8], rdx",
+   "mov dword ptr [rcx + 0x10], r8d",
+   "mov rax, qword ptr [rip + 0x56ec211]"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1437a0100",
+  "sites": 37,
+  "size": 288,
+  "ninsn": 16,
+  "first": [
+   "cmp r8d, -2",
+   "je 0x1437a0125",
+   "cmp r8d, -1"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "jmp",
+    "0x1438468c0",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   1048579
+  ]
+ },
+ {
+  "addr": "0x143773ff0",
+  "sites": 31,
+  "size": 288,
+  "ninsn": 11,
+  "first": [
+   "mov r10d, r8d",
+   "cmp edx, 0x270f",
+   "ja 0x143774013"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": [
+   5,
+   9999
+  ]
+ },
+ {
+  "addr": "0x1437b6860",
+  "sites": 24,
+  "size": 288,
+  "ninsn": 3,
+  "first": [
+   "sar rcx, 0x10",
+   "movzx eax, cl",
+   "ret "
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": [
+   16
+  ]
+ },
+ {
+  "addr": "0x1437b6890",
+  "sites": 21,
+  "size": 184,
+  "ninsn": 34,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x50"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1438034c0",
+    ""
+   ],
+   [
+    "call",
+    "0x143747160",
+    ""
+   ],
+   [
+    "call",
+    "0x1437efd10",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   80
+  ]
+ },
+ {
+  "addr": "0x143b49410",
+  "sites": 19,
+  "size": 1653,
+  "ninsn": 346,
+  "first": [
+   "mov rax, rcx",
+   "lea r10, [rip - 0x3b4941a]",
+   "cmp r8, 0xf"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": [
+   -32,
+   -16,
+   5,
+   7,
+   15,
+   16,
+   31,
+   32,
+   127,
+   128
+  ]
+ },
+ {
+  "addr": "0x1437c51c0",
+  "sites": 15,
+  "size": 44,
+  "ninsn": 11,
+  "first": [
+   "push rbx",
+   "push r15",
+   "sub rsp, 0x48"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": [
+   72
+  ]
+ },
+ {
+  "addr": "0x1437a0010",
+  "sites": 13,
+  "size": 102,
+  "ninsn": 25,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi"
+  ],
+  "strs": [
+   "No error",
+   "Unable to change managed object: %s"
+  ],
+  "calls": [
+   [
+    "call",
+    "0x143760080",
+    "YYError"
+   ],
+   [
+    "jmp",
+    "0x143844cd0",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   32,
+   128
+  ]
+ },
+ {
+  "addr": "0x1437c5570",
+  "sites": 8,
+  "size": 128,
+  "ninsn": 39,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "test ecx, ecx"
+  ],
+  "strs": [
+   "Illegal vertex buffer specified",
+   "Illegal vertex format specified"
+  ],
+  "calls": [
+   [
+    "call",
+    "0x1438f0330",
+    ""
+   ],
+   [
+    "jmp",
+    "0x143760080",
+    "YYError"
+   ],
+   [
+    "jmp",
+    "0x143760080",
+    "YYError"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   32
+  ]
+ },
+ {
+  "addr": "0x1402faa60",
+  "sites": 8,
+  "size": 144,
+  "ninsn": 40,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x143766150",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   8,
+   31,
+   32,
+   70
+  ]
+ },
+ {
+  "addr": "0x1437c55f0",
+  "sites": 6,
+  "size": 42,
+  "ninsn": 11,
+  "first": [
+   "push rdi",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": [
+   64
+  ]
+ },
+ {
+  "addr": "0x1404c91c0",
+  "sites": 3,
+  "size": 93,
+  "ninsn": 27,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0xa"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x143772840",
+    "YYCompareVal"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   10,
+   31,
+   48,
+   70
+  ]
+ },
+ {
+  "addr": "0x143b49c50",
+  "sites": 3,
+  "size": 160,
+  "ninsn": 42,
+  "first": [
+   "mov qword ptr [rsp + 0x18], rbx",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "push rdi"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [
+   "KERNEL32.dll!RaiseException",
+   "KERNEL32.dll!RtlPcToFileHeader"
+  ],
+  "imms": [
+   8,
+   16,
+   80,
+   26820608,
+   429065504,
+   3765269347
+  ]
+ },
+ {
+  "addr": "0x1435b8e30",
+  "sites": 2,
+  "size": 102,
+  "ninsn": 28,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "mov dword ptr [rsp + 0x2c], 0"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x143772840",
+    "YYCompareVal"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   48,
+   70
+  ]
+ },
+ {
+  "addr": "0x140396310",
+  "sites": 1,
+  "size": 126,
+  "ninsn": 33,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x143772840",
+    "YYCompareVal"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   48,
+   2147483648
+  ]
+ },
+ {
+  "addr": "0x1403c0340",
+  "sites": 1,
+  "size": 294,
+  "ninsn": 76,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x143760470",
+    "GML_call_trampoline"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   24,
+   31,
+   48,
+   64,
+   70
+  ]
+ },
+ {
+  "addr": "0x1403c0680",
+  "sites": 1,
+  "size": 84,
+  "ninsn": 25,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov ecx, dword ptr [rip + 0x52721d0]"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   32,
+   70
+  ]
+ },
+ {
+  "addr": "0x140420bc0",
+  "sites": 1,
+  "size": 463,
+  "ninsn": 136,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x143760470",
+    "GML_call_trampoline"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   24,
+   31,
+   48,
+   64,
+   70
+  ]
+ },
+ {
+  "addr": "0x1404db7d0",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 13,
+  "first": [
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rcx + 0x18], rax",
+   "mov rax, qword ptr [rsp + 0x30]"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1404dbdb0",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 13,
+  "first": [
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rcx + 0x18], rax",
+   "mov rax, qword ptr [rsp + 0x30]"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1404c9150",
+  "sites": 1,
+  "size": 105,
+  "ninsn": 31,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rdx",
+   "push rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402fa360",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   48,
+   70
+  ]
+ },
+ {
+  "addr": "0x14051d860",
+  "sites": 1,
+  "size": 561,
+  "ninsn": 164,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x10], rdx"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x143760470",
+    "GML_call_trampoline"
+   ],
+   [
+    "call",
+    "0x143760470",
+    "GML_call_trampoline"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   31,
+   48,
+   56,
+   70,
+   80,
+   96,
+   112
+  ]
+ },
+ {
+  "addr": "0x14379fe30",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 70,
+  "first": [
+   "jmp 0x143847af0",
+   "int3 ",
+   "int3 "
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "jmp",
+    "0x143847af0",
+    ""
+   ],
+   [
+    "jmp",
+    "0x1437410b0",
+    ""
+   ],
+   [
+    "jmp",
+    "0x1437410b0",
+    ""
+   ],
+   [
+    "call",
+    "0x14379d000",
+    ""
+   ],
+   [
+    "call",
+    "0x1437410b0",
+    ""
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   32,
+   1048577,
+   1048579
+  ]
+ },
+ {
+  "addr": "0x14122bcd0",
+  "sites": 1,
+  "size": 157,
+  "ninsn": 43,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   48,
+   70,
+   2147483648
+  ]
+ },
+ {
+  "addr": "0x1412ca080",
+  "sites": 1,
+  "size": 619,
+  "ninsn": 178,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x10], rdx"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x140317a40",
+    ""
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1403176d0",
+    ""
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   6,
+   8,
+   24,
+   31,
+   48,
+   70,
+   112
+  ]
+ },
+ {
+  "addr": "0x1412dcb50",
+  "sites": 1,
+  "size": 91,
+  "ninsn": 30,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   32,
+   70
+  ]
+ },
+ {
+  "addr": "0x1423c1350",
+  "sites": 1,
+  "size": 497,
+  "ninsn": 137,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x143760470",
+    "GML_call_trampoline"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   8,
+   16,
+   31,
+   70,
+   80,
+   2147483648
+  ]
+ },
+ {
+  "addr": "0x1423ecfd0",
+  "sites": 1,
+  "size": 70,
+  "ninsn": 25,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rdx"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   32,
+   70
+  ]
+ },
+ {
+  "addr": "0x1423ed0d0",
+  "sites": 1,
+  "size": 70,
+  "ninsn": 25,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rdx"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   32,
+   70
+  ]
+ },
+ {
+  "addr": "0x1428b9f40",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 3,
+  "first": [
+   "mov qword ptr [rcx], rdx",
+   "mov rax, rcx",
+   "ret "
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1428ba110",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 3,
+  "first": [
+   "mov qword ptr [rcx], rdx",
+   "mov rax, rcx",
+   "ret "
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1428ba290",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 3,
+  "first": [
+   "mov qword ptr [rcx], rdx",
+   "mov rax, rcx",
+   "ret "
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1428ba460",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 3,
+  "first": [
+   "mov qword ptr [rcx], rdx",
+   "mov rax, rcx",
+   "ret "
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1428ba5e0",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 9,
+  "first": [
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rcx + 0x18], rax",
+   "mov rax, qword ptr [rsp + 0x30]"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1428ba830",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 9,
+  "first": [
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rcx + 0x18], rax",
+   "mov rax, qword ptr [rsp + 0x30]"
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x1428baa30",
+  "sites": 1,
+  "size": 288,
+  "ninsn": 3,
+  "first": [
+   "mov qword ptr [rcx], rdx",
+   "mov rax, rcx",
+   "ret "
+  ],
+  "strs": [],
+  "calls": [],
+  "imports": [],
+  "imms": []
+ },
+ {
+  "addr": "0x142be7070",
+  "sites": 1,
+  "size": 533,
+  "ninsn": 153,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi"
+  ],
+  "strs": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x143763c70",
+    "INT32_RValue"
+   ],
+   [
+    "call",
+    "0x143760080",
+    "YYError"
+   ],
+   [
+    "call",
+    "0x143760080",
+    "YYError"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   31,
+   32,
+   64,
+   70,
+   80,
+   16777215
+  ]
+ },
+ {
+  "addr": "0x142df3860",
+  "sites": 1,
+  "size": 234,
+  "ninsn": 70,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi"
+  ],
+  "strs": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ],
+  "calls": [
+   [
+    "call",
+    "0x143763c70",
+    "INT32_RValue"
+   ],
+   [
+    "call",
+    "0x143760080",
+    "YYError"
+   ],
+   [
+    "call",
+    "0x143760080",
+    "YYError"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   32,
+   70,
+   16777215
+  ]
+ },
+ {
+  "addr": "0x142df3a30",
+  "sites": 1,
+  "size": 91,
+  "ninsn": 30,
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx]"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   31,
+   32,
+   70
+  ]
+ },
+ {
+  "addr": "0x142f017c0",
+  "sites": 1,
+  "size": 459,
+  "ninsn": 135,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x14375d940",
+    "GCroot_push"
+   ],
+   [
+    "call",
+    "0x143761370",
+    "YYObject_ctor"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x14375d890",
+    "GCroot_pop"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   24,
+   31,
+   48,
+   70,
+   80
+  ]
+ },
+ {
+  "addr": "0x142f0f770",
+  "sites": 1,
+  "size": 459,
+  "ninsn": 135,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x14375d940",
+    "GCroot_push"
+   ],
+   [
+    "call",
+    "0x143761370",
+    "YYObject_ctor"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x14375d890",
+    "GCroot_pop"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   24,
+   31,
+   48,
+   70,
+   80
+  ]
+ },
+ {
+  "addr": "0x142f23e10",
+  "sites": 1,
+  "size": 459,
+  "ninsn": 135,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x14375d940",
+    "GCroot_push"
+   ],
+   [
+    "call",
+    "0x143761370",
+    "YYObject_ctor"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x14375d890",
+    "GCroot_pop"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   24,
+   31,
+   48,
+   70,
+   80
+  ]
+ },
+ {
+  "addr": "0x1431a34e0",
+  "sites": 1,
+  "size": 249,
+  "ninsn": 65,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402fa400",
+    "RValue_add"
+   ],
+   [
+    "call",
+    "0x140317a40",
+    ""
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   6,
+   31,
+   64,
+   70
+  ]
+ },
+ {
+  "addr": "0x1434b1b50",
+  "sites": 1,
+  "size": 671,
+  "ninsn": 192,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402fa400",
+    "RValue_add"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   31,
+   32,
+   64,
+   70,
+   80,
+   112,
+   2147483648
+  ]
+ },
+ {
+  "addr": "0x1434b21e0",
+  "sites": 1,
+  "size": 671,
+  "ninsn": 192,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402fa400",
+    "RValue_add"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   31,
+   32,
+   64,
+   70,
+   80,
+   112,
+   2147483648
+  ]
+ },
+ {
+  "addr": "0x1434b2870",
+  "sites": 1,
+  "size": 671,
+  "ninsn": 192,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402fa400",
+    "RValue_add"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   31,
+   32,
+   64,
+   70,
+   80,
+   112,
+   2147483648
+  ]
+ },
+ {
+  "addr": "0x1434b4340",
+  "sites": 1,
+  "size": 671,
+  "ninsn": 192,
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi"
+  ],
+  "strs": [],
+  "calls": [
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x143774890",
+    "varidx_bounds"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402f7890",
+    "RValue_copyctor"
+   ],
+   [
+    "call",
+    "0x1402fa400",
+    "RValue_add"
+   ],
+   [
+    "call",
+    "0x1402f7910",
+    "FREE_RValue__Pre"
+   ]
+  ],
+  "imports": [],
+  "imms": [
+   5,
+   31,
+   32,
+   64,
+   70,
+   80,
+   112,
+   2147483648
+  ]
+ }
+]

@@ -1,0 +1,761 @@
+{
+ "0x143760470": {
+  "addr": "0x143760470",
+  "confidence": "high",
+  "semantics": "GML script-call trampoline. Signature (Win64): f(CInstance* self /*rcx*/, CInstance* other /*rdx*/, RValue* result /*r8*/, int argc /*r9d*/, int script_index /*arg5 @rbp+0x60*/, RValue** args /*arg6 @rbp+0x68*/) -> returns result in rax. Steps: (1) entry = *(char**)0x1459a4a10 + script_index*24 -- a table of 24-byte descriptors; (2) alloca(argc*16) via __chkstk at 0x143b444b0, giving a flat RValue[] on the stack; (3) for i<argc copy 16 bytes from *args[i] into flat[i] (movups) -- flattens RValue** into the RValue* the callee ABI wants; (4) if result->kind is refcounted ((1<<(kind&0x1f)) & 0x46) call FREE_RValue__Pre(result) at 0x1402f7910; (5) result->value=0, result->flags=0, result->kind=5 (VALUE_UNDEFINED); (6) save global 0x145781968, set it to entry (current-script context); (7) call through entry+0x8 with (result, self, other, argc, flatargs); (8) restore global 0x145781968; (9) return result.",
+  "evidence": "lea r10,[rax+rax*2] then lea r14,[rax+r10*8] == base + index*24, fixing a 24-byte descriptor table at global 0x1459a4a10. shl rax,4 + call 0x143b444b0 + sub rsp,rax is alloca(argc*sizeof(RValue)); 0x143b444b0 disassembles to the classic __chkstk probe. The movups [rax] -> [rdx-0x10] loop with cmp rcx,r15 copies argc 16-byte RValues dereferenced from an array of pointers at arg6. test dl,0x46 + call 0x1402f7910 is the already-identified FREE_RValue__Pre refcount guard. mov DWORD PTR [rdi+0xc],0x5 matches VALUE_UNDEFINED=5 confirmed in YYRValue.h:17. The indirect call QWORD PTR [r14+0x8] receives rcx=result, rdx=self, r8=other, r9=argc, [rsp+0x20]=flatargs, which is exactly GML_Call from YYGML.h:159: void(*)(RValue& Result, CInstance* selfinst, CInstance* otherinst, int argc, RValue* arg). Note the typedef takes a FLAT RValue* while the caller supplies RValue**, which is precisely what the copy loop exists to convert. Save/restore of global 0x145781968 around the call is a current-script context stack.",
+  "bindable": true,
+  "notes": "Binding is straightforward: read entry = *(uint64_t*)0x1459a4a10 + index*24, flatten the args, set result to undefined, then rt_call_indirect on MEM64(entry+8) -- the stored pointer is a guest .text address, so the existing dispatch table resolves it to the lifted gml_Script_* function. Both 0x1459a4a10 (table base) and 0x145781968 (context) sit in the BSS tail of .data and are zero at load, populated during runner init, so a binding must tolerate a null table before init has run. Stack cookie global 0x145631be8 and the check helper 0x143b44470 are MSVC /GS boilerplate and can be ignored by a reimplementation. This shape had no aliases in the cluster analysis."
+ },
+ "0x1402f7a70": {
+  "addr": "0x1402f7a70",
+  "sites": 751,
+  "confidence": "high",
+  "semantics": "RValue* SetRealFromInt(RValue* dest /*rcx*/, int32 v /*edx*/): dest->kind=VALUE_REAL(0); dest->val=(double)v; returns dest.",
+  "evidence": "movd xmm0,edx; cvtdq2pd; mov DWORD[rcx+0xc],0; movsd [rcx],xmm0; mov rax,rcx; ret.",
+  "bindable": true
+ },
+ "0x14037d2c0": {
+  "addr": "0x14037d2c0",
+  "sites": 947,
+  "confidence": "high",
+  "semantics": "Same as 0x1402f7a70: dest->kind=VALUE_REAL(0); dest->val=(double)(int32)edx. Extra stack bookkeeping only.",
+  "evidence": "xor eax,eax; mov [rcx+0xc],eax; movd xmm0,edx; cvtdq2pd; movsd [rcx],xmm0. Aliases 0x140320bb0,0x140320b30.",
+  "bindable": true
+ },
+ "0x1402fa350": {
+  "addr": "0x1402fa350",
+  "sites": 2298,
+  "confidence": "high",
+  "semantics": "Tail-jump thunk to 0x143763c70 == INT32_RValue(RValue const*). Identical semantics.",
+  "evidence": "single instruction: jmp 0x143763c70.",
+  "bindable": true
+ },
+ "0x143787a00": {
+  "addr": "0x143787a00",
+  "sites": 87,
+  "confidence": "high",
+  "semantics": "double clamp(double v /*xmm0*/, double lo /*xmm1*/, double hi /*xmm2*/) = min(max(lo,v),hi); result in xmm0.",
+  "evidence": "maxsd xmm1,xmm0; minsd xmm2,xmm1; movaps xmm0,xmm2; ret.",
+  "bindable": true
+ },
+ "0x1437612b0": {
+  "addr": "0x1437612b0",
+  "sites": 10284,
+  "confidence": "high",
+  "semantics": "Field setter: *(uint64*)(rcx+0x20) = rdx. Two instructions, no side effects.",
+  "evidence": "mov [rcx+0x20],rdx ; ret",
+  "bindable": true
+ },
+ "0x1437952b0": {
+  "addr": "0x1437952b0",
+  "sites": 1103,
+  "confidence": "high",
+  "semantics": "Packs a colour: global32[0x1455aff48] = (byte global[0x1455aff4c] << 24) | (ecx & 0xffffff). Sets current packed ARGB draw colour from RGB arg + global alpha.",
+  "evidence": "mov eax,[0x1455aff4c]; and ecx,0xffffff; shl eax,24; or eax,ecx; mov [0x1455aff48],eax",
+  "bindable": true
+ },
+ "0x1437b6960": {
+  "addr": "0x1437b6960",
+  "sites": 800,
+  "confidence": "high",
+  "semantics": "Pure tail-jump thunk to 0x1439081c0. No own behaviour.",
+  "evidence": "jmp 0x1439081c0",
+  "bindable": true
+ },
+ "0x1402f7a40": {
+  "addr": "0x1402f7a40",
+  "sites": 722,
+  "confidence": "high",
+  "semantics": "RValue copy-construct, same semantics as already-bound 0x1402f7890: dest(rcx) kind/flags := src(rdx); if refcounted tail-jumps to 0x1402f7890 else raw value copy. Bind as alias of 0x1402f7890.",
+  "evidence": "mov [r8+0xc],kind; test al,0x46; jmp 0x1402f7890",
+  "bindable": true
+ },
+ "0x14030be70": {
+  "addr": "0x14030be70",
+  "sites": 628,
+  "confidence": "high",
+  "semantics": "RValue LESS-THAN: calls YYCompareVal(0x143772840) with epsilon from [0x1455af068] and r9b=1; if result == -2 (incomparable) returns 0, else returns (result < 0) via sets al.",
+  "evidence": "call 0x143772840; cmp eax,-2 -> 0; test ecx,ecx; sets al",
+  "bindable": true
+ },
+ "0x1437b6950": {
+  "addr": "0x1437b6950",
+  "sites": 582,
+  "confidence": "high",
+  "semantics": "Pure tail-jump thunk to 0x143908150.",
+  "evidence": "jmp 0x143908150",
+  "bindable": true
+ },
+ "0x1437612c0": {
+  "addr": "0x1437612c0",
+  "sites": 306,
+  "confidence": "high",
+  "semantics": "Guarded pop from a pointer stack: if [rcx+0x10]==0 return false; [rcx+0x18] -= 8; load v=*[rcx+0x18]; if v==0 return false; *rdx = v; return true. Returns bool in al, pops into out-param rdx.",
+  "evidence": "cmp [rcx+0x10],0; add [rcx+0x18],-8; mov [rdx],rcx; mov al,1",
+  "bindable": true
+ },
+ "0x1402f7b30": {
+  "addr": "0x1402f7b30",
+  "sites": 132,
+  "confidence": "high",
+  "semantics": "Set RValue to boolean: release old value if refcounted (call 0x1402f7910), set kind=0xd (BOOL), store 1.0 (constant at 0x144f4c6c0) when dl!=0 else 0.0. Args rcx=RValue*, dl=bool. Returns rcx.",
+  "evidence": "test r8b,0x46 -> 0x1402f7910; [rbx+0xc]=0xd; movsd 1.0/0.0",
+  "bindable": true
+ },
+ "0x1437b6970": {
+  "addr": "0x1437b6970",
+  "sites": 8,
+  "confidence": "high",
+  "semantics": "Pure tail-jump thunk to 0x1439081f0.",
+  "evidence": "jmp 0x1439081f0",
+  "bindable": true
+ },
+ "0x143760080": {
+  "addr": "0x143760080",
+  "sites": 6580,
+  "confidence": "high",
+  "semantics": "Variadic diagnostic/error reporter: YYError-style. Spills rcx/rdx/r8/r9 to shadow space (varargs), 0x450 stack buffer for formatting, stack cookie, gated on global byte 0x14577b693, sets sticky flag 0x1459a4962=1.",
+  "evidence": "classic Win64 varargs spill + large format buffer; receives the 'Variable Index [%d] out of range' and 'unable to add a number to string' format strings from callers",
+  "bindable": true
+ },
+ "0x1402f7880": {
+  "addr": "0x1402f7880",
+  "sites": 4957,
+  "confidence": "high",
+  "semantics": "Vtable thunk: mov rax,[rcx]; jmp [rax+0x10]. Tail-dispatch through receiver vtable slot +0x10.",
+  "evidence": "7-byte function, exact sibling of already-bound 0x1402fa230 which uses slot +0x8",
+  "bindable": true
+ },
+ "0x1402fa260": {
+  "addr": "0x1402fa260",
+  "sites": 4791,
+  "confidence": "high",
+  "semantics": "RValue* MakeTaggedHandle(RValue* dst /*rcx*/, uint32 packed /*edx*/): dst->kind=0xf; tag = ((packed>>24)&0xff)==0x0e ? 0x4000001 : (1<<24); dst->value = ((uint64)tag<<32) | (packed & 0xffffff). Returns dst.",
+  "evidence": "pure arithmetic/stores, no calls, no external state",
+  "bindable": true
+ },
+ "0x143773540": {
+  "addr": "0x143773540",
+  "sites": 1827,
+  "confidence": "high",
+  "semantics": "bool DispatchIndexed(rcx, int index /*edx*/, r8d, RValue* out /*r9*/): sets out->kind=0xffffff (VALUE_UNSET); if (unsigned)index > 0x270f (9999) return false; else tail-jump through table at 0x145781c28 with 32-byte stride (entry[0] is the handler pointer).",
+  "evidence": "jmp QWORD PTR [rax+r11] with rax=index<<5, r11=0x145781c28; xor al,al;ret on out-of-range",
+  "bindable": true
+ },
+ "0x14030b950": {
+  "addr": "0x14030b950",
+  "sites": 1525,
+  "confidence": "high",
+  "semantics": "RValue* RValue_AddInt(RValue* v /*rcx*/, int32 n /*edx*/): in-place add dispatching on kind&0xffffff \u2014 REAL(0): kind=0, val += (double)n; INT32(7): 32-bit add; INT64(10): += (int64)n; STRING(1)/other: calls error reporter 0x143760080 with 'unable to add a number to string'. Returns v.",
+  "evidence": "kind dispatch chain test/sub 1/sub 6/sub 3/cmp 3; three distinct add tails; error string at 0x144f4c340 read directly",
+  "bindable": true
+ },
+ "0x1402f7bc0": {
+  "addr": "0x1402f7bc0",
+  "sites": 806,
+  "confidence": "high",
+  "semantics": "bool RValue_EqualsInt(const RValue* v /*rcx*/, int32 n /*edx*/): builds temp RValue{kind=0, val=(double)n}, calls YYCompareVal(0x143772840)(v, &temp, eps, 0), returns (result==0); releases temp if refcounted.",
+  "evidence": "calls already-identified YYCompareVal; sete bl on zero result; epsilon constant loaded from 0x1455af068",
+  "bindable": true
+ },
+ "0x1403175a0": {
+  "addr": "0x1403175a0",
+  "sites": 664,
+  "confidence": "high",
+  "semantics": "YYObjectBase* RValue_AsObject(const RValue* v): return ((v->kind & 0xffffff) == 6 /*VALUE_OBJECT*/) ? (void*)v->value : NULL.",
+  "evidence": "exact match for RValue::asObject() in YYRValue.h; 7 instructions, no calls",
+  "bindable": true
+ },
+ "0x143b43bc0": {
+  "addr": "0x143b43bc0",
+  "sites": 381,
+  "confidence": "high",
+  "semantics": "Mutex/critical-section acquire: EnterCriticalSection(&global CS at 0x1459dfa40), then reads global 0x145631bd0. Plausibly LOCK_RVALUE_MUTEX.",
+  "evidence": "IAT target 0x14419c268 resolves to KERNEL32!EnterCriticalSection",
+  "bindable": true
+ },
+ "0x143b43d30": {
+  "addr": "0x143b43d30",
+  "sites": 8280,
+  "aliases": [
+   "0x143b43d30"
+  ],
+  "confidence": "high",
+  "semantics": "void ehvec_dtor_iter(void* base /*rcx*/, size_t elemsize /*rdx*/, size_t count /*r8*/, void(*dtor)(void*) /*r9*/): walk the array backwards from base+elemsize*count, calling dtor on each element pointer via the CFG dispatch thunk at [0x14419cb70]. Sets an EH unwind state byte before/after.",
+  "evidence": "rdi=rdx*r8+rcx computes end; loop decrements rdi by rsi(elemsize) and calls through __guard_dispatch_icall_fptr; classic MSVC 'eh vector destructor iterator'",
+  "bindable": true
+ },
+ "0x140307990": {
+  "addr": "0x140307990",
+  "sites": 8270,
+  "aliases": [
+   "0x140307990"
+  ],
+  "confidence": "high",
+  "semantics": "RValue* ARRAY_RVAL(RValue* arr /*rcx*/, int index /*edx*/): if kind(arr)==VALUE_ARRAY(2) and [arr]!=NULL and 0<=index<[ref+0x24] (length), return [ref+0x8] + index*16 (element address). Otherwise branches to error/fallback paths.",
+  "evidence": "kind&0xffffff cmp 2; bounds vs [rcx+0x24]; shl rax,4 (sizeof RValue) + [rcx+8]; matches ARRAY_RVAL_RValue(RValue const*,int) in libyoyo.a",
+  "bindable": true
+ },
+ "0x1402fa2a0": {
+  "addr": "0x1402fa2a0",
+  "sites": 3431,
+  "aliases": [
+   "0x1402fa2a0"
+  ],
+  "confidence": "high",
+  "semantics": "RValue* SET_RValue_Real_FromInt(RValue* dst /*rcx*/, int32 v /*edx*/): if kind(dst) is refcounted ((1<<kind)&0x46) call FREE_RValue__Pre(dst); then dst->value = (double)v (cvtdq2pd), dst->kind = VALUE_REAL(0). Returns dst.",
+  "evidence": "movd xmm0,edi; cvtdq2pd; mov [rbx+0xc],0; movsd [rbx],xmm0; calls 0x1402f7910",
+  "bindable": true
+ },
+ "0x1402fa360": {
+  "addr": "0x1402fa360",
+  "sites": 2206,
+  "aliases": [
+   "0x1402fa360",
+   "0x1403d5a20"
+  ],
+  "confidence": "high",
+  "semantics": "RValue* RValue_Increment(RValue* v /*rcx*/): the '++' operator. REAL: value += 1.0. STRING: value = REAL_RValue_Ex(v) + 1.0 and kind becomes REAL(0). INT32: inc the int32 in place. INT64/BOOL have their own cases. Unsupported kinds call the operator-error helper 0x1402fa840 with the literal '++'. Returns v.",
+  "evidence": "kind chain 0/1/7/10/13; addsd of constant 1.0 at 0x144f4c6c0; 'inc DWORD PTR [rcx]' for INT32; error string '++' at 0x144f4c33c",
+  "bindable": true
+ },
+ "0x1402f7ba0": {
+  "addr": "0x1402f7ba0",
+  "sites": 1032,
+  "aliases": [
+   "0x1402f7ba0"
+  ],
+  "confidence": "high",
+  "semantics": "bool RValue_Equal(RValue* a /*rcx*/, RValue* b /*rdx*/): returns YYCompareVal(a, b, epsilon=[0x1455af068], false) == 0.",
+  "evidence": "movsd xmm2,[0x1455af068]; xor r9d,r9d; call 0x143772840 (YYCompareVal); test eax,eax; sete al",
+  "bindable": true
+ },
+ "0x1402fa340": {
+  "addr": "0x1402fa340",
+  "sites": 570,
+  "aliases": [
+   "0x1402fa340"
+  ],
+  "confidence": "high",
+  "semantics": "Tail-jump thunk: jmp BOOL_RValue (0x1437625c0). Same semantics as BOOL_RValue(RValue const*).",
+  "evidence": "single 'jmp 0x1437625c0'",
+  "bindable": true
+ },
+ "0x1403175d0": {
+  "addr": "0x1403175d0",
+  "sites": 410,
+  "aliases": [
+   "0x1403175d0"
+  ],
+  "confidence": "high",
+  "semantics": "RValue* SET_RValue_Real(RValue* dst /*rcx*/, double v /*xmm1*/): if kind(dst) is refcounted call FREE_RValue__Pre(dst); then dst->value = v, dst->kind = VALUE_REAL(0). Returns dst.",
+  "evidence": "test dl,0x46 -> call 0x1402f7910; movsd [rbx],xmm6(=xmm1); mov [rbx+0xc],0",
+  "bindable": true
+ },
+ "0x1402fa5c0": {
+  "addr": "0x1402fa5c0",
+  "sites": 313,
+  "aliases": [
+   "0x1402fa5c0"
+  ],
+  "confidence": "high",
+  "semantics": "bool RValue_NotEqual(RValue* a /*rcx*/, RValue* b /*rdx*/): returns YYCompareVal(a, b, epsilon=[0x1455af068], false) != 0. Identical to 0x1402f7ba0 except setne.",
+  "evidence": "same body as 0x1402f7ba0 with setne instead of sete",
+  "bindable": true
+ },
+ "0x1402f8180": {
+  "addr": "0x1402f8180",
+  "sites": 9320,
+  "confidence": "high",
+  "bindable": true,
+  "semantics": "RValue default-construct. dst=rcx. Sets kind(+0xc)=0xffffff (VALUE_UNSET) and value(+0)=0; returns dst in rax.",
+  "evidence": "mov [rcx+0xc],0xffffff / mov rax,rcx / mov qword [rcx],0 / ret. 4 instructions, no calls."
+ },
+ "0x1403078f0": {
+  "addr": "0x1403078f0",
+  "sites": 1237,
+  "confidence": "high",
+  "bindable": true,
+  "semantics": "RValue construct-from-bool. dst=rcx, bool in dl. kind=0xd (VALUE_BOOL); value stored as DOUBLE via cvtdq2pd (not an integer). Returns dst in rax.",
+  "evidence": "movzx eax,dl / mov [rcx+0xc],0xd / movd xmm0,eax / cvtdq2pd / movsd [rcx],xmm0 / ret."
+ },
+ "0x140320af0": {
+  "addr": "0x140320af0",
+  "sites": 246,
+  "aliases": [
+   "0x140320b70",
+   "0x140328cd0",
+   "0x14036ba80"
+  ],
+  "confidence": "high",
+  "bindable": true,
+  "semantics": "RValue construct-from-double. dst=rcx, double in xmm1. kind=0 (VALUE_REAL); value=xmm1.",
+  "evidence": "xor eax,eax / mov [rcx+0xc],eax / movsd [rcx],xmm1. Covers 4 byte-identical aliases."
+ },
+ "0x1402f8170": {
+  "addr": "0x1402f8170",
+  "sites": 837,
+  "confidence": "high",
+  "bindable": true,
+  "semantics": "Alias of BOOL_RValue. Single unconditional tail-jump to 0x1437625c0.",
+  "evidence": "jmp 0x1437625c0 (already identified as BOOL_RValue)."
+ },
+ "0x1402f7a20": {
+  "addr": "0x1402f7a20",
+  "sites": 14,
+  "confidence": "high",
+  "bindable": true,
+  "semantics": "FREE_RValue guard, tail-jump form. If (1<<(kind&0x1f)) & 0x46 then tail-jump FREE_RValue__Pre(rcx), else return. Same semantics as the already-bound 0x1402f79f0.",
+  "evidence": "test dl,0x46 / jmp 0x1402f7910. Identical refcount-kind mask."
+ },
+ "0x1402f7870": {
+  "addr": "0x1402f7870",
+  "sites": 162,
+  "confidence": "high",
+  "bindable": true,
+  "semantics": "Unwind frame pop. MEM64(0x1459e3a70) = MEM64(rcx) -- restores the saved SEH frame-list head from the frame record. No other effects.",
+  "evidence": "mov rax,[rcx] / mov [rip->0x1459e3a70],rax / ret. 0x1459e3a70 is the frame-list head already seen in lifted prologues."
+ },
+ "0x143787830": {
+  "addr": "0x143787830",
+  "sites": 332,
+  "confidence": "high",
+  "bindable": true,
+  "semantics": "fabs(double). xmm0 = xmm0 & 0x7fffffffffffffff.",
+  "evidence": "andps xmm0,[0x144f4d8f0]; that constant verified = ffffffffffffff7f ffffffffffffff7f i.e. lo64 0x7fffffffffffffff (sign-clear mask)."
+ },
+ "0x140320ae0": {
+  "addr": "0x140320ae0",
+  "sites": 187,
+  "confidence": "high",
+  "semantics": "Pure alias of INT64_RValue (0x143763df0).",
+  "evidence": "Single instruction: jmp 0x143763df0, then int3 padding.",
+  "bindable": true
+ },
+ "0x1437b6870": {
+  "addr": "0x1437b6870",
+  "sites": 24,
+  "confidence": "high",
+  "semantics": "uint8 f(uint64 x /*rcx*/): returns (x >> 8) & 0xff. Extracts byte 1 of a packed handle/tag.",
+  "evidence": "sar rcx,0x8 ; movzx eax,cl ; ret. Three instructions, no memory access.",
+  "bindable": true
+ },
+ "0x140320bf0": {
+  "addr": "0x140320bf0",
+  "sites": 18,
+  "confidence": "high",
+  "semantics": "bool f(RValue* v /*rcx*/, int64 n /*rdx*/): builds a temporary INT64 RValue (kind 0xa) on the stack holding n, calls YYCompareVal(v, &tmp, 1e-05, 0) and returns (result == 0). RValue-equals-int64.",
+  "evidence": "mov DWORD [rsp+0x2c],0xa (VALUE_INT64); mov [rsp+0x20],rdx; movsd xmm2,[0x1455af068] (1e-05); lea rdx,[rsp+0x20]; call 0x143772840 (YYCompareVal); test eax,eax; sete bl.",
+  "bindable": true
+ },
+ "0x140328d10": {
+  "addr": "0x140328d10",
+  "sites": 7,
+  "confidence": "high",
+  "semantics": "bool f(RValue* v /*rcx*/, double d /*xmm1*/): builds a temporary REAL RValue (kind 0) on the stack holding d, calls YYCompareVal(v,&tmp,1e-05,true) and tests the result. RValue-compare-against-double.",
+  "evidence": "mov DWORD [rsp+0x2c],0x0 (VALUE_REAL); movsd [rsp+0x20],xmm1; mov r9b,1; movsd xmm2,[0x1455af068]; lea rdx,[rsp+0x20]; call 0x143772840.",
+  "bindable": true
+ },
+ "0x1403c0650": {
+  "addr": "0x1403c0650",
+  "sites": 1,
+  "confidence": "high",
+  "semantics": "Struct field initialiser: copies three 8-byte stack arguments ([rsp+0x28/0x30/0x38]) into the object at rcx offsets +0x18/+0x20/+0x28, returns rcx in rax.",
+  "evidence": "mov rax,[rsp+0x28]; mov [rcx+0x18],rax; (repeat +0x30->+0x20, +0x38->+0x28); mov rax,rcx.",
+  "bindable": true
+ },
+ "0x1404db4f0": {
+  "addr": "0x1404db4f0",
+  "sites": 1,
+  "confidence": "high",
+  "semantics": "Struct field initialiser: copies three 8-byte stack arguments ([rsp+0x28/0x30/0x38]) into the object at rcx offsets +0x18/+0x20/+0x28, returns rcx in rax.",
+  "evidence": "mov rax,[rsp+0x28]; mov [rcx+0x18],rax; (repeat +0x30->+0x20, +0x38->+0x28); mov rax,rcx.",
+  "bindable": true
+ },
+ "0x1404dbac0": {
+  "addr": "0x1404dbac0",
+  "sites": 1,
+  "confidence": "medium",
+  "semantics": "Same struct-field-initialiser family as 0x1403c0650 but copies an additional argument from [rsp+0x40]; wider variant.",
+  "evidence": "Identical opening three copies, then mov rax,[rsp+0x40] continuing the sequence.",
+  "bindable": true
+ },
+ "0x1403179a0": {
+  "addr": "0x1403179a0",
+  "sites": 553,
+  "confidence": "high",
+  "semantics": "RValue binary DIVISION wrapper. dest=rcx: copy-construct a temp from src via RValue_copyctor, apply 0x1403176d0 (RValue division, identified in batch 3), then FREE_RValue__Pre the temp.",
+  "evidence": "Calls RValue_copyctor(0x1402f7890) -> 0x1403176d0 -> FREE_RValue__Pre(0x1402f7910); 0x1403176d0 is the divsd member of the arithmetic family.",
+  "bindable": true
+ },
+ "0x1403175c0": {
+  "addr": "0x1403175c0",
+  "sites": 99,
+  "confidence": "high",
+  "semantics": "Set RValue to REAL from a double. *(double*)rcx = xmm1; rcx->kind = 0 (VALUE_REAL); returns dest in rax. Does NOT release the previous value.",
+  "evidence": "movsd [rcx],xmm1; mov rax,rcx; mov dword [rcx+0xc],0; ret -- four instructions, no refcount path.",
+  "bindable": true
+ },
+ "0x1437b6860": {
+  "addr": "0x1437b6860",
+  "sites": 24,
+  "confidence": "high",
+  "semantics": "Extract byte at bits 16-23: returns (uint8)(rcx >> 16). Three instructions.",
+  "evidence": "sar rcx,0x10; movzx eax,cl; ret.",
+  "bindable": true
+ },
+ "0x143b49410": {
+  "addr": "0x143b49410",
+  "sites": 19,
+  "confidence": "high",
+  "semantics": "MSVC memcpy/memmove intrinsic: size-dispatched block copy with a 0xf threshold and SSE paths.",
+  "evidence": "lea r10,[rip-...] jump table, cmp r8,0xf size dispatch, 1653-byte vectorised body -- standard CRT memmove shape.",
+  "bindable": true
+ },
+ "0x140499b60": {
+  "addr": "0x140499b60",
+  "sites": 826,
+  "confidence": "high",
+  "semantics": "Compound add-assign '+=' on RValue: dst(rcx) += src(rdx), kind-dispatched; on type error calls operator-error helper with the literal '+='.",
+  "evidence": "Passes literal '+=' to 0x1402fa840; references 'unable to add a number to string'; calls FREE_RValue__Pre + error reporter.",
+  "bindable": true
+ },
+ "0x14030b940": {
+  "addr": "0x14030b940",
+  "sites": 195,
+  "confidence": "high",
+  "semantics": "Second emission of compound add-assign '+=' (different TU, same semantics as 0x140499b60).",
+  "evidence": "Same '+=' literal and same 'unable to add a number to string' string; same callee set.",
+  "bindable": true
+ },
+ "0x14030ba90": {
+  "addr": "0x14030ba90",
+  "sites": 37,
+  "confidence": "high",
+  "semantics": "Compound modulo-assign '%=' on RValue: dst(rcx) %= src(rdx); raises 'unable to mod by 0' on zero divisor.",
+  "evidence": "Passes literal '%=' to operator-error helper; three references to 'unable to mod by 0'; calls REAL_RValue_Ex twice.",
+  "bindable": true
+ },
+ "0x1404edea0": {
+  "addr": "0x1404edea0",
+  "sites": 43,
+  "confidence": "high",
+  "semantics": "RValue equality: YYCompareVal(rcx,rdx,epsilon) then sete -> bool in al.",
+  "evidence": "Calls YYCompareVal (0x143772840) then FREE_RValue__Pre; result materialised with sete.",
+  "bindable": true
+ },
+ "0x14033bbf0": {
+  "addr": "0x14033bbf0",
+  "sites": 6,
+  "confidence": "high",
+  "semantics": "RValue equality (duplicate emission of the sete comparison form).",
+  "evidence": "Same YYCompareVal+FREE_RValue+sete skeleton as 0x1404edea0.",
+  "bindable": true
+ },
+ "0x14033bb90": {
+  "addr": "0x14033bb90",
+  "sites": 5,
+  "confidence": "high",
+  "semantics": "RValue equality (duplicate emission).",
+  "evidence": "Same YYCompareVal+sete skeleton.",
+  "bindable": true
+ },
+ "0x140499cc0": {
+  "addr": "0x140499cc0",
+  "sites": 3,
+  "confidence": "high",
+  "semantics": "RValue greater-than: YYCompareVal then setg -> bool in al.",
+  "evidence": "YYCompareVal+FREE_RValue, result via setg.",
+  "bindable": true
+ },
+ "0x1423e0100": {
+  "addr": "0x1423e0100",
+  "sites": 1,
+  "confidence": "high",
+  "semantics": "RValue greater-than (duplicate emission).",
+  "evidence": "Same YYCompareVal+setg skeleton.",
+  "bindable": true
+ },
+ "0x143787f00": {
+  "addr": "0x143787f00",
+  "sites": 493,
+  "confidence": "high",
+  "semantics": "GML random(x): returns rand_unit()*x. Arg double in xmm0, result xmm0.",
+  "evidence": "Loads 1.0 from 0x144f4c6c0, calls RNG 0x143898bb0 (which ucomisd's against 1.0 and cvtsi2sd's an integer draw), then mulsd by the saved argument.",
+  "bindable": true
+ },
+ "0x14033bb60": {
+  "addr": "0x14033bb60",
+  "sites": 319,
+  "confidence": "high",
+  "semantics": "Array copy-on-write clone then GC-root registration: r = ArrayCOWClone(rcx); GCRootPush(**rcx); return r.",
+  "evidence": "Calls 0x143762290 (array COW clone) then 0x14375d940 (GC root push); returns the clone in rax.",
+  "bindable": true
+ },
+ "0x143787940": {
+  "addr": "0x143787940",
+  "sites": 1,
+  "confidence": "high",
+  "semantics": "Default-construct RValue to REAL 0: sets kind(+0xc)=0 and value(+0)=0 on rcx.",
+  "evidence": "xor eax,eax; mov [rcx+0xc],eax; mov [rcx],rax.",
+  "bindable": true
+ },
+ "0x143b44050": {
+  "addr": "0x143b44050",
+  "sites": 8256,
+  "confidence": "high",
+  "semantics": "MSVC __ehvec_ctor_iter -- EH array constructor iterator. Args (Win64): rcx=base pointer, rdx=element size, r8=element count, r9=per-element callback (constructor). Walks the array FORWARD from base, invoking callback(elem) once per element and advancing the pointer by element size each iteration, for count iterations. Maintains unwind state for the EH funclet: the homed rcx slot tracks the current element pointer, a frame local tracks the running index, and a byte flag is set to 1 on normal completion. The documented 5th parameter (destructor, stack) is referenced only by the unwind funclet, not by this body. Forward sibling of the eh vector DESTRUCTOR iterator at 0x143b43d30 (reverse walk).",
+  "evidence": "Loop at 0x143b44081: cmp rbx,r14 / je exit; rcx=rdi (current ptr); rax=r15 (callback from r9); rdx=[rip+0x658add]=0x14419cb70; call rdx; add rdi,rsi (ptr += elemsize); inc rbx. The call target 0x14419cb70 is confirmed as GuardCFDispatchFunctionPointer in the PE Load Config directory (GuardFlags=0x100), i.e. a Control Flow Guard dispatch where the real callee is passed in RAX -- so the actual call is to the r9 argument. Frame locals [rsp+0x28] (index) and [rsp+0x20] (done byte) are zeroed in the prologue via [rax-0x20]/[rax-0x28] and [rsp+0x20] is set to 1 immediately before the epilogue, the standard MSVC EH array-iterator unwind bookkeeping. Not a GameMaker primitive: no RValue kind tests, no 0xffffff mask, no strings, and its immediate neighbours are CRT/EH machinery.",
+  "bindable": true,
+  "notes": "Bindable and simple: loop count times calling rt_call_indirect(c, r9) with rcx=current element pointer, advancing by rdx. CFG indirection is a Windows hardening detail with no analogue in the recomp and can be dropped. Caveat: the exception-unwind behaviour (destroying the already-constructed prefix if a constructor throws) cannot be reproduced without C++ EH support, but lifted code does not propagate exceptions, so only the happy path matters."
+ },
+ "0x1402fa840": {
+  "addr": "0x1402fa840",
+  "sites": 1702,
+  "confidence": "high",
+  "semantics": "operator_type_error(const char* op /*rcx*/, RValue* lhs /*rdx*/, RValue* rhs /*r8*/): stringifies both operands via 0x1402fa740, reports via YYError with format 'invalid type for %s lhs=%s (type=%d), rhs=%s (type=%d)', then frees temps via 0x143766150. Any caller of this IS an operator implementation and passes its name as arg0.",
+  "evidence": "hand-verified disassembly + string literals",
+  "bindable": true
+ },
+ "0x14030be10": {
+  "addr": "0x14030be10",
+  "sites": 280,
+  "confidence": "high",
+  "semantics": "bool RValue_eq_int32(RValue* lhs /*rcx*/, int32 rhs /*edx*/): converts rhs via movd+cvtdq2pd to double, calls YYCompareVal with epsilon, 'sete' on result==0; releases temp if refcounted (mask 0x46).",
+  "evidence": "hand-verified disassembly + string literals",
+  "bindable": true
+ },
+ "0x143b60270": {
+  "addr": "0x143b60270",
+  "sites": 201,
+  "confidence": "high",
+  "semantics": "CRT fmod(double,double) - IEEE-754 exponent handling (0x3ff/0x400/0x7ff masks), literal 'fmod'. Not a GameMaker primitive; bind to C fmod().",
+  "evidence": "hand-verified disassembly + string literals",
+  "bindable": true
+ },
+ "0x143787a20": {
+  "addr": "0x143787a20",
+  "sites": 7,
+  "confidence": "high",
+  "semantics": "Tiny FP helper: result = (xmm0 * xmm1) / xmm2  (mulsd; divsd; ret).",
+  "evidence": "hand-verified disassembly + string literals | NOT a .pdata function start - likely a bogus call target from misaligned disassembly (same class as 0x12bb4044d in round 1); verify before binding",
+  "bindable": true
+ },
+ "0x143787f80": {
+  "addr": "0x143787f80",
+  "sites": 38,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "double sign(double x /*xmm0*/). Returns -1.0 if x<0, 0.0 if x==0, 1.0 otherwise (incl. NaN via jp). Result built with movd+cvtdq2pd.",
+  "evidence": "xorps xmm1,xmm1; comisd xmm0,xmm1; jb->-1; ucomisd + jp/jne -> 1; else 0. Three ret paths, each cvtdq2pd of an int constant.",
+  "bindable": true
+ },
+ "0x1405025c0": {
+  "addr": "0x1405025c0",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "RValue |= operator. dst=rcx. Dispatches kind&0xffffff on REAL(0)/INT32(7)/INT64(10)/BOOL(13); any other kind builds a 1.0 temp and calls the operator type-error reporter.",
+  "evidence": "Kind chain je(0)/cmp 7/cmp 0xa/cmp 0xd, then lea rcx,[0x144f4c45c] (literal '|=') + movsd from 0x144f4c6c0 (=1.0) + call 0x1402fa840.",
+  "bindable": true
+ },
+ "0x142df3950": {
+  "addr": "0x142df3950",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Trivial field setter: *(void**)rcx = rdx; return rcx.",
+  "evidence": "Three instructions: mov [rcx],rdx; mov rax,rcx; ret.",
+  "bindable": true
+ },
+ "0x1428ba350": {
+  "addr": "0x1428ba350",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Trivial field setter: *(void**)rcx = rdx; return rcx.",
+  "evidence": "Three instructions: mov [rcx],rdx; mov rax,rcx; ret.",
+  "bindable": true
+ },
+ "0x14122bd70": {
+  "addr": "0x14122bd70",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Three-field initialiser: [rcx]=rdx, [rcx+8]=r8, [rcx+0x10]=r9; returns rcx.",
+  "evidence": "mov [rcx],rdx; mov rax,rcx; mov [rcx+8],r8; mov [rcx+0x10],r9.",
+  "bindable": true
+ },
+ "0x142be7290": {
+  "addr": "0x142be7290",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Struct initialiser copying stack-passed args into [rcx+0x18] and [rcx+0x20] (and neighbours); returns rcx.",
+  "evidence": "mov rax,[rsp+0x28]; mov [rcx+0x18],rax; mov rax,[rsp+0x30]; mov [rcx+0x20],rax.",
+  "bindable": true
+ },
+ "0x1437b6880": {
+  "addr": "0x1437b6880",
+  "sites": 24,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "uint8 f(uint64 rcx) { return (uint8)(rcx & 0xff); }  Byte-0 extractor of a packed handle/colour.",
+  "evidence": "Two instructions: `movzx eax,cl; ret`. Sibling of 0x1437b6870 (>>8, round 2) and 0x1437b6860 (>>16, round 2) - same packed-field family, byte index 0.",
+  "bindable": true
+ },
+ "0x1423ed020": {
+  "addr": "0x1423ed020",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "void* f(void** rcx, void* rdx) { *rcx = rdx; return rcx; }  Single-field store, returns dest.",
+  "evidence": "`mov [rcx],rdx; mov rax,rcx; ret`. Byte-identical to 0x142df3a90 and 0x1428ba520 in this same batch.",
+  "bindable": true
+ },
+ "0x142df3a90": {
+  "addr": "0x142df3a90",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Identical to 0x1423ed020: *(void**)rcx = rdx; return rcx.",
+  "evidence": "Byte-identical 3-instruction body; duplicate emission.",
+  "bindable": true
+ },
+ "0x1428ba520": {
+  "addr": "0x1428ba520",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Identical to 0x1423ed020: *(void**)rcx = rdx; return rcx.",
+  "evidence": "Byte-identical 3-instruction body; duplicate emission.",
+  "bindable": true
+ },
+ "0x1403c0470": {
+  "addr": "0x1403c0470",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "void* f(void* rcx, a rdx, b r8, c r9, d [rsp+0x28], e [rsp+0x30], f [rsp+0x38]) -> rcx. Six-field struct initialiser: stores rdx/r8/r9 at +0x00/+0x08/+0x10 and the three stack args at +0x18/+0x20/+0x28.",
+  "evidence": "Eleven instructions, pure stores plus `mov rax,rcx`. Same family as 0x1403c0650 / 0x1404db4f0 identified in round 2.",
+  "bindable": true
+ },
+ "0x1404e6d00": {
+  "addr": "0x1404e6d00",
+  "sites": 24,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "RValue comparison against an INT64 literal, result in bl: builds a stack-temp RValue with kind=0xa (INT64) at [rsp+0x2c], calls YYCompareVal with the 1e-05 epsilon, maps -2 to false, then 'sets' => LESS-THAN. Releases the temp if refcounted.",
+  "evidence": "mov dword [rsp+0x2c],0xa ; call 0x143772840 ; cmp eax,0xfffffffe ; xor bl,bl on -2 ; test eax,eax ; sets bl ; then test dl,0x46 cleanup.",
+  "bindable": true
+ },
+ "0x143756ee0": {
+  "addr": "0x143756ee0",
+  "sites": 3,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "RValue copy-construct, dest=rcx src=rdx, returns dest in rax: zeroes dest's 16 bytes, copies kind(+0xc) and flags(+8), then for refcounted kinds delegates to 0x143757870 (acquire/deep-copy) and for all others copies the raw 8-byte value.",
+  "evidence": "xorps/movups zero of [rcx]; kind+flags copied; test al,0x46 selects call 0x143757870 vs mov rax,[rdx]/mov [rbx],rax; returns rbx.",
+  "bindable": true
+ },
+ "0x1403c0860": {
+  "addr": "0x1403c0860",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Copy a fixed global RValue (at 0x145632850, kind at 0x14563285c, flags at 0x145632858) into dest=rdx, returning dest in rax. Refcounted kinds route through RValue copy-ctor 0x1402f7890; others copy the raw value. A per-global emitted accessor.",
+  "evidence": "Three RIP-relative loads off one 16-byte global; test al,0x46 picks call 0x1402f7890 vs direct value copy.",
+  "bindable": true
+ },
+ "0x1428ba9c0": {
+  "addr": "0x1428ba9c0",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Field initialiser: *(u64*)(rcx)=rdx; *(u64*)(rcx+8)=r8; *(u64*)(rcx+0x10)=r9; returns rcx.",
+  "evidence": "5 instructions, no .pdata, truncated at ret.",
+  "bindable": true
+ },
+ "0x1428ba770": {
+  "addr": "0x1428ba770",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Field initialiser: *(u64*)(rcx)=rdx; *(u64*)(rcx+8)=r8; *(u64*)(rcx+0x10)=r9; returns rcx.",
+  "evidence": "Byte-identical to 0x1428ba9c0.",
+  "bindable": true
+ },
+ "0x1428b9e80": {
+  "addr": "0x1428b9e80",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Field initialiser: *(u64*)(rcx)=rdx; returns rcx.",
+  "evidence": "3 instructions, no .pdata.",
+  "bindable": true
+ },
+ "0x1423ed120": {
+  "addr": "0x1423ed120",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Field initialiser: *(u64*)(rcx)=rdx; returns rcx.",
+  "evidence": "Byte-identical to 0x1428b9e80.",
+  "bindable": true
+ },
+ "0x1428ba180": {
+  "addr": "0x1428ba180",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Field initialiser: *(u64*)(rcx)=rdx; returns rcx.",
+  "evidence": "Byte-identical to 0x1428b9e80.",
+  "bindable": true
+ },
+ "0x1404dc0a0": {
+  "addr": "0x1404dc0a0",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "Field initialiser from stack args: copies [rsp+0x28],[rsp+0x30],[rsp+0x38] into (rcx+0x18),(rcx+0x20),(rcx+0x28). Same family as round-2's 0x1403c0650/0x1404db4f0.",
+  "evidence": "13 instructions, no .pdata, pure stores, truncated at ret.",
+  "bindable": true
+ },
+ "0x140499c50": {
+  "addr": "0x140499c50",
+  "sites": 84,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "RValue* f(RValue* dest /*rcx*/, const RValue* src /*rdx*/, double v /*xmm2*/): copy src kind(+0xc) and flags(+8) into dest, take a reference via RValue copy-ctor 0x1402f7890 when src kind is refcounted (test al,0x46) else copy the raw value, then apply '+=' by calling 0x140499b60 with the double in xmm1. Returns dest in rax. Binary copy-then-accumulate form of '+='.",
+  "evidence": "Tail calls 0x140499b60, identified in round 2 as the '+=' operator via its literal. xmm2 is preserved in xmm6 across the copy then moved to xmm1 as the operand. Standard 0x46 refcount gate.",
+  "bindable": true
+ },
+ "0x1437877f0": {
+  "addr": "0x1437877f0",
+  "sites": 3,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "double f(const char* s /*rcx*/, int index1based /*edx*/): compute strlen(s) by scanning for NUL, clamp (index-1) into [0, len-1], load the unsigned byte at that offset and return it as a double. Byte-at-index accessor with GML ord()/string_byte_at shape. Pure: no globals, no calls.",
+  "evidence": "Explicit inc rdx / cmp byte [rcx+rdx],0 strlen loop; lea eax,[rdx-1] for 1-based indexing; cmovns/cmovl clamp pair; movzx then movd then cvtdq2pd then ret.",
+  "bindable": true
+ },
+ "0x1428ba050": {
+  "addr": "0x1428ba050",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "void* f(void* obj /*rcx*/, void* v /*rdx*/): *(void**)obj = v; return obj. Three-instruction field initialiser.",
+  "evidence": "mov [rcx],rdx / mov rax,rcx / ret -- the complete function.",
+  "bindable": true
+ },
+ "0x1423c1550": {
+  "addr": "0x1423c1550",
+  "sites": 1,
+  "confidence": "high",
+  "classification": "primitive",
+  "semantics": "void* f(void* obj /*rcx*/, a /*rdx*/, b /*r8*/, c /*r9*/, plus 5 stack args): eight-field struct initialiser. Stack args land at obj+0x18,+0x20,+0x28,+0x30,+0x38; rdx/r8/r9 at obj+0x0,+0x8,+0x10. Returns obj.",
+  "evidence": "15 instructions, no calls, pure stores at fixed offsets then mov rax,rcx; ret. Same family as 0x1403c0650 and 0x1404db4f0 identified in round 2.",
+  "bindable": true
+ }
+}

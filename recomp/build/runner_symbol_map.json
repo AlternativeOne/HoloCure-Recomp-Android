@@ -1,0 +1,421 @@
+[
+ {
+  "addr": "0x143774890",
+  "symbol": "_Z23YYGML_Variable_GetValueRK8YYRValueiiP6RValuebb",
+  "evidence": "kind==OBJECT test on arg0, then calls Variable_GetValue_Direct (0x143773750) with the same args; else INT32_RValue path"
+ },
+ {
+  "addr": "0x143774d90",
+  "symbol": "_Z23YYGML_Variable_SetValueRK8YYRValueiiP6RValue",
+  "evidence": "RValue-overload setter whose int overload (0x143774e50) does not call Variable_SetValue_Direct, as libyoyo's YYGML_ one does not"
+ },
+ {
+  "addr": "0x143774020",
+  "symbol": "_Z17Variable_SetValueRK8YYRValueiiP6RValue",
+  "evidence": "RValue-overload setter whose int overload (0x1437740f0) calls Variable_SetValue_Direct, as libyoyo's plain one does"
+ },
+ {
+  "addr": "0x1437743a0",
+  "symbol": "_Z24Variable_SetValue_DirectP12YYObjectBaseiiP6RValue",
+  "evidence": "unique string: \"Writing to variable '%s' in managed object '%s' which is read-only\""
+ },
+ {
+  "addr": "0x1437745b0",
+  "symbol": "_Z32YYGML_ErrCheck_Variable_GetValueRK8YYRValueiiP6RValueP9CInstanceS5_",
+  "evidence": "call sites pass six args, the last two the caller's self/other"
+ },
+ {
+  "addr": "0x1437605a0",
+  "symbol": "_Z16YYGML_CallMethodP9CInstanceS0_R8YYRValueiRKS1_PPS1_",
+  "evidence": "unique string: \"argument is not a method, unable to call\""
+ },
+ {
+  "addr": "0x143767990",
+  "symbol": "_ZN13MemoryManager5AllocEmPKcib",
+  "evidence": "(size, file, line, clear) allocator; 0x143767920 tail-calls it with __FILE__/__LINE__/true, as operator new does"
+ },
+ {
+  "addr": "0x143767920",
+  "symbol": "_Znwm",
+  "evidence": "operator new: tail-calls MemoryManager::Alloc(size, file, 0x4d0, true); libyoyo's MemoryManager.o defines _Znwm"
+ },
+ {
+  "addr": "0x143765f30",
+  "symbol": "_Z7YYAlloci",
+  "evidence": "YYAlloc(int): MemoryManager::Alloc(size, __FILE__, 0x7c4, false)"
+ },
+ {
+  "addr": "0x143b49410",
+  "symbol": "memcpy",
+  "evidence": "MSVC memcpy: returns dst, size-class jump table on r8"
+ },
+ {
+  "addr": "0x143787bd0",
+  "symbol": "_Z9YYGML_maxR8YYRValueiPPS_",
+  "evidence": "(result,count,args); keeps args[0], replaces when REAL(arg) > current (comisd; jbe skip)"
+ },
+ {
+  "addr": "0x143766150",
+  "symbol": "_Z6YYFreePKv",
+  "evidence": "xor edx,edx; jmp to the same free routine the script-table teardown uses"
+ },
+ {
+  "addr": "0x143760be0",
+  "symbol": "_Z21YYGML_NewWithIteratorP13SWithIteratorPP12YYObjectBaseS3_RK8YYRValue",
+  "evidence": "saves *ppSelf/*ppOther into it[0]/it[1], allocates buffer; 320 sites, paired with Delete"
+ },
+ {
+  "addr": "0x1437608b0",
+  "symbol": "_Z24YYGML_DeleteWithIteratorP13SWithIteratorPP12YYObjectBaseS3_",
+  "evidence": "frees it->ppBufferBase (+0x10), restores self/other; 320 sites, paired with New"
+ },
+ {
+  "addr": "0x143762290",
+  "symbol": "_Z17ARRAY_LVAL_RValueP8YYRValuei",
+  "evidence": "call site passes (array RValue*, INT32_RValue(index)); of the three libyoyo fns referencing \"immutable array\" only this one takes two args"
+ },
+ {
+  "addr": "0x143787d10",
+  "symbol": "_Z9YYGML_minR8YYRValueiPPS_",
+  "evidence": "same (result,count,args) loop as YYGML_max (0x143787bd0) with the comparison mirrored: comisd xmm6,xmm0"
+ },
+ {
+  "addr": "0x1437612c0",
+  "symbol": "_Z22YYGML_WithIteratorNextP13SWithIteratorPP12YYObjectBaseS3_",
+  "evidence": "while ppBufferBase(+0x10): ppCurrent(+0x18) -= 8, *ppSelf = *ppCurrent, return true -- the verified SWithIterator fields; called (&it,&self,&other) inside a with-loop"
+ },
+ {
+  "addr": "0x143b49ac0",
+  "symbol": "memset",
+  "evidence": "MSVC memset: movzx edx,dl; movabs r9,0x0101010101010101 byte splat over r8 bytes"
+ },
+ {
+  "addr": "0x143b44490",
+  "symbol": "_Znwm",
+  "evidence": "jmp 0x143767920 (operator new)"
+ },
+ {
+  "addr": "0x143b59f60",
+  "symbol": "sinf",
+  "sig": "f32",
+  "evidence": "emulated: matches sinf at single precision on 8 inputs"
+ },
+ {
+  "addr": "0x143b59790",
+  "symbol": "cosf",
+  "sig": "f32",
+  "evidence": "emulated: matches cosf at single precision on 8 inputs"
+ },
+ {
+  "addr": "0x143b64270",
+  "symbol": "cos",
+  "sig": "f64",
+  "evidence": "emulated: matches cos at double precision on 8 inputs"
+ },
+ {
+  "addr": "0x143b60270",
+  "symbol": "fmod",
+  "sig": "f64",
+  "evidence": "string 'fmod'; emulated: matches fmod at double precision on 6 input pairs"
+ },
+ {
+  "addr": "0x1437b6960",
+  "symbol": "_Z21YYGML_draw_set_haligni",
+  "sig": "v(i)",
+  "evidence": "tail-jumps to 0x1439081c0, which the draw_set_halign built-in (0x1437aa720) calls"
+ },
+ {
+  "addr": "0x1437b6970",
+  "symbol": "_Z21YYGML_draw_set_valigni",
+  "sig": "v(i)",
+  "evidence": "tail-jumps to 0x1439081f0, which the draw_set_valign built-in (0x1437aa770) calls"
+ },
+ {
+  "addr": "0x1437b6950",
+  "symbol": "_Z19YYGML_draw_set_fonti",
+  "sig": "v(i)",
+  "evidence": "tail-jumps to 0x143908150, which the draw_set_font built-in (0x1437aa6e0) calls"
+ },
+ {
+  "addr": "0x1437952b0",
+  "symbol": "_Z21YYGML_draw_set_colouri",
+  "sig": "v(i)",
+  "evidence": "called by the draw_set_colour built-in (0x1437aa6c0); packs alpha<<24|rgb into 0x1455aff48"
+ },
+ {
+  "addr": "0x143795260",
+  "symbol": "_Z20YYGML_draw_set_alphaf",
+  "sig": "v(f)",
+  "evidence": "called by the draw_set_alpha built-in (0x1437aa680); clamps xmm0 with minss, writes the same colour globals"
+ },
+ {
+  "addr": "0x143787a40",
+  "symbol": "_Z13YYGML_irandomx",
+  "sig": "d(l)",
+  "evidence": "calls 0x143788e70, which the irandom built-in (0x14377ea20) calls; returns xmm0"
+ },
+ {
+  "addr": "0x143787f00",
+  "symbol": "_Z12YYGML_randomd",
+  "sig": "d(d)",
+  "evidence": "double in xmm0 -> xmm0; calls 0x143898bb0, which draws from the core generator 0x143898b00 that irandom also uses"
+ },
+ {
+  "addr": "0x1437b6980",
+  "symbol": "_Z17YYGML_draw_spriteP9CInstanceifff",
+  "sig": "v(p,i,f,f,f)",
+  "evidence": "call sites: rdx int, xmm2/xmm3 floats, one float at [rsp+0x20] (27/40 sampled; rest add unrelated spills)"
+ },
+ {
+  "addr": "0x1437b6a00",
+  "symbol": "_Z21YYGML_draw_sprite_extP9CInstanceiffffffif",
+  "sig": "v(p,i,f,f,f,f,f,f,i,f)",
+  "evidence": "all 40 sampled call sites: floats at [rsp+0x20..0x38], int at 0x40, float at 0x48 -- exactly the header signature"
+ },
+ {
+  "addr": "0x143787840",
+  "symbol": "_Z15YYGML_array_getR8YYRValueRKS_ib",
+  "sig": "p(p,p,i,b)",
+  "evidence": "string 'array_get :: Index [%d] out of range'"
+ },
+ {
+  "addr": "0x1437878c0",
+  "symbol": "_Z15YYGML_array_setRK8YYRValueiS1_",
+  "sig": "v(p,i,p)",
+  "evidence": "string 'array_set :: variable Index [%d] out of range'"
+ },
+ {
+  "addr": "0x1437c1a30",
+  "symbol": "_Z17YYGML_ds_grid_setiiiRK8YYRValue",
+  "sig": "v(i,i,i,p)",
+  "evidence": "string 'Data structure with index does not exist.'; rcx indexes the grid table 0x14578be58, r9 read as RValue (kind at +0xc)"
+ },
+ {
+  "addr": "0x1437c18c0",
+  "symbol": "_Z17YYGML_ds_grid_getR8YYRValueiii",
+  "sig": "p(p,i,i,i)",
+  "evidence": "same string; rcx kept as result, rdx indexes grid table 0x14578be58, returns &cells[y*w+x]"
+ },
+ {
+  "addr": "0x143791c10",
+  "symbol": "_Z21YYGML_event_inheritedP9CInstanceS0_",
+  "sig": "v(p,p)",
+  "evidence": "string 'Attempt to dispatch event on non-instance object'; only YYGML_ candidate; 2 register inputs"
+ },
+ {
+  "addr": "0x1437a0010",
+  "symbol": "_Z21YYGML_instance_changeP9CInstanceib",
+  "sig": "v(p,i,b)",
+  "evidence": "string 'Unable to change managed object: %s'; only YYGML_ candidate"
+ },
+ {
+  "addr": "0x143774690",
+  "symbol": "_Z18YYGML_FindInstancei",
+  "sig": "p(i)",
+  "evidence": "string '(null)'; one register input; only candidate with 1 arg"
+ },
+ {
+  "addr": "0x1437c56d0",
+  "symbol": "_Z16YYGML_vertex_endi",
+  "sig": "v(i)",
+  "evidence": "string 'Must finish writing vertex before end.'"
+ },
+ {
+  "addr": "0x1437c5570",
+  "symbol": "_Z18YYGML_vertex_beginii",
+  "sig": "v(i,i)",
+  "evidence": "string 'Illegal vertex format specified'"
+ },
+ {
+  "addr": "0x143795230",
+  "symbol": "_Z20YYGML_draw_rectangleffffb",
+  "sig": "v(f,f,f,f,b)",
+  "evidence": "called by the draw_rectangle built-in; reads arg4 as a byte at [rsp+0x28] on entry and loads the colour global 0x1455aff48"
+ },
+ {
+  "addr": "0x143787a80",
+  "symbol": "_Z19YYGML_irandom_rangexx",
+  "sig": "d(l,l)",
+  "evidence": "two integer inputs, xmm0 result; shares its RNG callee with the irandom_range built-in"
+ },
+ {
+  "addr": "0x143787f30",
+  "symbol": "_Z18YYGML_random_rangedd",
+  "sig": "d(d,d)",
+  "evidence": "xmm0,xmm1 in, xmm0 out; shares its RNG callee with the random_range built-in"
+ },
+ {
+  "addr": "0x143791fe0",
+  "symbol": "_Z25YYGML_variable_struct_setP9CInstanceS0_R8YYRValueRKS1_S4_",
+  "sig": "v(p,p,p,p,p)",
+  "evidence": "strings 'illegal to use internal names (names that start with @@)' and 'variable_struct_set: illegal to use empty names'"
+ },
+ {
+  "addr": "0x143791eb0",
+  "symbol": "_Z28YYGML_variable_struct_removeP9CInstanceS0_RK8YYRValueS3_",
+  "sig": "v(p,p,p,p)",
+  "evidence": "same struct-key callees as variable_struct_set (0x1437d1d60/0x1437d1fa0/0x143773460); shares 3 callees with the variable_struct_remove built-in"
+ },
+ {
+  "addr": "0x143791cc0",
+  "symbol": "_Z19YYGML_event_performP9CInstanceS0_ii",
+  "sig": "v(p,p,i,i)",
+  "evidence": "plain tail jump to Perform_Event 0x1438f13c0 (self, other, type, number)"
+ },
+ {
+  "addr": "0x143791cd0",
+  "symbol": "_Z25YYGML_event_perform_asyncP9CInstanceS0_ii",
+  "sig": "v(p,p,i,i)",
+  "evidence": "adjacent to event_perform/event_user; forwards (type=r8, ds_map=r9) to 0x1438f0910"
+ },
+ {
+  "addr": "0x143791ce0",
+  "symbol": "_Z16YYGML_event_userP9CInstanceS0_i",
+  "sig": "v(p,p,i)",
+  "evidence": "Perform_Event(self, other, ev_other=7, ev_user0(10)+n)"
+ },
+ {
+  "addr": "0x1437a0080",
+  "symbol": "_Z22YYGML_instance_destroyP9CInstanceS0_iPP8YYRValue",
+  "sig": "v(p,p,i,p)",
+  "evidence": "4 args (self, other, count, args); converts args with INT32_RValue; shares 0x143796600 with the instance_destroy built-in"
+ },
+ {
+  "addr": "0x14379fe40",
+  "symbol": "_Z30YYGML_instance_activate_objectP9CInstanceS0_i",
+  "sig": "v(p,p,i)",
+  "evidence": "called by the instance_activate_object built-in; reads self and r8d object index"
+ },
+ {
+  "addr": "0x1437a0100",
+  "symbol": "_Z21YYGML_instance_numberP9CInstanceS0_i",
+  "sig": "i(p,p,i)",
+  "evidence": "r8d object index with -1/-2 (self/other) cases; shares 0x1438468c0 with the instance_number built-in"
+ },
+ {
+  "addr": "0x1437b8950",
+  "symbol": "_Z18YYGML_shader_resetv",
+  "sig": "v()",
+  "evidence": "no args; clears the current-shader global 0x14578be20 that shader_set (0x1437b89a0) writes"
+ },
+ {
+  "addr": "0x1437b6ca0",
+  "symbol": "_Z24YYGML_surface_set_targeti",
+  "sig": "b(i)",
+  "evidence": "shares its callee with the surface_set_target built-in. Game passes (id, -1): newer 2-arg form; -1 = no depth surface = the 1-arg 2023.8 function"
+ },
+ {
+  "addr": "0x1437c6f30",
+  "symbol": "_Z26YYGML_surface_reset_targetv",
+  "sig": "b()",
+  "evidence": "no args; called by the surface_reset_target built-in"
+ },
+ {
+  "addr": "0x1437b6890",
+  "symbol": "_Z15YYGML_draw_selfP9CInstance",
+  "sig": "v(p)",
+  "evidence": "one pointer arg; shares its sprite-draw callees with the draw_self built-in"
+ },
+ {
+  "addr": "0x1437c5a50",
+  "symbol": "_Z21YYGML_vertex_positioniff",
+  "sig": "v(i,f,f)",
+  "evidence": "Buffer_Vertex: vertex_position/texcoord/float2 compile to identical code on Android; the Windows bodies differ only in rip displacement encoding"
+ },
+ {
+  "addr": "0x1437c5730",
+  "symbol": "_Z21YYGML_vertex_texcoordiff",
+  "sig": "v(i,f,f)",
+  "evidence": "Buffer_Vertex: vertex_position/texcoord/float2 compile to identical code on Android; the Windows bodies differ only in rip displacement encoding"
+ },
+ {
+  "addr": "0x1437c58c0",
+  "symbol": "_Z19YYGML_vertex_float2iff",
+  "sig": "v(i,f,f)",
+  "evidence": "Buffer_Vertex: vertex_position/texcoord/float2 compile to identical code on Android; the Windows bodies differ only in rip displacement encoding"
+ },
+ {
+  "addr": "0x1437c5980",
+  "symbol": "_Z24YYGML_vertex_position_3difff",
+  "sig": "v(i,f,f,f)",
+  "evidence": "Buffer_Vertex: vertex_position_3d/normal/float3 compile to identical code on Android"
+ },
+ {
+  "addr": "0x1437c57f0",
+  "symbol": "_Z19YYGML_vertex_normalifff",
+  "sig": "v(i,f,f,f)",
+  "evidence": "Buffer_Vertex: vertex_position_3d/normal/float3 compile to identical code on Android"
+ },
+ {
+  "addr": "0x1437c55f0",
+  "symbol": "_Z19YYGML_vertex_colouriif",
+  "sig": "v(i,i,f)",
+  "evidence": "vertex buffer table 0x14578beb8; (int,int,float) is unique to vertex_colour"
+ },
+ {
+  "addr": "0x1437c54d0",
+  "symbol": "_Z17YYGML_vertex_argbij",
+  "sig": "v(i,i)",
+  "evidence": "vertex buffer table; (int,int) writer is unique to vertex_argb"
+ },
+ {
+  "addr": "0x1437b8a30",
+  "symbol": "_Z26YYGML_shader_set_uniform_fiPP8YYRValue",
+  "sig": "v(i,p)",
+  "evidence": "(count, args); shares its uniform-set callee with the shader_set_uniform_f built-in"
+ },
+ {
+  "addr": "0x1437b8b90",
+  "symbol": "_Z26YYGML_shader_set_uniform_iiPP8YYRValue",
+  "sig": "v(i,p)",
+  "evidence": "(count, args); shares its uniform-set callee with the shader_set_uniform_i built-in"
+ },
+ {
+  "addr": "0x1437a66b0",
+  "symbol": "_Z18YYGML_BUFFER_WriteiiRK8YYRValue",
+  "sig": "i(i,i,p)",
+  "evidence": "string 'Illegal Buffer Index %d'; call sites pass (buffer, type, RValue*); looks up buffer table 0x14578bd90 and tail-calls its write method; -1 on error"
+ },
+ {
+  "addr": "0x143773ff0",
+  "symbol": "_Z26Variable_SetBuiltIn_DirectP12YYObjectBaseiiP6RValue",
+  "sig": "b(p,i,i,p)",
+  "evidence": "same shape as bound Variable_GetBuiltIn_Direct (0x143773540) on the same 32-byte builtin table, one field later (0x145781c30 vs 0x145781c28 = setter vs getter)"
+ },
+ {
+  "addr": "0x1437a0140",
+  "symbol": "_Z20YYGML_room_goto_nextv",
+  "sig": "v()",
+  "evidence": "instruction-identical to the room_goto_next built-in (0x14379c990): ecx=current room, jmp 0x143847a30; string 'Moving to next room after the last room.'"
+ },
+ {
+  "addr": "0x1437602a0",
+  "symbol": "_Z27YYGML_CallExtensionFunctionP9CInstanceS0_R8YYRValueiiPPS1_",
+  "sig": "p(p,p,p,i,i,p)",
+  "evidence": "rebases id by 500000 (lea rdx,[r8*4-0x1e8480]) = extension function id base, then branches on extension kind; sites pass (self, other, &result, argc, id from global, args)"
+ },
+ {
+  "addr": "0x1437cdd50",
+  "symbol": "_Z14YYGML_ini_openPKc",
+  "sig": "v(p)",
+  "evidence": "closes the current INI object (0x14578d718) and constructs a new one from the char* name; game passes the C string of a computed filename (GameManager Create line 14)"
+ },
+ {
+  "addr": "0x14379fdb0",
+  "symbol": "_Z14YYGML_game_endiPP8YYRValue",
+  "sig": "v(i,p)",
+  "evidence": "audit 2026-12-29: reads argc/args[0] as exit code, shuts down; callers TitleScreen Confirmed (Quit), ResetPlayerSave"
+ },
+ {
+  "addr": "0x14379fe30",
+  "symbol": "_Z18YYGML_game_restartv",
+  "sig": "v()",
+  "evidence": "audit 2026-12-29: jmp to code setting New_Room = -200 (ROOM_RESTART_GAME); caller pseudo_game_restart"
+ },
+ {
+  "addr": "0x143764e70",
+  "symbol": "_Z13STRING_RValuePPcS0_PiPK6RValue",
+  "sig": "v(p,p,p,p)",
+  "evidence": "audit 2026-12-29: RValue->string (toString, %.2f, 'ref %s %d', recursive struct/array warnings); return unused by caller"
+ }
+]

@@ -1,0 +1,3247 @@
+[
+{
+"sites": 280412,
+"addr": "0x1402f7910",
+"size": 224,
+"bound": true,
+"data_refs": 2,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 107795,
+"addr": "0x1402f7890",
+"size": 128,
+"bound": true,
+"data_refs": 2,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 67630,
+"addr": "0x1402f7ab0",
+"size": 23,
+"bound": true,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 48267,
+"addr": "0x1402f79f0",
+"size": 39,
+"bound": true,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 42153,
+"addr": "0x143760470",
+"size": 290,
+"bound": true,
+"data_refs": 5,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 36395,
+"addr": "0x14375d940",
+"size": 158,
+"bound": true,
+"data_refs": 11,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 36353,
+"addr": "0x143774890",
+"size": 38,
+"bound": false,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 35847,
+"addr": "0x14375d890",
+"size": 1024,
+"bound": true,
+"data_refs": 28,
+"calls": 9,
+"strings": [
+"dispose"
+]
+},
+{
+"sites": 20305,
+"addr": "0x1402fa230",
+"size": 1024,
+"bound": true,
+"data_refs": 2,
+"calls": 14,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 15856,
+"addr": "0x140307910",
+"size": 23,
+"bound": true,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 10560,
+"addr": "0x1437609e0",
+"size": 497,
+"bound": true,
+"data_refs": 4,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 10283,
+"addr": "0x1437612b0",
+"size": 1024,
+"bound": true,
+"data_refs": 5,
+"calls": 20,
+"strings": []
+},
+{
+"sites": 10141,
+"addr": "0x143772840",
+"size": 2124,
+"bound": true,
+"data_refs": 0,
+"calls": 14,
+"strings": [
+"Illegal array use",
+"Cannot compare unset variables"
+]
+},
+{
+"sites": 9342,
+"addr": "0x1437625c0",
+"size": 372,
+"bound": true,
+"data_refs": 0,
+"calls": 6,
+"strings": [
+"unable to convert string \"%s\" to bool",
+"bool argument is array"
+]
+},
+{
+"sites": 9320,
+"addr": "0x1402f8180",
+"size": 1024,
+"bound": true,
+"data_refs": 13,
+"calls": 13,
+"strings": [
+"gml_Script___input_binding_get_label"
+]
+},
+{
+"sites": 8507,
+"addr": "0x1402f7a90",
+"size": 23,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 8282,
+"addr": "0x143b43d30",
+"size": 107,
+"bound": true,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 8270,
+"addr": "0x140307990",
+"size": 101,
+"bound": true,
+"data_refs": 0,
+"calls": 2,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 8258,
+"addr": "0x143b44050",
+"size": 112,
+"bound": true,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 7498,
+"addr": "0x143774d90",
+"size": 184,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 7400,
+"addr": "0x143761370",
+"size": 220,
+"bound": true,
+"data_refs": 1,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 7130,
+"addr": "0x1437605a0",
+"size": 775,
+"bound": false,
+"data_refs": 2,
+"calls": 15,
+"strings": [
+"argument is not a method, unable to call",
+"attempting to call invalid function with script index %d"
+]
+},
+{
+"sites": 6796,
+"addr": "0x1437645a0",
+"size": 324,
+"bound": true,
+"data_refs": 0,
+"calls": 7,
+"strings": [
+"unable to convert string \"%s\" to number",
+"REAL argument is unset"
+]
+},
+{
+"sites": 6605,
+"addr": "0x1402fa210",
+"size": 1024,
+"bound": true,
+"data_refs": 2,
+"calls": 14,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 6592,
+"addr": "0x143760080",
+"size": 67,
+"bound": true,
+"data_refs": 3,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 6442,
+"addr": "0x1437743a0",
+"size": 518,
+"bound": false,
+"data_refs": 4,
+"calls": 13,
+"strings": [
+"No error",
+"Writing to variable '%s' in managed object '%s' which is read-only. %s"
+]
+},
+{
+"sites": 5659,
+"addr": "0x1437745b0",
+"size": 224,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 4909,
+"addr": "0x1402f7880",
+"size": 1024,
+"bound": true,
+"data_refs": 8,
+"calls": 14,
+"strings": [
+"gml_Script___input_axis_is_directional"
+]
+},
+{
+"sites": 4807,
+"addr": "0x14030ba20",
+"size": 104,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 4791,
+"addr": "0x1402fa260",
+"size": 1024,
+"bound": true,
+"data_refs": 3,
+"calls": 15,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 4119,
+"addr": "0x1402fa550",
+"size": 105,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 3607,
+"addr": "0x1402fa400",
+"size": 336,
+"bound": false,
+"data_refs": 0,
+"calls": 6,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 3504,
+"addr": "0x140305b70",
+"size": 288,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 3431,
+"addr": "0x1402fa2a0",
+"size": 77,
+"bound": true,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 3165,
+"addr": "0x143774020",
+"size": 204,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 2994,
+"addr": "0x143763c70",
+"size": 376,
+"bound": true,
+"data_refs": 0,
+"calls": 8,
+"strings": [
+"unable to convert string \"%s\" to integer",
+"I32 argument is array"
+]
+},
+{
+"sites": 2753,
+"addr": "0x140317a40",
+"size": 388,
+"bound": false,
+"data_refs": 0,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 2298,
+"addr": "0x1402fa350",
+"size": 1024,
+"bound": true,
+"data_refs": 3,
+"calls": 18,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 1876,
+"addr": "0x140317c40",
+"size": 164,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 1827,
+"addr": "0x143773540",
+"size": 1024,
+"bound": false,
+"data_refs": 20,
+"calls": 10,
+"strings": [
+"gml_Script_",
+"___struct___"
+]
+},
+{
+"sites": 1778,
+"addr": "0x1402fa360",
+"size": 154,
+"bound": true,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 1734,
+"addr": "0x140317620",
+"size": 164,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 1702,
+"addr": "0x1402fa840",
+"size": 213,
+"bound": false,
+"data_refs": 0,
+"calls": 5,
+"strings": [
+"invalid type for %s lhs=%s (type=%d), rhs=%s (type=%d)"
+]
+},
+{
+"sites": 1609,
+"addr": "0x1402f81a0",
+"size": 67,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 1525,
+"addr": "0x14030b950",
+"size": 204,
+"bound": true,
+"data_refs": 0,
+"calls": 3,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 1237,
+"addr": "0x1403078f0",
+"size": 1024,
+"bound": true,
+"data_refs": 7,
+"calls": 17,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1103,
+"addr": "0x1437952b0",
+"size": 1024,
+"bound": false,
+"data_refs": 24,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 1064,
+"addr": "0x140317bd0",
+"size": 105,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 1039,
+"addr": "0x143787a40",
+"size": 63,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 1032,
+"addr": "0x1402f7ba0",
+"size": 30,
+"bound": true,
+"data_refs": 1,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 973,
+"addr": "0x1437b6980",
+"size": 116,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 943,
+"addr": "0x1403176d0",
+"size": 433,
+"bound": false,
+"data_refs": 0,
+"calls": 5,
+"strings": [
+"divide by zero"
+]
+},
+{
+"sites": 837,
+"addr": "0x1402f8170",
+"size": 1024,
+"bound": true,
+"data_refs": 12,
+"calls": 13,
+"strings": [
+"gml_Script___input_binding_get_label"
+]
+},
+{
+"sites": 826,
+"addr": "0x140499b60",
+"size": 226,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 806,
+"addr": "0x1402f7bc0",
+"size": 93,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 800,
+"addr": "0x1437b6960",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 17,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 764,
+"addr": "0x143795260",
+"size": 66,
+"bound": false,
+"data_refs": 3,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 753,
+"addr": "0x14030bea0",
+"size": 102,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 750,
+"addr": "0x1402f7a70",
+"size": 1024,
+"bound": false,
+"data_refs": 10,
+"calls": 17,
+"strings": [
+"gml_Script___input_axis_is_directional"
+]
+},
+{
+"sites": 726,
+"addr": "0x143766150",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 6,
+"strings": [
+"%s :: argument %d is not an array",
+"Unknown Function"
+]
+},
+{
+"sites": 722,
+"addr": "0x1402f7a40",
+"size": 1024,
+"bound": false,
+"data_refs": 10,
+"calls": 16,
+"strings": [
+"gml_Script___input_axis_is_directional"
+]
+},
+{
+"sites": 704,
+"addr": "0x1437b6a00",
+"size": 66,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 679,
+"addr": "0x143762290",
+"size": 644,
+"bound": false,
+"data_refs": 8,
+"calls": 16,
+"strings": [
+"Unable to write to immutable array"
+]
+},
+{
+"sites": 664,
+"addr": "0x1403175a0",
+"size": 1024,
+"bound": false,
+"data_refs": 0,
+"calls": 15,
+"strings": [
+"divide by zero"
+]
+},
+{
+"sites": 663,
+"addr": "0x143787840",
+"size": 117,
+"bound": false,
+"data_refs": 3,
+"calls": 2,
+"strings": [
+"array_get :: Index [%d] out of range [%d]"
+]
+},
+{
+"sites": 616,
+"addr": "0x140305d20",
+"size": 105,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 597,
+"addr": "0x14037d2c0",
+"size": 60,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 585,
+"addr": "0x14030bf10",
+"size": 102,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 582,
+"addr": "0x1437b6950",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 17,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 570,
+"addr": "0x1402fa340",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 18,
+"strings": [
+"unable to add a number to string"
+]
+},
+{
+"sites": 553,
+"addr": "0x1403179a0",
+"size": 156,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 508,
+"addr": "0x1437c1a30",
+"size": 604,
+"bound": false,
+"data_refs": 5,
+"calls": 16,
+"strings": [
+"Data structure with index does not exist."
+]
+},
+{
+"sites": 493,
+"addr": "0x143787f00",
+"size": 39,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 468,
+"addr": "0x143791c10",
+"size": 165,
+"bound": false,
+"data_refs": 5,
+"calls": 2,
+"strings": [
+"Attempt to dispatch event on non-instance object"
+]
+},
+{
+"sites": 459,
+"addr": "0x1405d1a60",
+"size": 1024,
+"bound": false,
+"data_refs": 8,
+"calls": 18,
+"strings": [
+"gml_Script_FirebaseREST_asyncCall_Firestore"
+]
+},
+{
+"sites": 432,
+"addr": "0x1402fa920",
+"size": 14,
+"bound": false,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 429,
+"addr": "0x1403d5a20",
+"size": 154,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 410,
+"addr": "0x1403175d0",
+"size": 68,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 394,
+"addr": "0x143763df0",
+"size": 512,
+"bound": true,
+"data_refs": 0,
+"calls": 11,
+"strings": [
+"unable to convert string \"%s\" to int64",
+"INT64 argument is array"
+]
+},
+{
+"sites": 381,
+"addr": "0x143b44038",
+"size": 23,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 381,
+"addr": "0x143b43c20",
+"size": 103,
+"bound": false,
+"data_refs": 4,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 381,
+"addr": "0x143b43bc0",
+"size": 96,
+"bound": false,
+"data_refs": 6,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 353,
+"addr": "0x14030be70",
+"size": 44,
+"bound": false,
+"data_refs": 1,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 344,
+"addr": "0x143787bd0",
+"size": 43,
+"bound": false,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 332,
+"addr": "0x143787830",
+"size": 1024,
+"bound": false,
+"data_refs": 6,
+"calls": 14,
+"strings": [
+"array_get :: Index [%d] out of range [%d]",
+"array_set :: variable Index [%d] out of range [%d]"
+]
+},
+{
+"sites": 320,
+"addr": "0x143760be0",
+"size": 872,
+"bound": false,
+"data_refs": 4,
+"calls": 8,
+"strings": [
+"invalid with reference"
+]
+},
+{
+"sites": 320,
+"addr": "0x1437608b0",
+"size": 77,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 319,
+"addr": "0x14033bb60",
+"size": 46,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 313,
+"addr": "0x1402fa5c0",
+"size": 30,
+"bound": true,
+"data_refs": 1,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 306,
+"addr": "0x1437612c0",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 20,
+"strings": []
+},
+{
+"sites": 280,
+"addr": "0x14030be10",
+"size": 96,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 255,
+"addr": "0x1437c18c0",
+"size": 363,
+"bound": false,
+"data_refs": 5,
+"calls": 4,
+"strings": [
+"Data structure with index does not exist."
+]
+},
+{
+"sites": 252,
+"addr": "0x140320bb0",
+"size": 60,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 240,
+"addr": "0x143795230",
+"size": 48,
+"bound": false,
+"data_refs": 1,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 227,
+"addr": "0x1437a0080",
+"size": 113,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 204,
+"addr": "0x143787d10",
+"size": 43,
+"bound": false,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 201,
+"addr": "0x143b60270",
+"size": 724,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 198,
+"addr": "0x143791fe0",
+"size": 221,
+"bound": false,
+"data_refs": 0,
+"calls": 8,
+"strings": [
+"illegal to use internal names (names that start with @@)",
+"variable_struct_set: illegal to use empty names"
+]
+},
+{
+"sites": 195,
+"addr": "0x14030b940",
+"size": 1024,
+"bound": false,
+"data_refs": 0,
+"calls": 19,
+"strings": [
+"unable to add a number to string",
+"unable to mod by 0"
+]
+},
+{
+"sites": 187,
+"addr": "0x140320ae0",
+"size": 1024,
+"bound": false,
+"data_refs": 12,
+"calls": 24,
+"strings": [
+"gml_Script___tick@anon@1434@__input_class_gamepad_mapping@__input_class_gamepad_mapping"
+]
+},
+{
+"sites": 185,
+"addr": "0x14030bdb0",
+"size": 84,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 176,
+"addr": "0x1402fa2f0",
+"size": 69,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 174,
+"addr": "0x1403245d0",
+"size": 156,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 168,
+"addr": "0x140317930",
+"size": 105,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 164,
+"addr": "0x143787b50",
+"size": 127,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 163,
+"addr": "0x143787ad0",
+"size": 120,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 161,
+"addr": "0x1402f7870",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 14,
+"strings": [
+"gml_Script___input_axis_is_directional"
+]
+},
+{
+"sites": 152,
+"addr": "0x1437b8a30",
+"size": 338,
+"bound": false,
+"data_refs": 1,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 149,
+"addr": "0x14030bf80",
+"size": 44,
+"bound": false,
+"data_refs": 1,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 140,
+"addr": "0x140320af0",
+"size": 52,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 134,
+"addr": "0x143791eb0",
+"size": 294,
+"bound": false,
+"data_refs": 0,
+"calls": 12,
+"strings": []
+},
+{
+"sites": 134,
+"addr": "0x143787e50",
+"size": 163,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 132,
+"addr": "0x1402f7b30",
+"size": 101,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 124,
+"addr": "0x140446490",
+"size": 1024,
+"bound": false,
+"data_refs": 16,
+"calls": 18,
+"strings": [
+"gml_Script_draw@anon@4568@__scribble_class_element@__scribble_class_element"
+]
+},
+{
+"sites": 119,
+"addr": "0x140317cf0",
+"size": 102,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 112,
+"addr": "0x140305d90",
+"size": 44,
+"bound": false,
+"data_refs": 1,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 108,
+"addr": "0x1437b89a0",
+"size": 1024,
+"bound": false,
+"data_refs": 19,
+"calls": 22,
+"strings": [
+"Illegal shader handle",
+"DsMutex"
+]
+},
+{
+"sites": 104,
+"addr": "0x1437b8950",
+"size": 74,
+"bound": false,
+"data_refs": 5,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 100,
+"addr": "0x1437a66b0",
+"size": 73,
+"bound": false,
+"data_refs": 2,
+"calls": 1,
+"strings": [
+"Illegal Buffer Index %d"
+]
+},
+{
+"sites": 99,
+"addr": "0x1403175c0",
+"size": 1024,
+"bound": false,
+"data_refs": 0,
+"calls": 15,
+"strings": [
+"divide by zero"
+]
+},
+{
+"sites": 98,
+"addr": "0x140320b30",
+"size": 60,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 87,
+"addr": "0x143787a00",
+"size": 1024,
+"bound": false,
+"data_refs": 0,
+"calls": 16,
+"strings": []
+},
+{
+"sites": 84,
+"addr": "0x14379fe40",
+"size": 92,
+"bound": false,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 84,
+"addr": "0x140499c50",
+"size": 105,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 80,
+"addr": "0x140320b70",
+"size": 52,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 78,
+"addr": "0x143791ce0",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 29,
+"strings": [
+"illegal to use internal names (names that start with @@)",
+"variable_struct_set: illegal to use empty names"
+]
+},
+{
+"sites": 69,
+"addr": "0x1437602a0",
+"size": 459,
+"bound": false,
+"data_refs": 3,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 60,
+"addr": "0x143b444b0",
+"size": 78,
+"bound": true,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 53,
+"addr": "0x1402f7850",
+"size": 1024,
+"bound": true,
+"data_refs": 9,
+"calls": 14,
+"strings": [
+"gml_Script___input_axis_is_directional"
+]
+},
+{
+"sites": 49,
+"addr": "0x1437878c0",
+"size": 117,
+"bound": false,
+"data_refs": 3,
+"calls": 1,
+"strings": [
+"array_set :: variable Index [%d] out of range [%d]",
+"array_set :: takes 3 arguments"
+]
+},
+{
+"sites": 43,
+"addr": "0x1404edea0",
+"size": 85,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 40,
+"addr": "0x1402fa610",
+"size": 102,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 38,
+"addr": "0x143787f80",
+"size": 1024,
+"bound": false,
+"data_refs": 0,
+"calls": 13,
+"strings": []
+},
+{
+"sites": 37,
+"addr": "0x1437c1c90",
+"size": 176,
+"bound": false,
+"data_refs": 6,
+"calls": 6,
+"strings": [
+"DsMutex",
+"Data structure with index %d, does not exist"
+]
+},
+{
+"sites": 37,
+"addr": "0x1437a0100",
+"size": 1024,
+"bound": false,
+"data_refs": 1,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 37,
+"addr": "0x143787a80",
+"size": 72,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 37,
+"addr": "0x14030ba90",
+"size": 610,
+"bound": false,
+"data_refs": 0,
+"calls": 14,
+"strings": [
+"unable to mod by 0"
+]
+},
+{
+"sites": 37,
+"addr": "0x1402fa1e0",
+"size": 37,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 35,
+"addr": "0x1437b6ca0",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 17,
+"strings": [
+"Illegal shader index %d",
+"Illegal shader handle"
+]
+},
+{
+"sites": 33,
+"addr": "0x1437c6f30",
+"size": 26,
+"bound": false,
+"data_refs": 1,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 33,
+"addr": "0x1437a1b50",
+"size": 10,
+"bound": false,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 31,
+"addr": "0x143773ff0",
+"size": 1024,
+"bound": false,
+"data_refs": 10,
+"calls": 9,
+"strings": [
+"(null)",
+"Unable to find any instance for object index '%d' name '%s'"
+]
+},
+{
+"sites": 30,
+"addr": "0x1437c5980",
+"size": 56,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 24,
+"addr": "0x1437b6880",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 18,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 24,
+"addr": "0x1437b6870",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 17,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 24,
+"addr": "0x1437b6860",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 17,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 24,
+"addr": "0x1404e6d00",
+"size": 93,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 23,
+"addr": "0x1437c5a50",
+"size": 46,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 22,
+"addr": "0x140627120",
+"size": 156,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 21,
+"addr": "0x1437b6890",
+"size": 184,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 20,
+"addr": "0x143787a10",
+"size": 1024,
+"bound": false,
+"data_refs": 0,
+"calls": 16,
+"strings": []
+},
+{
+"sites": 19,
+"addr": "0x143b49410",
+"size": 1653,
+"bound": false,
+"data_refs": 3,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 19,
+"addr": "0x143765f30",
+"size": 1024,
+"bound": false,
+"data_refs": 4,
+"calls": 13,
+"strings": [
+"%s() must be called in an instance context",
+"Unknown Function"
+]
+},
+{
+"sites": 18,
+"addr": "0x1437c57f0",
+"size": 56,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 18,
+"addr": "0x140320bf0",
+"size": 87,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 17,
+"addr": "0x1437c5730",
+"size": 46,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 17,
+"addr": "0x1437c54d0",
+"size": 30,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 16,
+"addr": "0x1437c58c0",
+"size": 46,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 15,
+"addr": "0x1437c51c0",
+"size": 44,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 15,
+"addr": "0x140328cd0",
+"size": 52,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 14,
+"addr": "0x1402fa5e0",
+"size": 44,
+"bound": false,
+"data_refs": 1,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 14,
+"addr": "0x1402f7a20",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 15,
+"strings": [
+"gml_Script___input_axis_is_directional"
+]
+},
+{
+"sites": 13,
+"addr": "0x1437a0010",
+"size": 102,
+"bound": false,
+"data_refs": 1,
+"calls": 1,
+"strings": [
+"No error",
+"Unable to change managed object: %s"
+]
+},
+{
+"sites": 13,
+"addr": "0x1404464a0",
+"size": 105,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 12,
+"addr": "0x1437b8b90",
+"size": 237,
+"bound": false,
+"data_refs": 1,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 11,
+"addr": "0x1437c1790",
+"size": 301,
+"bound": false,
+"data_refs": 8,
+"calls": 4,
+"strings": [
+"ds_grid_create :: invalid ds_grid size (%d, %d)"
+]
+},
+{
+"sites": 11,
+"addr": "0x1437b6b00",
+"size": 227,
+"bound": false,
+"data_refs": 0,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 11,
+"addr": "0x1403819c0",
+"size": 75,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 11,
+"addr": "0x14036ba80",
+"size": 52,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 10,
+"addr": "0x143787f30",
+"size": 78,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 10,
+"addr": "0x143774690",
+"size": 509,
+"bound": false,
+"data_refs": 7,
+"calls": 1,
+"strings": [
+"(null)",
+"Unable to find any instance for object index '%d' name '%s'"
+]
+},
+{
+"sites": 9,
+"addr": "0x1437c56d0",
+"size": 1024,
+"bound": false,
+"data_refs": 12,
+"calls": 5,
+"strings": [
+"Must finish writing vertex before end.",
+"Illegal vertex buffer specified."
+]
+},
+{
+"sites": 9,
+"addr": "0x140b1c0f0",
+"size": 163,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 8,
+"addr": "0x1437c5570",
+"size": 128,
+"bound": false,
+"data_refs": 2,
+"calls": 1,
+"strings": [
+"Illegal vertex format specified",
+"Illegal vertex buffer specified"
+]
+},
+{
+"sites": 8,
+"addr": "0x1437b6970",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 17,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 8,
+"addr": "0x1402faa60",
+"size": 144,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 7,
+"addr": "0x1437a0140",
+"size": 1024,
+"bound": false,
+"data_refs": 1,
+"calls": 12,
+"strings": []
+},
+{
+"sites": 7,
+"addr": "0x143787a20",
+"size": 1024,
+"bound": false,
+"data_refs": 0,
+"calls": 16,
+"strings": []
+},
+{
+"sites": 7,
+"addr": "0x140379010",
+"size": 94,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 7,
+"addr": "0x140328d10",
+"size": 94,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 6,
+"addr": "0x1437c55f0",
+"size": 42,
+"bound": false,
+"data_refs": 2,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 6,
+"addr": "0x143791cd0",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 29,
+"strings": [
+"illegal to use internal names (names that start with @@)",
+"variable_struct_set: illegal to use empty names"
+]
+},
+{
+"sites": 6,
+"addr": "0x14033bbf0",
+"size": 96,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 5,
+"addr": "0x1437b8910",
+"size": 1024,
+"bound": false,
+"data_refs": 24,
+"calls": 20,
+"strings": [
+"Illegal shader handle",
+"DsMutex"
+]
+},
+{
+"sites": 5,
+"addr": "0x1437b6bf0",
+"size": 1024,
+"bound": false,
+"data_refs": 7,
+"calls": 18,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 5,
+"addr": "0x14040a210",
+"size": 1024,
+"bound": true,
+"data_refs": 4,
+"calls": 3,
+"strings": [
+"gml_Script___input_load_sdl2_from_buffer_legacy"
+]
+},
+{
+"sites": 5,
+"addr": "0x14033bb90",
+"size": 93,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 4,
+"addr": "0x1437b6c00",
+"size": 158,
+"bound": false,
+"data_refs": 0,
+"calls": 5,
+"strings": [
+"Trying to get texture from non-existing sprite.",
+"sprite_get_texture: not supported for vector sprites"
+]
+},
+{
+"sites": 4,
+"addr": "0x140543040",
+"size": 109,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 3,
+"addr": "0x143b49c50",
+"size": 160,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 3,
+"addr": "0x143791cc0",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 29,
+"strings": [
+"illegal to use internal names (names that start with @@)",
+"variable_struct_set: illegal to use empty names"
+]
+},
+{
+"sites": 3,
+"addr": "0x1437877f0",
+"size": 1024,
+"bound": false,
+"data_refs": 6,
+"calls": 13,
+"strings": [
+"array_get :: Index [%d] out of range [%d]",
+"array_set :: variable Index [%d] out of range [%d]"
+]
+},
+{
+"sites": 3,
+"addr": "0x143756ee0",
+"size": 73,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 3,
+"addr": "0x1404c91c0",
+"size": 93,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 3,
+"addr": "0x140499cc0",
+"size": 102,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 2,
+"addr": "0x14379fdb0",
+"size": 117,
+"bound": false,
+"data_refs": 5,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 2,
+"addr": "0x1435b8e30",
+"size": 102,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 2,
+"addr": "0x14030bd00",
+"size": 164,
+"bound": false,
+"data_refs": 0,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1437cdd50",
+"size": 161,
+"bound": false,
+"data_refs": 4,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x14379fe30",
+"size": 1024,
+"bound": false,
+"data_refs": 4,
+"calls": 8,
+"strings": [
+"No error",
+"Unable to change managed object: %s"
+]
+},
+{
+"sites": 1,
+"addr": "0x143787940",
+"size": 34,
+"bound": false,
+"data_refs": 0,
+"calls": 0,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x142df3a90",
+"size": 1024,
+"bound": false,
+"data_refs": 18,
+"calls": 24,
+"strings": [
+"gml_Object_obj_shell_CleanUp_0",
+"gml_Object_obj_shell_PreCreate_0"
+]
+},
+{
+"sites": 1,
+"addr": "0x142df3a20",
+"size": 1024,
+"bound": false,
+"data_refs": 17,
+"calls": 21,
+"strings": [
+"gml_Object_obj_shell_CleanUp_0",
+"gml_Object_obj_shell_PreCreate_0"
+]
+},
+{
+"sites": 1,
+"addr": "0x142df3950",
+"size": 1024,
+"bound": false,
+"data_refs": 13,
+"calls": 20,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x142de53d0",
+"size": 1024,
+"bound": false,
+"data_refs": 6,
+"calls": 10,
+"strings": [
+"gml_Script_anon@111@gml_Object_obj_shell_Other_10",
+"index out of bounds request %d maximum size is %d"
+]
+},
+{
+"sites": 1,
+"addr": "0x142be7290",
+"size": 1024,
+"bound": false,
+"data_refs": 25,
+"calls": 28,
+"strings": [
+"gml_Object_obj_PlayerManager_Other_25"
+]
+},
+{
+"sites": 1,
+"addr": "0x1428baa30",
+"size": 1024,
+"bound": false,
+"data_refs": 14,
+"calls": 23,
+"strings": [
+"gml_Script____struct___5701@gml_Object_obj_Player_Collision_obj_BaseEnemy",
+"gml_Object_obj_Player_Collision_obj_BaseEnemy"
+]
+},
+{
+"sites": 1,
+"addr": "0x1428ba9c0",
+"size": 1024,
+"bound": false,
+"data_refs": 15,
+"calls": 22,
+"strings": [
+"gml_Script____struct___5701@gml_Object_obj_Player_Collision_obj_BaseEnemy",
+"gml_Object_obj_Player_Collision_obj_BaseEnemy"
+]
+},
+{
+"sites": 1,
+"addr": "0x1428ba830",
+"size": 1024,
+"bound": false,
+"data_refs": 14,
+"calls": 18,
+"strings": [
+"gml_Script____struct___5701@gml_Object_obj_Player_Collision_obj_BaseEnemy",
+"gml_Object_obj_Player_Collision_obj_BaseEnemy"
+]
+},
+{
+"sites": 1,
+"addr": "0x1428ba770",
+"size": 1024,
+"bound": false,
+"data_refs": 11,
+"calls": 17,
+"strings": [
+"gml_Script____struct___5701@gml_Object_obj_Player_Collision_obj_BaseEnemy",
+"gml_Object_obj_Player_Collision_obj_BaseEnemy"
+]
+},
+{
+"sites": 1,
+"addr": "0x1428ba5e0",
+"size": 1024,
+"bound": false,
+"data_refs": 5,
+"calls": 19,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428ba520",
+"size": 1024,
+"bound": false,
+"data_refs": 6,
+"calls": 18,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428ba460",
+"size": 1024,
+"bound": false,
+"data_refs": 6,
+"calls": 18,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428ba350",
+"size": 1024,
+"bound": false,
+"data_refs": 7,
+"calls": 21,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428ba290",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 19,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428ba180",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 20,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428ba110",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 22,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428ba050",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 22,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428b9f40",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 22,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1428b9e80",
+"size": 1024,
+"bound": false,
+"data_refs": 9,
+"calls": 22,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1423ed120",
+"size": 1024,
+"bound": false,
+"data_refs": 8,
+"calls": 5,
+"strings": [
+"gml_Object_obj_HiScores_Draw_0"
+]
+},
+{
+"sites": 1,
+"addr": "0x1423ed0c0",
+"size": 1024,
+"bound": false,
+"data_refs": 8,
+"calls": 6,
+"strings": [
+"gml_Object_obj_HiScores_Draw_0"
+]
+},
+{
+"sites": 1,
+"addr": "0x1423ed020",
+"size": 1024,
+"bound": false,
+"data_refs": 8,
+"calls": 8,
+"strings": [
+"gml_Object_obj_HiScores_Draw_0"
+]
+},
+{
+"sites": 1,
+"addr": "0x1423e0100",
+"size": 97,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1423c1550",
+"size": 1024,
+"bound": false,
+"data_refs": 22,
+"calls": 21,
+"strings": [
+"gml_Script_CanFetchLeaderboard@gml_Object_obj_HiScores_Create_0"
+]
+},
+{
+"sites": 1,
+"addr": "0x14122bd70",
+"size": 1024,
+"bound": false,
+"data_refs": 8,
+"calls": 21,
+"strings": [
+"gml_Object_obj_CircleHitbox_Create_0"
+]
+},
+{
+"sites": 1,
+"addr": "0x1405025c0",
+"size": 181,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1404dc0a0",
+"size": 1024,
+"bound": false,
+"data_refs": 18,
+"calls": 14,
+"strings": [
+"gml_GlobalScript___scribble_gen_2_parser",
+"gml_Script___scribble_gen_3_devanagari"
+]
+},
+{
+"sites": 1,
+"addr": "0x1404dbdf0",
+"size": 679,
+"bound": false,
+"data_refs": 3,
+"calls": 13,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x1404dbdb0",
+"size": 1024,
+"bound": false,
+"data_refs": 6,
+"calls": 17,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x1404dbac0",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 17,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x1404db810",
+"size": 679,
+"bound": false,
+"data_refs": 3,
+"calls": 13,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x1404db7d0",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 17,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x1404db4f0",
+"size": 1024,
+"bound": false,
+"data_refs": 3,
+"calls": 17,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x1404db370",
+"size": 384,
+"bound": false,
+"data_refs": 1,
+"calls": 7,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 1,
+"addr": "0x1403c0860",
+"size": 84,
+"bound": false,
+"data_refs": 4,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 1,
+"addr": "0x1403c0830",
+"size": 1024,
+"bound": false,
+"data_refs": 16,
+"calls": 21,
+"strings": [
+"gml_GlobalScript___input_gamepad_set_blacklist",
+"gml_Script___input_gamepad_set_description"
+]
+},
+{
+"sites": 1,
+"addr": "0x1403c0650",
+"size": 1024,
+"bound": false,
+"data_refs": 17,
+"calls": 15,
+"strings": [
+"gml_GlobalScript___input_gamepad_set_blacklist",
+"gml_Script___input_gamepad_set_description"
+]
+},
+{
+"sites": 1,
+"addr": "0x1403c0470",
+"size": 1024,
+"bound": false,
+"data_refs": 15,
+"calls": 12,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1436964f0",
+"size": 732,
+"bound": false,
+"data_refs": 7,
+"calls": 17,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b45e0",
+"size": 681,
+"bound": false,
+"data_refs": 7,
+"calls": 15,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b4340",
+"size": 671,
+"bound": false,
+"data_refs": 7,
+"calls": 14,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b2e50",
+"size": 157,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b2bb0",
+"size": 671,
+"bound": false,
+"data_refs": 7,
+"calls": 14,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b2b10",
+"size": 157,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b2870",
+"size": 671,
+"bound": false,
+"data_refs": 7,
+"calls": 14,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b27d0",
+"size": 157,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b2520",
+"size": 681,
+"bound": false,
+"data_refs": 7,
+"calls": 15,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b2480",
+"size": 157,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b21e0",
+"size": 671,
+"bound": false,
+"data_refs": 7,
+"calls": 14,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b2140",
+"size": 157,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b1e90",
+"size": 681,
+"bound": false,
+"data_refs": 7,
+"calls": 15,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b1df0",
+"size": 157,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1434b1b50",
+"size": 671,
+"bound": false,
+"data_refs": 7,
+"calls": 14,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1431a37e0",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1431a36e0",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1431a35e0",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1431a34e0",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f25ee0",
+"size": 619,
+"bound": false,
+"data_refs": 2,
+"calls": 13,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f25c80",
+"size": 605,
+"bound": false,
+"data_refs": 2,
+"calls": 13,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f23fe0",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f23e10",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f1c170",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f19310",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f15180",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f0f770",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f076d0",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f07500",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f03ce0",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142f017c0",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142efecf0",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142df3a30",
+"size": 91,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142df3960",
+"size": 190,
+"bound": false,
+"data_refs": 1,
+"calls": 4,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 0,
+"addr": "0x142df3860",
+"size": 234,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 0,
+"addr": "0x142de5000",
+"size": 974,
+"bound": false,
+"data_refs": 12,
+"calls": 18,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x142be7070",
+"size": 533,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 0,
+"addr": "0x142be6e50",
+"size": 533,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 0,
+"addr": "0x1428ba9d0",
+"size": 91,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba860",
+"size": 339,
+"bound": false,
+"data_refs": 2,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba780",
+"size": 171,
+"bound": false,
+"data_refs": 1,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba610",
+"size": 339,
+"bound": false,
+"data_refs": 2,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba530",
+"size": 171,
+"bound": false,
+"data_refs": 1,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba470",
+"size": 162,
+"bound": false,
+"data_refs": 2,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba360",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba2a0",
+"size": 162,
+"bound": false,
+"data_refs": 2,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba190",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba120",
+"size": 91,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428ba060",
+"size": 162,
+"bound": false,
+"data_refs": 2,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428b9f50",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428b9e90",
+"size": 162,
+"bound": false,
+"data_refs": 2,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1428b9d80",
+"size": 249,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1423ed0d0",
+"size": 70,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1423ed030",
+"size": 140,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1423ecfd0",
+"size": 70,
+"bound": false,
+"data_refs": 0,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1423cf1e0",
+"size": 473,
+"bound": false,
+"data_refs": 4,
+"calls": 10,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1423ce070",
+"size": 473,
+"bound": false,
+"data_refs": 4,
+"calls": 10,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1423c1350",
+"size": 497,
+"bound": false,
+"data_refs": 7,
+"calls": 10,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412dcb50",
+"size": 91,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412d8cd0",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412d8b00",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412d1b40",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412ca080",
+"size": 619,
+"bound": false,
+"data_refs": 2,
+"calls": 13,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412c9e20",
+"size": 605,
+"bound": false,
+"data_refs": 2,
+"calls": 13,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412c8180",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1412c7fb0",
+"size": 459,
+"bound": false,
+"data_refs": 2,
+"calls": 11,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x14122bcd0",
+"size": 157,
+"bound": false,
+"data_refs": 2,
+"calls": 3,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1410d40e0",
+"size": 732,
+"bound": false,
+"data_refs": 7,
+"calls": 17,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140979850",
+"size": 461,
+"bound": false,
+"data_refs": 6,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1407aa0b0",
+"size": 318,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1407a9f70",
+"size": 318,
+"bound": false,
+"data_refs": 2,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140603590",
+"size": 330,
+"bound": false,
+"data_refs": 5,
+"calls": 6,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x14051d860",
+"size": 561,
+"bound": false,
+"data_refs": 5,
+"calls": 10,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1404faaf0",
+"size": 366,
+"bound": false,
+"data_refs": 2,
+"calls": 7,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1404fa980",
+"size": 366,
+"bound": false,
+"data_refs": 2,
+"calls": 7,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1404dbb00",
+"size": 679,
+"bound": false,
+"data_refs": 3,
+"calls": 13,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 0,
+"addr": "0x1404db520",
+"size": 675,
+"bound": false,
+"data_refs": 3,
+"calls": 13,
+"strings": [
+"index out of bounds request %d maximum size is %d",
+"trying to index variable that is not an array"
+]
+},
+{
+"sites": 0,
+"addr": "0x1404c9150",
+"size": 105,
+"bound": false,
+"data_refs": 0,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x14047f230",
+"size": 461,
+"bound": false,
+"data_refs": 6,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140420bc0",
+"size": 463,
+"bound": false,
+"data_refs": 3,
+"calls": 9,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1403c06e0",
+"size": 323,
+"bound": false,
+"data_refs": 3,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1403c0680",
+"size": 84,
+"bound": false,
+"data_refs": 4,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1403c0500",
+"size": 323,
+"bound": false,
+"data_refs": 3,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1403c04a0",
+"size": 84,
+"bound": false,
+"data_refs": 4,
+"calls": 1,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1403c0340",
+"size": 294,
+"bound": false,
+"data_refs": 2,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140396550",
+"size": 91,
+"bound": false,
+"data_refs": 1,
+"calls": 2,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140396390",
+"size": 438,
+"bound": false,
+"data_refs": 4,
+"calls": 8,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140396310",
+"size": 126,
+"bound": false,
+"data_refs": 4,
+"calls": 4,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140315bd0",
+"size": 340,
+"bound": false,
+"data_refs": 2,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140315a70",
+"size": 340,
+"bound": false,
+"data_refs": 2,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x140315910",
+"size": 340,
+"bound": false,
+"data_refs": 2,
+"calls": 5,
+"strings": []
+},
+{
+"sites": 0,
+"addr": "0x1403157b0",
+"size": 340,
+"bound": false,
+"data_refs": 2,
+"calls": 5,
+"strings": []
+}
+]

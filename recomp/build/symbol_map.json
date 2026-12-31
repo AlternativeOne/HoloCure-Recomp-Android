@@ -1,0 +1,445 @@
+[
+ {
+  "addr": "0x143772840",
+  "sites": 10138,
+  "resolved": [
+   "YYCompareVal(RValue const&, RValue const&, double, bool)"
+  ],
+  "fingerprints": [
+   "Cannot compare unset variables",
+   "Illegal array use"
+  ]
+ },
+ {
+  "addr": "0x1437625c0",
+  "sites": 9342,
+  "resolved": [
+   "BOOL_RValue(RValue const*)"
+  ],
+  "fingerprints": [
+   "bool argument incorrect type %d",
+   "bool argument is array",
+   "bool argument is unset"
+  ]
+ },
+ {
+  "addr": "0x140307990",
+  "sites": 8270,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x1437605a0",
+  "sites": 7128,
+  "resolved": [
+   "YYGML_CallMethod(CInstance*, CInstance*, YYRValue&, int, YYRValue const&, YYRValue**)"
+  ],
+  "fingerprints": [
+   "argument is not a method, unable to call",
+   "attempting to call invalid function with script index %d"
+  ]
+ },
+ {
+  "addr": "0x1437645a0",
+  "sites": 6788,
+  "resolved": [
+   "REAL_RValue_Ex(RValue const*)"
+  ],
+  "fingerprints": [
+   "REAL argument incorrect type %s",
+   "REAL argument is unset",
+   "unable to convert string \"%s\" to number"
+  ]
+ },
+ {
+  "addr": "0x1437743a0",
+  "sites": 6433,
+  "resolved": [],
+  "fingerprints": [
+   "No error",
+   "Writing reference to unmanaged object '%s' to variable '%s' in managed object '%s'.",
+   "Writing to variable '%s' in managed object '%s' which is read-only. %s"
+  ]
+ },
+ {
+  "addr": "0x1402fa400",
+  "sites": 3577,
+  "resolved": [],
+  "fingerprints": [
+   "unable to add a number to string"
+  ]
+ },
+ {
+  "addr": "0x143763c70",
+  "sites": 2986,
+  "resolved": [
+   "INT32_RValue(RValue const*)"
+  ],
+  "fingerprints": [
+   "I32 argument incorrect type %d",
+   "I32 argument is array",
+   "I32 argument is undefined"
+  ]
+ },
+ {
+  "addr": "0x1402fa840",
+  "sites": 1702,
+  "resolved": [],
+  "fingerprints": [
+   "invalid type for %s lhs=%s (type=%d), rhs=%s (type=%d)"
+  ]
+ },
+ {
+  "addr": "0x14030b950",
+  "sites": 1525,
+  "resolved": [],
+  "fingerprints": [
+   "unable to add a number to string"
+  ]
+ },
+ {
+  "addr": "0x1403176d0",
+  "sites": 936,
+  "resolved": [],
+  "fingerprints": [
+   "divide by zero"
+  ]
+ },
+ {
+  "addr": "0x140499b60",
+  "sites": 826,
+  "resolved": [],
+  "fingerprints": [
+   "unable to add a number to string"
+  ]
+ },
+ {
+  "addr": "0x143762290",
+  "sites": 679,
+  "resolved": [
+   "ARRAY_LVAL_RValue(YYRValue*, int)",
+   "SET_RValue_Array(RValue*, RValue*, YYObjectBase*, int)"
+  ],
+  "fingerprints": [
+   "Unable to write to immutable array"
+  ]
+ },
+ {
+  "addr": "0x143787840",
+  "sites": 663,
+  "resolved": [
+   "F_ArrayGet(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "YYGML_array_get(YYRValue&, YYRValue const&, int, bool)"
+  ],
+  "fingerprints": [
+   "array_get :: Index [%d] out of range [%d]"
+  ]
+ },
+ {
+  "addr": "0x1437c1a30",
+  "sites": 508,
+  "resolved": [
+   "F_DsListGetCDS(int)",
+   "F_DsListSize_Internal(int)",
+   "F_PhysicsDestroyParticleRegionPoly(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonAnimationList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonBoneList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonFindSlot(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSkinList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSlotData(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSlotDataInstance(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSlotList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "YYGML_ds_grid_get(YYRValue&, int, int, int)",
+   "YYGML_ds_grid_set(int, int, int, YYRValue const&)",
+   "dsListGetSize"
+  ],
+  "fingerprints": [
+   "Data structure with index does not exist."
+  ]
+ },
+ {
+  "addr": "0x143791c10",
+  "sites": 468,
+  "resolved": [
+   "F_EventInherited(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "Perform_Event(CInstance*, CInstance*, int, int)",
+   "Perform_Event_All(int, int)",
+   "Perform_Event_Object(CInstance*, CInstance*, int, int, int)",
+   "YYGML_event_inherited(CInstance*, CInstance*)"
+  ],
+  "fingerprints": [
+   "Attempt to dispatch event on non-instance object"
+  ]
+ },
+ {
+  "addr": "0x143763df0",
+  "sites": 394,
+  "resolved": [
+   "INT64_RValue(RValue const*)"
+  ],
+  "fingerprints": [
+   "I64 argument incorrect type %d",
+   "I64 argument is undefined",
+   "I64 argument is unset"
+  ]
+ },
+ {
+  "addr": "0x143760be0",
+  "sites": 320,
+  "resolved": [
+   "DoPushEnv(unsigned int, unsigned char*, unsigned char const*, VMExec*)",
+   "YYGML_NewWithIterator(SWithIterator*, YYObjectBase**, YYObjectBase**, YYRValue const&)"
+  ],
+  "fingerprints": [
+   "invalid with reference"
+  ]
+ },
+ {
+  "addr": "0x1437c18c0",
+  "sites": 255,
+  "resolved": [
+   "F_DsListGetCDS(int)",
+   "F_DsListSize_Internal(int)",
+   "F_PhysicsDestroyParticleRegionPoly(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonAnimationList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonBoneList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonFindSlot(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSkinList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSlotData(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSlotDataInstance(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_SkeletonSlotList(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "YYGML_ds_grid_get(YYRValue&, int, int, int)",
+   "YYGML_ds_grid_set(int, int, int, YYRValue const&)",
+   "dsListGetSize"
+  ],
+  "fingerprints": [
+   "Data structure with index does not exist."
+  ]
+ },
+ {
+  "addr": "0x143b60270",
+  "sites": 201,
+  "resolved": [],
+  "fingerprints": [
+   "fmod"
+  ]
+ },
+ {
+  "addr": "0x143791fe0",
+  "sites": 198,
+  "resolved": [
+   "F_VariableInstanceSetPost(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_VariableInstanceSetPre(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "YYGML_variable_struct_set(CInstance*, CInstance*, YYRValue&, YYRValue const&, YYRValue const&)"
+  ],
+  "fingerprints": [
+   "illegal to use internal names (names that start with @@)",
+   "variable_struct_set: illegal to use empty names"
+  ]
+ },
+ {
+  "addr": "0x1437a66b0",
+  "sites": 100,
+  "resolved": [
+   "BufferLoadAsync(int, char const*, int, int, int (*)(HTTP_REQ_CONTEXT*, void*, int*), long, void*, bool, char const*, bool)",
+   "BufferSaveAsync(int, char const*, int, int, int (*)(HTTP_REQ_CONTEXT*, void*, int*), long, void*, bool, char const*, bool)",
+   "Buffer_Write_Array(int, unsigned char*, int)",
+   "F_BUFFER_Base64_Decode_Ext(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Base64_Encode(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_CRC32(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Fill(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_GetAddress(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_GetSurface(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Get_Size(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Load_Ext(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Load_Partial(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_MD5(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Peek(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Poke(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Read(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Resize(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_SHA1(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Save(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Save_Ext(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Seek(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_SetSurface(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_SetUsedSize(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Tell(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_BUFFER_Write(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "F_Shader_Set_Uniform_F_Buffer(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "YYGML_BUFFER_Write(int, int, YYRValue const&)"
+  ],
+  "fingerprints": [
+   "Illegal Buffer Index %d"
+  ]
+ },
+ {
+  "addr": "0x1437878c0",
+  "sites": 49,
+  "resolved": [
+   "F_ArraySet(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "YYGML_array_set(YYRValue const&, int, YYRValue const&)"
+  ],
+  "fingerprints": [
+   "array_set :: argument 0 is not an array",
+   "array_set :: takes 3 arguments",
+   "array_set :: variable Index [%d] out of range [%d]"
+  ]
+ },
+ {
+  "addr": "0x14030ba90",
+  "sites": 37,
+  "resolved": [],
+  "fingerprints": [
+   "unable to mod by 0"
+  ]
+ },
+ {
+  "addr": "0x1437c1c90",
+  "sites": 37,
+  "resolved": [
+   "YYGML_ds_map_add(int, YYRValue const&, YYRValue const&)"
+  ],
+  "fingerprints": [
+   "Data structure with index %d, does not exist",
+   "DsMutex"
+  ]
+ },
+ {
+  "addr": "0x1437a0010",
+  "sites": 13,
+  "resolved": [],
+  "fingerprints": [
+   "No error",
+   "Unable to change managed object: %s"
+  ]
+ },
+ {
+  "addr": "0x1437c1790",
+  "sites": 11,
+  "resolved": [],
+  "fingerprints": [
+   "ds_grid_create :: invalid ds_grid size (%d, %d)"
+  ]
+ },
+ {
+  "addr": "0x143774690",
+  "sites": 10,
+  "resolved": [
+   "Variable_SetValue(int, int, int, RValue*)",
+   "YYGML_FindInstance(int)"
+  ],
+  "fingerprints": [
+   "(null)",
+   "Unable to find any instance for object index '%d' name '%s'"
+  ]
+ },
+ {
+  "addr": "0x1437c5570",
+  "sites": 8,
+  "resolved": [
+   "F_Vertex_Begin_debug(RValue&, CInstance*, CInstance*, int, RValue*)",
+   "YYGML_vertex_begin(int, int)"
+  ],
+  "fingerprints": [
+   "Illegal vertex buffer specified",
+   "Illegal vertex format specified"
+  ]
+ },
+ {
+  "addr": "0x1437b6c00",
+  "sites": 4,
+  "resolved": [
+   "F_SpriteGetTexture(RValue&, CInstance*, CInstance*, int, RValue*)"
+  ],
+  "fingerprints": [
+   "Trying to get texture from non-existing sprite.",
+   "sprite_get_texture: not supported for skeleton based sprites",
+   "sprite_get_texture: not supported for vector sprites"
+  ]
+ },
+ {
+  "addr": "0x1404db370",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x1404db520",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x1404db810",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x1404dbb00",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x1404dbdf0",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x142be6e50",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x142be7070",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x142df3860",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ },
+ {
+  "addr": "0x142df3960",
+  "sites": 1,
+  "resolved": [],
+  "fingerprints": [
+   "index out of bounds request %d maximum size is %d",
+   "trying to index variable that is not an array"
+  ]
+ }
+]

@@ -1,0 +1,674 @@
+[
+ {
+  "addr": "0x143760470",
+  "sites": 42145,
+  "rare_consts": 2,
+  "score": 7.3,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z16Debug_GetWatchesP15Buffer_StandardS0_",
+   "_Z18Extension_Finalizev"
+  ]
+ },
+ {
+  "addr": "0x1437609e0",
+  "sites": 10561,
+  "rare_consts": 2,
+  "score": 11.2,
+  "margin": 1.73,
+  "best": "ImGui::InputTextEx(char const*, char const*, char*, int, ImVec2 const&, int, int (*)(ImGuiInputTextCallbackData*), void*)",
+  "runners_up": [
+   "_spAttachmentLoader_setError",
+   "_spAttachmentLoader_setUnknownTypeError"
+  ]
+ },
+ {
+  "addr": "0x1402f8180",
+  "sites": 9320,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x143774d90",
+  "sites": 7498,
+  "rare_consts": 3,
+  "score": 9.6,
+  "margin": 1.0,
+  "best": "ImGui::EndFrame()",
+  "runners_up": [
+   "_ZN5ImGui19BeginDragDropSourceEi",
+   "SSL_state_func_code"
+  ]
+ },
+ {
+  "addr": "0x143761370",
+  "sites": 7384,
+  "rare_consts": 2,
+  "score": 7.2,
+  "margin": 1.0,
+  "best": "CFontGM::GetEffectParams(RValue&)",
+  "runners_up": [
+   "_Z16F_MoveAndCollideR6RValueP9CInstanceS2_iPS_",
+   "_Z14Variable_CloneR6RValueP9CInstanceS2_PS_d"
+  ]
+ },
+ {
+  "addr": "0x143760080",
+  "sites": 6580,
+  "rare_consts": 2,
+  "score": 12.6,
+  "margin": 1.0,
+  "best": "Extension_Initialize()",
+  "runners_up": [
+   "_ZN14CNineSliceData4DrawEfffffjfiP7CSpriteb",
+   "jpeg_make_c_derived_tbl"
+  ]
+ },
+ {
+  "addr": "0x1437743a0",
+  "sites": 6433,
+  "rare_consts": 6,
+  "score": 19.2,
+  "margin": 1.24,
+  "best": "DoPush(unsigned int, unsigned char*, unsigned char const*, VMExec*)",
+  "runners_up": [
+   "_Z5DoPopjPhPKhP6VMExec",
+   "ssl3_read_alert"
+  ]
+ },
+ {
+  "addr": "0x1437745b0",
+  "sites": 5653,
+  "rare_consts": 3,
+  "score": 10.6,
+  "margin": 1.0,
+  "best": "F_MoveAndCollide(RValue&, CInstance*, CInstance*, int, RValue*)",
+  "runners_up": [
+   "_Z14Variable_CloneR6RValueP9CInstanceS2_PS_d",
+   "_Z13F_JS_ToNumberR6RValueS0_b"
+  ]
+ },
+ {
+  "addr": "0x1402fa260",
+  "sites": 4791,
+  "rare_consts": 2,
+  "score": 6.7,
+  "margin": 1.0,
+  "best": "DEEP_COPY_RValue(RValue*, RValue const*)",
+  "runners_up": [
+   "_Z13F_GPUSetStateR6RValueP9CInstanceS2_iPS_",
+   "_Z13F_FontGetInfoR6RValueP9CInstanceS2_iPS_"
+  ]
+ },
+ {
+  "addr": "0x143774020",
+  "sites": 3165,
+  "rare_consts": 2,
+  "score": 6.6,
+  "margin": 1.0,
+  "best": "GainEffectStruct::GainEffectStruct(YYObjectBase*)",
+  "runners_up": [
+   "_Z8KindNamePK6RValue",
+   "_Z13YYGetPtrOrIntPK6RValuei"
+  ]
+ },
+ {
+  "addr": "0x143773540",
+  "sites": 1827,
+  "rare_consts": 2,
+  "score": 11.7,
+  "margin": 1.0,
+  "best": "DoPush(unsigned int, unsigned char*, unsigned char const*, VMExec*)",
+  "runners_up": [
+   "_Z5DoPopjPhPKhP6VMExec",
+   "_Z21AudioBus_prop_SetGainP9CInstanceS0_R6RValueiPPS1_"
+  ]
+ },
+ {
+  "addr": "0x1402fa840",
+  "sites": 1702,
+  "rare_consts": 3,
+  "score": 10.7,
+  "margin": 1.0,
+  "best": "F_SpriteGetInfo(RValue&, CInstance*, CInstance*, int, RValue*)",
+  "runners_up": [
+   "_Z16F_StringSplitExtR6RValueP9CInstanceS2_iPS_",
+   "_Z17F_ParticleGetInfoR6RValueP9CInstanceS2_iPS_"
+  ]
+ },
+ {
+  "addr": "0x143762290",
+  "sites": 679,
+  "rare_consts": 4,
+  "score": 9.0,
+  "margin": 1.0,
+  "best": "Peer2PeerBackend::PurgeUnconnectedPeers(unsigned int)",
+  "runners_up": [
+   "_Z12Debug_AddTag12eTagNameTypePKcz",
+   "_Z13STRING_RValuePPcS0_PiPK6RValue"
+  ]
+ },
+ {
+  "addr": "0x1437c1a30",
+  "sites": 508,
+  "rare_consts": 4,
+  "score": 16.8,
+  "margin": 1.0,
+  "best": "F_DsGridSet_release(RValue&, CInstance*, CInstance*, int, RValue*)",
+  "runners_up": [
+   "_Z17F_DsGridSet_debugR6RValueP9CInstanceS2_iPS_",
+   "_Z14F_DsGridSetPreR6RValueP9CInstanceS2_iPS_"
+  ]
+ },
+ {
+  "addr": "0x1405d1a60",
+  "sites": 459,
+  "rare_consts": 10,
+  "score": 31.7,
+  "margin": 1.05,
+  "best": "CNineSliceData::DrawFromCache(float, float, float, unsigned int, float, CSprite*, bool)",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_Z20Extension_PrePreparev"
+  ]
+ },
+ {
+  "addr": "0x143760be0",
+  "sites": 320,
+  "rare_consts": 6,
+  "score": 17.0,
+  "margin": 1.0,
+  "best": "YYGML_NewWithIterator(SWithIterator*, YYObjectBase**, YYObjectBase**, YYRValue const&)",
+  "runners_up": [
+   "_Z9DoPushEnvjPhPKhP6VMExec",
+   "_ZN11ImFontAtlas30AddFontFromMemoryCompressedTTFEPKvifPK12ImFontConfigPKt"
+  ]
+ },
+ {
+  "addr": "0x143b60270",
+  "sites": 201,
+  "rare_consts": 6,
+  "score": 17.5,
+  "margin": 1.0,
+  "best": "ImGui::InputTextEx(char const*, char const*, char*, int, ImVec2 const&, int, int (*)(ImGuiInputTextCallbackData*), void*)",
+  "runners_up": [
+   "TT_RunIns",
+   "json_tokener_parse_ex"
+  ]
+ },
+ {
+  "addr": "0x1437b8a30",
+  "sites": 152,
+  "rare_consts": 5,
+  "score": 20.5,
+  "margin": 1.18,
+  "best": "VM::Exec(CCode*, YYObjectBase*, YYObjectBase*, RValue*, YYObjectBase*, int, RValue*, int, YYObjectBase*)",
+  "runners_up": [
+   "_Z27Debug_ExecuteBreakConditionP15Buffer_Standard",
+   "Java_com_yoyogames_runner_RunnerJNILib_CreateVersionDSMap"
+  ]
+ },
+ {
+  "addr": "0x143791eb0",
+  "sites": 134,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x1402f7b30",
+  "sites": 132,
+  "rare_consts": 2,
+  "score": 7.3,
+  "margin": 1.0,
+  "best": "F_DsMapSecureSaveBuffer(RValue&, CInstance*, CInstance*, int, RValue*)",
+  "runners_up": [
+   "_Z10F_ArrayAnyR6RValueP9CInstanceS2_iPS_",
+   "_Z10F_ArrayAllR6RValueP9CInstanceS2_iPS_"
+  ]
+ },
+ {
+  "addr": "0x143791ce0",
+  "sites": 70,
+  "rare_consts": 3,
+  "score": 12.6,
+  "margin": 1.0,
+  "best": "Extension_Initialize()",
+  "runners_up": [
+   "_ZN14CNineSliceData4DrawEfffffjfiP7CSpriteb",
+   "jpeg_make_c_derived_tbl"
+  ]
+ },
+ {
+  "addr": "0x1437602a0",
+  "sites": 69,
+  "rare_consts": 3,
+  "score": 11.5,
+  "margin": 1.0,
+  "best": "F_JS_Object_DefaultValue(YYObjectBase*, RValue&, int)",
+  "runners_up": [
+   "_Z5DoSubjPhPKhP6VMExec",
+   "_Z5DoDivjPhPKhP6VMExec"
+  ]
+ },
+ {
+  "addr": "0x1437b6880",
+  "sites": 24,
+  "rare_consts": 6,
+  "score": 26.0,
+  "margin": 1.0,
+  "best": "CInstance::Assign(CInstance*, bool)",
+  "runners_up": [
+   "_ZN9CInstance4DumpER11tagIConsole",
+   "_ZN9CInstance9SerialiseEP7IBuffer"
+  ]
+ },
+ {
+  "addr": "0x1437b6890",
+  "sites": 21,
+  "rare_consts": 6,
+  "score": 26.0,
+  "margin": 1.0,
+  "best": "CInstance::Assign(CInstance*, bool)",
+  "runners_up": [
+   "_ZN9CInstance4DumpER11tagIConsole",
+   "_ZN9CInstance9SerialiseEP7IBuffer"
+  ]
+ },
+ {
+  "addr": "0x143b49410",
+  "sites": 19,
+  "rare_consts": 12,
+  "score": 40.1,
+  "margin": 1.0,
+  "best": "ImGui::Begin(char const*, bool*, int)",
+  "runners_up": [
+   "$x.162",
+   "x25519_scalar_mult_generic"
+  ]
+ },
+ {
+  "addr": "0x1437c1790",
+  "sites": 11,
+  "rare_consts": 2,
+  "score": 12.4,
+  "margin": 3.62,
+  "best": "ssl3_send_client_verify",
+  "runners_up": [
+   "_ZN14ALCdevice_null10ThreadFuncEPS_",
+   "_Z18channelsFromFormati"
+  ]
+ },
+ {
+  "addr": "0x1437b6b00",
+  "sites": 11,
+  "rare_consts": 3,
+  "score": 9.7,
+  "margin": 1.0,
+  "best": "CFontGM::GetEffectParams(RValue&)",
+  "runners_up": [
+   "_Z14Variable_CloneR6RValueP9CInstanceS2_PS_d",
+   "_ZN9CInstanceC2Effiib"
+  ]
+ },
+ {
+  "addr": "0x143774690",
+  "sites": 10,
+  "rare_consts": 2,
+  "score": 6.8,
+  "margin": 1.0,
+  "best": "YYZipFile::YYZipFile(int)",
+  "runners_up": [
+   "_Z9F_ZipSaveR6RValueP9CInstanceS2_iPS_",
+   "_Z37YYGML_instance_waiting_for_activationi"
+  ]
+ },
+ {
+  "addr": "0x1437a0140",
+  "sites": 7,
+  "rare_consts": 2,
+  "score": 10.8,
+  "margin": 1.0,
+  "best": "TextureLoadManager::ProcessSpriteLoadRequest(SSpriteLoadRequest*, bool)",
+  "runners_up": [
+   "_Z22Variable_Global_GetVariiP6RValuebb",
+   "CRYPTO_gcm128_setiv"
+  ]
+ },
+ {
+  "addr": "0x1404db370",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x1404db520",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x1404db810",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x1404dbb00",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x1404dbdf0",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x1405025c0",
+  "sites": 1,
+  "rare_consts": 3,
+  "score": 10.4,
+  "margin": 1.0,
+  "best": "F_VariableGlobalExists(RValue&, CInstance*, CInstance*, int, RValue*)",
+  "runners_up": [
+   "_Z17F_ParticleGetInfoR6RValueP9CInstanceS2_iPS_",
+   "_ZN7CCamera14SetBeginScriptEP6RValue"
+  ]
+ },
+ {
+  "addr": "0x1410d40e0",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 24.4,
+  "margin": 1.0,
+  "best": "DoSub(unsigned int, unsigned char*, unsigned char const*, VMExec*)",
+  "runners_up": [
+   "_Z5DoDivjPhPKhP6VMExec",
+   "_Z5DoModjPhPKhP6VMExec"
+  ]
+ },
+ {
+  "addr": "0x1412c9e20",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 21.0,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_ZN7CSprite12BuildSWFDataEPcii",
+   "Camellia_EncryptBlock_Rounds"
+  ]
+ },
+ {
+  "addr": "0x1412ca080",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 21.0,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_ZN7CSprite12BuildSWFDataEPcii",
+   "Camellia_EncryptBlock_Rounds"
+  ]
+ },
+ {
+  "addr": "0x1423ed120",
+  "sites": 1,
+  "rare_consts": 32,
+  "score": 115.2,
+  "margin": 2.33,
+  "best": "CNineSliceData::Draw(float, float, float, float, float, unsigned int, float, int, CSprite*, bool)",
+  "runners_up": [
+   "$x.68",
+   "_ZN5ImGui5BeginEPKcPbi"
+  ]
+ },
+ {
+  "addr": "0x142be6e50",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x142be7070",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x142de5000",
+  "sites": 1,
+  "rare_consts": 3,
+  "score": 8.4,
+  "margin": 1.0,
+  "best": "Debug_GetWatches(Buffer_Standard*, Buffer_Standard*)",
+  "runners_up": [
+   "_ZN6ImPlot14ShowDatePickerEPKcPiP10ImPlotTimePKS3_S6_",
+   "_ZN7CSprite9DrawShapeEiiifffffjjf"
+  ]
+ },
+ {
+  "addr": "0x142df3860",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x142df3960",
+  "sites": 1,
+  "rare_consts": 2,
+  "score": 7.0,
+  "margin": 1.0,
+  "best": "STRING_RValue(char**, char**, int*, RValue const*)",
+  "runners_up": [
+   "_Z19GET_RValue_PropertyP6RValueS0_P12YYObjectBasei",
+   "_Z10GET_RValueP6RValueS0_P12YYObjectBaseibb"
+  ]
+ },
+ {
+  "addr": "0x142df3a90",
+  "sites": 1,
+  "rare_consts": 9,
+  "score": 35.4,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_ZN7CSprite12BuildSWFDataEPcii",
+   "_Z5DoSubjPhPKhP6VMExec"
+  ]
+ },
+ {
+  "addr": "0x142f25c80",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 21.0,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_ZN7CSprite12BuildSWFDataEPcii",
+   "Camellia_EncryptBlock_Rounds"
+  ]
+ },
+ {
+  "addr": "0x142f25ee0",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 21.0,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_ZN7CSprite12BuildSWFDataEPcii",
+   "Camellia_EncryptBlock_Rounds"
+  ]
+ },
+ {
+  "addr": "0x1434b1b50",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1434b1e90",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1434b21e0",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1434b2520",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1434b2870",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1434b2bb0",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1434b4340",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1434b45e0",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 18.5,
+  "margin": 1.0,
+  "best": "Extension_PrePrepare()",
+  "runners_up": [
+   "_Z23AndroidGamepadConnectediPcS_iiiiii",
+   "_ZN7CSprite12BuildSWFDataEPcii"
+  ]
+ },
+ {
+  "addr": "0x1436964f0",
+  "sites": 1,
+  "rare_consts": 5,
+  "score": 24.4,
+  "margin": 1.0,
+  "best": "DoSub(unsigned int, unsigned char*, unsigned char const*, VMExec*)",
+  "runners_up": [
+   "_Z5DoDivjPhPKhP6VMExec",
+   "_Z5DoModjPhPKhP6VMExec"
+  ]
+ }
+]

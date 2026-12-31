@@ -1,0 +1,2916 @@
+[
+ {
+  "addr": "0x1437952b0",
+  "sites": 1103,
+  "region": "runner",
+  "size": 24,
+  "n_insns": 6,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov eax, dword ptr [rip + 0x1e1ac96]",
+   "and ecx, 0xffffff",
+   "shl eax, 0x18",
+   "or eax, ecx",
+   "mov dword ptr [rip + 0x1e1ac81], eax",
+   "ret "
+  ],
+  "callers": 157
+ },
+ {
+  "addr": "0x143787a40",
+  "sites": 1039,
+  "region": "runner",
+  "size": 63,
+  "n_insns": 16,
+  "inputs": [
+   "rcx",
+   "xmm0"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x143788e70"
+  ],
+  "first": [
+   "sub rsp, 0x28",
+   "test rcx, rcx",
+   "mov eax, 1",
+   "mov edx, 0xffffffff",
+   "xorps xmm0, xmm0",
+   "cvtsi2sd xmm0, rcx",
+   "cmovs eax, edx",
+   "movd xmm1, eax",
+   "cvtdq2pd xmm1, xmm1",
+   "addsd xmm1, xmm0"
+  ],
+  "callers": 472
+ },
+ {
+  "addr": "0x1437b6980",
+  "sites": 974,
+  "region": "runner",
+  "size": 116,
+  "n_insns": 32,
+  "inputs": [
+   "rdx",
+   "xmm0",
+   "xmm2",
+   "xmm3"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x143747160",
+   "0x1438034c0",
+   "0x1437f5f50",
+   "0x143760080"
+  ],
+  "first": [
+   "push rbx",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "xorps xmm0, xmm0",
+   "comiss xmm0, xmm2",
+   "mov ebx, edx",
+   "movaps xmmword ptr [rsp + 0x20], xmm7",
+   "movaps xmm6, xmm2",
+   "movaps xmm7, xmm3",
+   "jbe 0x1437b69a8"
+  ],
+  "callers": 89
+ },
+ {
+  "addr": "0x1437b6960",
+  "sites": 800,
+  "region": "runner",
+  "size": 5,
+  "n_insns": 1,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1439081c0"
+  ],
+  "first": [
+   "jmp 0x1439081c0"
+  ],
+  "callers": 116
+ },
+ {
+  "addr": "0x143795260",
+  "sites": 764,
+  "region": "runner",
+  "size": 66,
+  "n_insns": 14,
+  "inputs": [
+   "xmm0",
+   "xmm2"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143891630"
+  ],
+  "first": [
+   "sub rsp, 0x28",
+   "movss xmm1, dword ptr [rip + 0x17b7284]",
+   "xorps xmm2, xmm2",
+   "mov ecx, dword ptr [rip + 0x1e1acd3]",
+   "minss xmm1, xmm0",
+   "maxss xmm2, xmm1",
+   "mulss xmm2, dword ptr [rip + 0x17b837f]",
+   "cvttss2si rax, xmm2",
+   "mov edx, eax",
+   "mov dword ptr [rip + 0x1e1acba], eax"
+  ],
+  "callers": 91
+ },
+ {
+  "addr": "0x1437b6a00",
+  "sites": 705,
+  "region": "runner",
+  "size": 66,
+  "n_insns": 19,
+  "inputs": [
+   "rcx",
+   "rdx",
+   "xmm0",
+   "xmm2",
+   "xmm3"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x143747160",
+   "0x1438034c0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "push rdi",
+   "sub rsp, 0x70",
+   "movaps xmmword ptr [rsp + 0x60], xmm6",
+   "xorps xmm0, xmm0",
+   "comiss xmm0, xmm2",
+   "mov edi, edx",
+   "mov rbx, rcx",
+   "movaps xmmword ptr [rsp + 0x50], xmm7",
+   "movaps xmm6, xmm2"
+  ],
+  "callers": 208
+ },
+ {
+  "addr": "0x143787840",
+  "sites": 663,
+  "region": "runner",
+  "size": 117,
+  "n_insns": 31,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "array_get :: Index [%d] out of range [%d]"
+  ],
+  "callees": [
+   "0x1437631d0",
+   "0x143760080"
+  ],
+  "first": [
+   "push rbx",
+   "sub rsp, 0x30",
+   "cmp dword ptr [rdx + 0xc], 3",
+   "mov rbx, rcx",
+   "jne 0x143787852",
+   "mov rdx, qword ptr [rdx]",
+   "cmp dword ptr [rdx + 0xc], 2",
+   "jne 0x14378789e",
+   "cmp qword ptr [rdx], 0",
+   "je 0x14378789e"
+  ],
+  "callers": 108
+ },
+ {
+  "addr": "0x1437b6950",
+  "sites": 582,
+  "region": "runner",
+  "size": 5,
+  "n_insns": 1,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x143908150"
+  ],
+  "first": [
+   "jmp 0x143908150"
+  ],
+  "callers": 122
+ },
+ {
+  "addr": "0x1437c1a30",
+  "sites": 508,
+  "region": "runner",
+  "size": 604,
+  "n_insns": 160,
+  "inputs": [
+   "r8",
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Data structure with index does not exist."
+  ],
+  "callees": [
+   "0x143767920",
+   "0x1437694b0",
+   "0x14375d940",
+   "0x1402f7910",
+   "0x1437b8d40",
+   "0x14375d890",
+   "0x143760080"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r14",
+   "sub rsp, 0x50",
+   "mov rbx, r9",
+   "mov ebp, r8d",
+   "mov r14d, edx",
+   "movsxd r8, ecx"
+  ],
+  "callers": 13
+ },
+ {
+  "addr": "0x143787f00",
+  "sites": 493,
+  "region": "runner",
+  "size": 39,
+  "n_insns": 9,
+  "inputs": [
+   "xmm0"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x143898bb0"
+  ],
+  "first": [
+   "sub rsp, 0x38",
+   "movaps xmmword ptr [rsp + 0x20], xmm6",
+   "movaps xmm6, xmm0",
+   "movsd xmm0, qword ptr [rip + 0x17c47ac]",
+   "call 0x143898bb0",
+   "mulsd xmm0, xmm6",
+   "movaps xmm6, xmmword ptr [rsp + 0x20]",
+   "add rsp, 0x38",
+   "ret "
+  ],
+  "callers": 189
+ },
+ {
+  "addr": "0x143791c10",
+  "sites": 468,
+  "region": "runner",
+  "size": 165,
+  "n_insns": 43,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Attempt to dispatch event on non-instance object"
+  ],
+  "callees": [
+   "0x1437d1200",
+   "0x143760080",
+   "0x1438f1470"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, rcx",
+   "mov rbx, rdx",
+   "mov ecx, dword ptr [rip + 0x1e1fffa]",
+   "call 0x1437d1200",
+   "cmp al, 1",
+   "je 0x143791c45",
+   "lea rcx, [rip + 0xa8ed6a]"
+  ],
+  "callers": 457
+ },
+ {
+  "addr": "0x1437c18c0",
+  "sites": 255,
+  "region": "runner",
+  "size": 363,
+  "n_insns": 99,
+  "inputs": [
+   "r8",
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Data structure with index does not exist."
+  ],
+  "callees": [
+   "0x1402f7910",
+   "0x1437b8d40",
+   "0x143760080"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x40",
+   "xor ebx, ebx",
+   "mov esi, r8d",
+   "cmp byte ptr [rip + 0x1dee70c], bl",
+   "mov r11d, r9d",
+   "movsxd r8, edx",
+   "mov rdi, rcx"
+  ],
+  "callers": 20
+ },
+ {
+  "addr": "0x143795230",
+  "sites": 240,
+  "region": "runner",
+  "size": 48,
+  "n_insns": 11,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143794460"
+  ],
+  "first": [
+   "sub rsp, 0x58",
+   "movzx eax, byte ptr [rsp + 0x80]",
+   "mov byte ptr [rsp + 0x40], al",
+   "mov eax, dword ptr [rip + 0x1e1ad02]",
+   "mov dword ptr [rsp + 0x38], eax",
+   "mov dword ptr [rsp + 0x30], eax",
+   "mov dword ptr [rsp + 0x28], eax",
+   "mov dword ptr [rsp + 0x20], eax",
+   "call 0x143794460",
+   "add rsp, 0x58"
+  ],
+  "callers": 49
+ },
+ {
+  "addr": "0x1437a0080",
+  "sites": 227,
+  "region": "runner",
+  "size": 113,
+  "n_insns": 32,
+  "inputs": [
+   "r8",
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1437625c0",
+   "0x143763c70",
+   "0x143796600"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r9",
+   "mov rsi, rdx",
+   "mov rbp, rcx",
+   "cmp r8d, 2",
+   "jl 0x1437a00b1"
+  ],
+  "callers": 204
+ },
+ {
+  "addr": "0x143791fe0",
+  "sites": 198,
+  "region": "runner",
+  "size": 221,
+  "n_insns": 62,
+  "inputs": [
+   "r8",
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "illegal to use internal names (names that start with @@)",
+   "variable_struct_set: illegal to use empty names"
+  ],
+  "callees": [
+   "0x143766c10",
+   "0x1437664b0",
+   "0x1437d1d60",
+   "0x1437d1fa0",
+   "0x143760080",
+   "0x143773460",
+   "0x1437d6e70",
+   "0x1437743a0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x70",
+   "mov rsi, rdx",
+   "mov rbp, rcx",
+   "xor edx, edx",
+   "mov rcx, r9",
+   "mov rdi, r8"
+  ],
+  "callers": 104
+ },
+ {
+  "addr": "0x1437b8a30",
+  "sites": 152,
+  "region": "runner",
+  "size": 338,
+  "n_insns": 84,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1438fcd80",
+   "0x1437b7c20",
+   "0x1437645a0",
+   "0x143763c70",
+   "0x143919660"
+  ],
+  "first": [
+   "mov rax, rsp",
+   "mov qword ptr [rax + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x90",
+   "movaps xmmword ptr [rax - 0x18], xmm6",
+   "mov rdi, rdx",
+   "movaps xmmword ptr [rax - 0x28], xmm7",
+   "mov ebx, ecx",
+   "movaps xmmword ptr [rax - 0x48], xmm9",
+   "movaps xmmword ptr [rax - 0x58], xmm10"
+  ],
+  "callers": 68
+ },
+ {
+  "addr": "0x143791eb0",
+  "sites": 134,
+  "region": "runner",
+  "size": 294,
+  "n_insns": 88,
+  "inputs": [
+   "r8",
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143766c10",
+   "0x1437664b0",
+   "0x1437d1d60",
+   "0x1437d1fa0",
+   "0x143773460",
+   "0x1437d7300",
+   "0x1437468e0",
+   "0x1402f7910",
+   "0x143746d80",
+   "0x143789da0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x70",
+   "mov rdi, rdx",
+   "mov rsi, rcx",
+   "xor edx, edx",
+   "mov rcx, r9",
+   "mov rbx, r8"
+  ],
+  "callers": 109
+ },
+ {
+  "addr": "0x1437b89a0",
+  "sites": 108,
+  "region": "runner",
+  "size": 136,
+  "n_insns": 31,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Illegal shader handle"
+  ],
+  "callees": [
+   "0x1437b7c20",
+   "0x143760080"
+  ],
+  "first": [
+   "cmp ecx, -1",
+   "jne 0x1437b89cd",
+   "cmp qword ptr [rip + 0x1fd3473], 0",
+   "je 0x1437b8a09",
+   "cmp qword ptr [rip + 0x1fd3461], 0",
+   "mov qword ptr [rip + 0x1fd345e], 0",
+   "setne al",
+   "mov byte ptr [rip + 0x1fd3441], al",
+   "jmp 0x1437b8a10",
+   "test ecx, ecx"
+  ],
+  "callers": 66
+ },
+ {
+  "addr": "0x1437b8950",
+  "sites": 104,
+  "region": "runner",
+  "size": 74,
+  "n_insns": 16,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1438fcd80",
+   "0x1437b7c20"
+  ],
+  "first": [
+   "sub rsp, 0x28",
+   "call 0x1438fcd80",
+   "cmp qword ptr [rip + 0x1fd34bf], 0",
+   "je 0x1437b8981",
+   "cmp qword ptr [rip + 0x1fd34ad], 0",
+   "mov qword ptr [rip + 0x1fd34aa], 0",
+   "setne al",
+   "mov byte ptr [rip + 0x1fd348d], al",
+   "jmp 0x1437b8988",
+   "movzx eax, byte ptr [rip + 0x1fd3484]"
+  ],
+  "callers": 67
+ },
+ {
+  "addr": "0x1437a66b0",
+  "sites": 100,
+  "region": "runner",
+  "size": 73,
+  "n_insns": 20,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Illegal Buffer Index %d"
+  ],
+  "callees": [
+   "0x143760080"
+  ],
+  "first": [
+   "sub rsp, 0x28",
+   "test ecx, ecx",
+   "js 0x1437a66e1",
+   "cmp ecx, dword ptr [rip + 0x1fe56da]",
+   "jge 0x1437a66e1",
+   "mov rax, qword ptr [rip + 0x1fe56c9]",
+   "movsxd r9, ecx",
+   "mov r10, qword ptr [rax + r9*8]",
+   "test r10, r10",
+   "je 0x1437a66e1"
+  ],
+  "callers": 12
+ },
+ {
+  "addr": "0x14379fe40",
+  "sites": 84,
+  "region": "runner",
+  "size": 92,
+  "n_insns": 22,
+  "inputs": [
+   "r8",
+   "rcx"
+  ],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1437410b0"
+  ],
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "movsxd rbx, r8d",
+   "cmp ebx, -1",
+   "jne 0x14379fe71",
+   "test rcx, rcx",
+   "je 0x14379ff9b",
+   "test dword ptr [rcx + 0xb8], 0x100001",
+   "jne 0x14379ff9b",
+   "add rsp, 0x20"
+  ],
+  "callers": 13
+ },
+ {
+  "addr": "0x143791ce0",
+  "sites": 78,
+  "region": "runner",
+  "size": 15,
+  "n_insns": 3,
+  "inputs": [
+   "r8"
+  ],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1438f13c0"
+  ],
+  "first": [
+   "lea r9d, [r8 + 0xa]",
+   "mov r8d, 7",
+   "jmp 0x1438f13c0"
+  ],
+  "callers": 47
+ },
+ {
+  "addr": "0x1437602a0",
+  "sites": 69,
+  "region": "runner",
+  "size": 459,
+  "n_insns": 129,
+  "inputs": [
+   "r8",
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b444b0",
+   "0x143b49ac0",
+   "0x1402f7910",
+   "0x143757870",
+   "0x14387de60",
+   "0x143880aa0",
+   "0x143b44470"
+  ],
+  "first": [
+   "push rbp",
+   "push r12",
+   "push r13",
+   "push r14",
+   "push r15",
+   "sub rsp, 0x50",
+   "lea rbp, [rsp + 0x30]",
+   "mov qword ptr [rbp + 0x50], rbx",
+   "mov qword ptr [rbp + 0x58], rsi",
+   "mov qword ptr [rbp + 0x60], rdi"
+  ],
+  "callers": 55
+ },
+ {
+  "addr": "0x1437878c0",
+  "sites": 49,
+  "region": "runner",
+  "size": 117,
+  "n_insns": 28,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "array_set :: variable Index [%d] out of range [%d]",
+   "array_set :: takes 3 arguments",
+   "array_set :: argument 0 is not an array"
+  ],
+  "callees": [
+   "0x143764ac0",
+   "0x143760080"
+  ],
+  "first": [
+   "sub rsp, 0x28",
+   "cmp dword ptr [rcx + 0xc], 3",
+   "mov rax, r8",
+   "jne 0x1437878d0",
+   "mov rcx, qword ptr [rcx]",
+   "cmp dword ptr [rcx + 0xc], 2",
+   "jne 0x143787920",
+   "cmp qword ptr [rcx], 0",
+   "je 0x143787910",
+   "mov r9d, edx"
+  ],
+  "callers": 29
+ },
+ {
+  "addr": "0x1437a0100",
+  "sites": 37,
+  "region": "runner",
+  "size": 63,
+  "n_insns": 18,
+  "inputs": [
+   "r8"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1438468c0"
+  ],
+  "first": [
+   "cmp r8d, -2",
+   "je 0x1437a0125",
+   "cmp r8d, -1",
+   "je 0x1437a0114",
+   "mov ecx, r8d",
+   "jmp 0x1438468c0",
+   "test rcx, rcx",
+   "je 0x1437a013c",
+   "test dword ptr [rcx + 0xb8], 0x100003",
+   "jmp 0x1437a0134"
+  ],
+  "callers": 34
+ },
+ {
+  "addr": "0x143787a80",
+  "sites": 37,
+  "region": "runner",
+  "size": 72,
+  "n_insns": 22,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x143788e70"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rdi, rcx",
+   "mov rax, rcx",
+   "sub rax, rdx",
+   "mov rcx, rdx",
+   "sub rcx, rdi",
+   "mov rbx, rdx",
+   "cmp rdi, rdx"
+  ],
+  "callers": 21
+ },
+ {
+  "addr": "0x1437c1c90",
+  "sites": 37,
+  "region": "runner",
+  "size": 176,
+  "n_insns": 47,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "DsMutex",
+   "Data structure with index %d, does not exist"
+  ],
+  "callees": [
+   "0x143b5936c",
+   "0x1437d0980",
+   "0x1437d09c0",
+   "0x143769af0",
+   "0x143760080",
+   "0x1437d09f0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov rdi, r8",
+   "mov rsi, rdx",
+   "movsxd rbx, ecx",
+   "mov rcx, qword ptr [rip + 0x1fca1e1]",
+   "test rcx, rcx",
+   "jne 0x1437c1cdb"
+  ],
+  "callers": 14
+ },
+ {
+  "addr": "0x1437b6ca0",
+  "sites": 35,
+  "region": "runner",
+  "size": 19,
+  "n_insns": 6,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1437c72a0"
+  ],
+  "first": [
+   "cmp edx, -1",
+   "mov r8d, ecx",
+   "cmovne r8d, edx",
+   "mov edx, ecx",
+   "xor ecx, ecx",
+   "jmp 0x1437c72a0"
+  ],
+  "callers": 8
+ },
+ {
+  "addr": "0x1437c6f30",
+  "sites": 33,
+  "region": "runner",
+  "size": 26,
+  "n_insns": 5,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov rax, rsp",
+   "sub rsp, 0xa8",
+   "mov r8d, dword ptr [rip + 0x1fc4f97]",
+   "test r8d, r8d",
+   "jle 0x1437c727b"
+  ],
+  "callers": 8
+ },
+ {
+  "addr": "0x143773ff0",
+  "sites": 31,
+  "region": "runner",
+  "size": 38,
+  "n_insns": 11,
+  "inputs": [
+   "r8",
+   "r9",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov r10d, r8d",
+   "cmp edx, 0x270f",
+   "ja 0x143774013",
+   "movsxd rax, edx",
+   "lea r11, [rip + 0x200dc2b]",
+   "shl rax, 5",
+   "mov r8, r9",
+   "mov edx, r10d",
+   "jmp qword ptr [rax + r11]",
+   "xor al, al"
+  ],
+  "callers": 17
+ },
+ {
+  "addr": "0x1437c5980",
+  "sites": 30,
+  "region": "runner",
+  "size": 56,
+  "n_insns": 13,
+  "inputs": [
+   "rcx",
+   "xmm1",
+   "xmm2",
+   "xmm3"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "sub rsp, 0x68",
+   "movaps xmmword ptr [rsp + 0x50], xmm6",
+   "movaps xmm6, xmm3",
+   "movaps xmmword ptr [rsp + 0x40], xmm7",
+   "movaps xmm7, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm8",
+   "movaps xmm8, xmm1",
+   "test ecx, ecx",
+   "jns 0x1437c59ae",
+   "cmp ecx, dword ptr [rip + 0x1fc6508]"
+  ],
+  "callers": 3
+ },
+ {
+  "addr": "0x1437c5a50",
+  "sites": 23,
+  "region": "runner",
+  "size": 46,
+  "n_insns": 11,
+  "inputs": [
+   "rcx",
+   "xmm1",
+   "xmm2"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "sub rsp, 0x58",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm7",
+   "movaps xmm7, xmm1",
+   "test ecx, ecx",
+   "jns 0x1437c5a74",
+   "cmp ecx, dword ptr [rip + 0x1fc6442]",
+   "jge 0x1437c5afb",
+   "mov rax, qword ptr [rip + 0x1fc643d]"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x1437b6890",
+  "sites": 21,
+  "region": "runner",
+  "size": 184,
+  "n_insns": 34,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x1438034c0",
+   "0x143747160",
+   "0x1437efd10"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x50",
+   "mov rbx, rcx",
+   "mov ecx, dword ptr [rcx + 0xc4]",
+   "call 0x1438034c0",
+   "mov rdi, rax",
+   "test rax, rax",
+   "je 0x1437b693d",
+   "mov rcx, rbx"
+  ],
+  "callers": 21
+ },
+ {
+  "addr": "0x1437c57f0",
+  "sites": 18,
+  "region": "runner",
+  "size": 56,
+  "n_insns": 13,
+  "inputs": [
+   "rcx",
+   "xmm1",
+   "xmm2",
+   "xmm3"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "sub rsp, 0x68",
+   "movaps xmmword ptr [rsp + 0x50], xmm6",
+   "movaps xmm6, xmm3",
+   "movaps xmmword ptr [rsp + 0x40], xmm7",
+   "movaps xmm7, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm8",
+   "movaps xmm8, xmm1",
+   "test ecx, ecx",
+   "jns 0x1437c581e",
+   "cmp ecx, dword ptr [rip + 0x1fc6698]"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437c54d0",
+  "sites": 17,
+  "region": "runner",
+  "size": 30,
+  "n_insns": 9,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "push rdi",
+   "sub rsp, 0x30",
+   "mov edi, edx",
+   "test ecx, ecx",
+   "jns 0x1437c54e4",
+   "cmp ecx, dword ptr [rip + 0x1fc69ce]",
+   "jge 0x1437c5563",
+   "mov rax, qword ptr [rip + 0x1fc69cd]",
+   "movsxd rcx, ecx"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437c5730",
+  "sites": 17,
+  "region": "runner",
+  "size": 46,
+  "n_insns": 11,
+  "inputs": [
+   "rcx",
+   "xmm1",
+   "xmm2"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "sub rsp, 0x58",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm7",
+   "movaps xmm7, xmm1",
+   "test ecx, ecx",
+   "jns 0x1437c5754",
+   "cmp ecx, dword ptr [rip + 0x1fc6762]",
+   "jge 0x1437c57db",
+   "mov rax, qword ptr [rip + 0x1fc675d]"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437c58c0",
+  "sites": 16,
+  "region": "runner",
+  "size": 46,
+  "n_insns": 11,
+  "inputs": [
+   "rcx",
+   "xmm1",
+   "xmm2"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "sub rsp, 0x58",
+   "movaps xmmword ptr [rsp + 0x40], xmm6",
+   "movaps xmm6, xmm2",
+   "movaps xmmword ptr [rsp + 0x30], xmm7",
+   "movaps xmm7, xmm1",
+   "test ecx, ecx",
+   "jns 0x1437c58e4",
+   "cmp ecx, dword ptr [rip + 0x1fc65d2]",
+   "jge 0x1437c596b",
+   "mov rax, qword ptr [rip + 0x1fc65cd]"
+  ],
+  "callers": 5
+ },
+ {
+  "addr": "0x1437c51c0",
+  "sites": 15,
+  "region": "runner",
+  "size": 44,
+  "n_insns": 11,
+  "inputs": [
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "push rbx",
+   "push r15",
+   "sub rsp, 0x48",
+   "mov ebx, r9d",
+   "mov r15d, edx",
+   "test ecx, ecx",
+   "js 0x1437c54b4",
+   "cmp ecx, dword ptr [rip + 0x1fc6cd4]",
+   "jge 0x1437c54b4",
+   "mov rax, qword ptr [rip + 0x1fc6ccf]"
+  ],
+  "callers": 7
+ },
+ {
+  "addr": "0x1437a0010",
+  "sites": 13,
+  "region": "runner",
+  "size": 102,
+  "n_insns": 25,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "No error",
+   "Unable to change managed object: %s"
+  ],
+  "callees": [
+   "0x143760080",
+   "0x143844cd0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rax, qword ptr [rcx + 0x90]",
+   "movzx edi, r8b",
+   "mov esi, edx",
+   "mov rbx, rcx",
+   "test rax, rax",
+   "je 0x1437a0059"
+  ],
+  "callers": 11
+ },
+ {
+  "addr": "0x1437b8b90",
+  "sites": 12,
+  "region": "runner",
+  "size": 237,
+  "n_insns": 59,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1438fcd80",
+   "0x1437b7c20",
+   "0x143763c70",
+   "0x143919840"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x70",
+   "movaps xmmword ptr [rsp + 0x60], xmm6",
+   "mov rdi, rdx",
+   "movaps xmmword ptr [rsp + 0x50], xmm7",
+   "mov ebx, ecx",
+   "movaps xmmword ptr [rsp + 0x40], xmm8",
+   "movaps xmmword ptr [rsp + 0x30], xmm9",
+   "call 0x1438fcd80"
+  ],
+  "callers": 4
+ },
+ {
+  "addr": "0x1437c1790",
+  "sites": 11,
+  "region": "runner",
+  "size": 301,
+  "n_insns": 78,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Function\\Function_Data_Structures.cpp",
+   "ds_grid_create :: invalid ds_grid size (%d, %d)"
+  ],
+  "callees": [
+   "0x143768230",
+   "0x143767920",
+   "0x143769230",
+   "0x143760080"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "push rsi",
+   "push rdi",
+   "push r14",
+   "sub rsp, 0x20",
+   "mov ebp, r8d",
+   "mov r14d, edx",
+   "mov rbx, rcx",
+   "test edx, edx"
+  ],
+  "callers": 4
+ },
+ {
+  "addr": "0x1437b6b00",
+  "sites": 11,
+  "region": "runner",
+  "size": 227,
+  "n_insns": 47,
+  "inputs": [
+   "rdx",
+   "xmm0",
+   "xmm2",
+   "xmm3"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x143747160",
+   "0x1438034c0",
+   "0x143793a20",
+   "0x1437f4ac0",
+   "0x143760080"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x80",
+   "movaps xmmword ptr [rsp + 0x70], xmm6",
+   "xorps xmm0, xmm0",
+   "comiss xmm0, xmm2",
+   "mov ebx, edx",
+   "movaps xmmword ptr [rsp + 0x60], xmm7",
+   "movaps xmm6, xmm2",
+   "movaps xmm7, xmm3"
+  ],
+  "callers": 3
+ },
+ {
+  "addr": "0x1437d09b0",
+  "sites": 11,
+  "region": "runner",
+  "size": 7,
+  "n_insns": 1,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [
+   "jmp qword ptr [rip + 0x9cb899]"
+  ],
+  "callers": 11
+ },
+ {
+  "addr": "0x143774690",
+  "sites": 10,
+  "region": "runner",
+  "size": 509,
+  "n_insns": 140,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [
+   "(null)",
+   "Unable to find any instance for object index '%d' name '%s'"
+  ],
+  "callees": [
+   "0x143760080"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "mov qword ptr [rsp + 0x18], rdi",
+   "mov qword ptr [rsp + 0x20], r14",
+   "push r15",
+   "sub rsp, 0x20",
+   "xor edi, edi",
+   "movsxd r9, ecx",
+   "mov r15d, edi",
+   "cmp r9d, 0x186a0"
+  ],
+  "callers": 4
+ },
+ {
+  "addr": "0x143787f30",
+  "sites": 10,
+  "region": "runner",
+  "size": 78,
+  "n_insns": 20,
+  "inputs": [
+   "xmm0",
+   "xmm1"
+  ],
+  "result": "xmm0",
+  "strings": [],
+  "callees": [
+   "0x143898bb0"
+  ],
+  "first": [
+   "sub rsp, 0x48",
+   "comisd xmm1, xmm0",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm1",
+   "movaps xmmword ptr [rsp + 0x20], xmm7",
+   "jbe 0x143787f50",
+   "movaps xmm7, xmm0",
+   "subsd xmm6, xmm0",
+   "jmp 0x143787f5a",
+   "subsd xmm0, xmm6"
+  ],
+  "callers": 6
+ },
+ {
+  "addr": "0x1437c56d0",
+  "sites": 9,
+  "region": "runner",
+  "size": 90,
+  "n_insns": 24,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Must finish writing vertex before end.",
+   "Illegal vertex buffer specified."
+  ],
+  "callees": [
+   "0x143760080"
+  ],
+  "first": [
+   "test ecx, ecx",
+   "js 0x1437c571e",
+   "cmp ecx, dword ptr [rip + 0x1fc67d6]",
+   "jge 0x1437c571e",
+   "mov rax, qword ptr [rip + 0x1fc67d5]",
+   "movsxd rcx, ecx",
+   "mov rdx, qword ptr [rax + rcx*8]",
+   "test rdx, rdx",
+   "je 0x1437c571e",
+   "cmp byte ptr [rdx + 0x28], 0"
+  ],
+  "callers": 6
+ },
+ {
+  "addr": "0x1437c5570",
+  "sites": 8,
+  "region": "runner",
+  "size": 128,
+  "n_insns": 39,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Illegal vertex format specified",
+   "Illegal vertex buffer specified"
+  ],
+  "callees": [
+   "0x1438f0330",
+   "0x143760080"
+  ],
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "test ecx, ecx",
+   "js 0x1437c55df",
+   "cmp ecx, dword ptr [rip + 0x1fc6930]",
+   "jge 0x1437c55df",
+   "mov rax, qword ptr [rip + 0x1fc692f]",
+   "movsxd rcx, ecx",
+   "mov rbx, qword ptr [rax + rcx*8]",
+   "test rbx, rbx"
+  ],
+  "callers": 6
+ },
+ {
+  "addr": "0x1437b6970",
+  "sites": 8,
+  "region": "runner",
+  "size": 5,
+  "n_insns": 1,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1439081f0"
+  ],
+  "first": [
+   "jmp 0x1439081f0"
+  ],
+  "callers": 8
+ },
+ {
+  "addr": "0x1437a0140",
+  "sites": 7,
+  "region": "runner",
+  "size": 11,
+  "n_insns": 2,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x143847a30"
+  ],
+  "first": [
+   "mov ecx, dword ptr [rip + 0x2202b46]",
+   "jmp 0x143847a30"
+  ],
+  "callers": 7
+ },
+ {
+  "addr": "0x143791cd0",
+  "sites": 6,
+  "region": "runner",
+  "size": 11,
+  "n_insns": 3,
+  "inputs": [
+   "r8",
+   "r9"
+  ],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1438f0910"
+  ],
+  "first": [
+   "mov edx, r8d",
+   "mov ecx, r9d",
+   "jmp 0x1438f0910"
+  ],
+  "callers": 6
+ },
+ {
+  "addr": "0x1437c55f0",
+  "sites": 6,
+  "region": "runner",
+  "size": 42,
+  "n_insns": 11,
+  "inputs": [
+   "rcx",
+   "rdx",
+   "xmm2"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "push rdi",
+   "sub rsp, 0x40",
+   "movaps xmmword ptr [rsp + 0x30], xmm6",
+   "movaps xmm6, xmm2",
+   "mov edi, edx",
+   "test ecx, ecx",
+   "jns 0x1437c5610",
+   "cmp ecx, dword ptr [rip + 0x1fc68a6]",
+   "jge 0x1437c56bb",
+   "mov rax, qword ptr [rip + 0x1fc68a1]"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437b8910",
+  "sites": 5,
+  "region": "runner",
+  "size": 55,
+  "n_insns": 16,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov rdx, qword ptr [rip + 0x1fd3509]",
+   "test rdx, rdx",
+   "je 0x1437b8941",
+   "mov r8d, dword ptr [rip + 0x1fd34e5]",
+   "xor eax, eax",
+   "test r8d, r8d",
+   "jle 0x1437b8941",
+   "mov rcx, qword ptr [rip + 0x1fd34df]",
+   "cmp qword ptr [rcx], rdx",
+   "je 0x1437b8946"
+  ],
+  "callers": 4
+ },
+ {
+  "addr": "0x1437b6c00",
+  "sites": 4,
+  "region": "runner",
+  "size": 158,
+  "n_insns": 43,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "Trying to get texture from non-existing sprite.",
+   "sprite_get_texture: not supported for vector sprites",
+   "sprite_get_texture: not supported for skeleton based sprites"
+  ],
+  "callees": [
+   "0x1438034c0",
+   "0x143760080",
+   "0x1437f9240"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov esi, r8d",
+   "mov ecx, edx",
+   "call 0x1438034c0",
+   "mov rdi, rax",
+   "test rax, rax"
+  ],
+  "callers": 4
+ },
+ {
+  "addr": "0x1439a4620",
+  "sites": 4,
+  "region": "runner",
+  "size": 97,
+  "n_insns": 19,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a7ed0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "mov qword ptr [rsp + 0x28], rax",
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rsp + 0x20], rax",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax], 0",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax + 8], 0"
+  ],
+  "callers": 4
+ },
+ {
+  "addr": "0x143b45ea4",
+  "sites": 4,
+  "region": "crt",
+  "size": 67,
+  "n_insns": 18,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b48240"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rdi, rcx",
+   "lock inc dword ptr [rip + 0x1aebd98]",
+   "jne 0x143b45ed9",
+   "lea rbx, [rip + 0x1e9a51f]",
+   "mov rcx, rbx",
+   "call 0x143b48240",
+   "lea rax, [rip + 0x1e9a650]"
+  ],
+  "callers": 4
+ },
+ {
+  "addr": "0x143b88e50",
+  "sites": 4,
+  "region": "crt",
+  "size": 61,
+  "n_insns": 15,
+  "inputs": [
+   "rcx"
+  ],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov dword ptr [rsp + 8], ecx",
+   "ldmxcsr dword ptr [rsp + 8]",
+   "ret ",
+   "stmxcsr dword ptr [rsp + 8]",
+   "mov ecx, 0xffffffc0",
+   "and dword ptr [rsp + 8], ecx",
+   "ldmxcsr dword ptr [rsp + 8]",
+   "ret ",
+   "ucomisd xmm0, qword ptr [rip + 0x7c57ba]",
+   "jae 0x143b88e8c"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143756ee0",
+  "sites": 3,
+  "region": "runner",
+  "size": 73,
+  "n_insns": 26,
+  "inputs": [
+   "rcx",
+   "rdx",
+   "xmm0"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143757870"
+  ],
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "xorps xmm0, xmm0",
+   "movups xmmword ptr [rcx], xmm0",
+   "mov ecx, dword ptr [rdx + 0xc]",
+   "mov dword ptr [rbx + 0xc], ecx",
+   "and ecx, 0x1f",
+   "mov eax, dword ptr [rdx + 8]",
+   "mov dword ptr [rbx + 8], eax"
+  ],
+  "callers": 3
+ },
+ {
+  "addr": "0x143b49c50",
+  "sites": 3,
+  "region": "crt",
+  "size": 160,
+  "n_insns": 42,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov qword ptr [rsp + 0x18], rbx",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "push rdi",
+   "sub rsp, 0x50",
+   "mov rbx, rdx",
+   "mov rsi, rcx",
+   "mov edi, 0x19930520",
+   "test rdx, rdx",
+   "je 0x143b49c8c",
+   "test byte ptr [rdx], 0x10"
+  ],
+  "callers": 3
+ },
+ {
+  "addr": "0x143791cc0",
+  "sites": 3,
+  "region": "runner",
+  "size": 5,
+  "n_insns": 1,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1438f13c0"
+  ],
+  "first": [
+   "jmp 0x1438f13c0"
+  ],
+  "callers": 3
+ },
+ {
+  "addr": "0x143768050",
+  "sites": 3,
+  "region": "runner",
+  "size": 476,
+  "n_insns": 137,
+  "inputs": [
+   "r8",
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Platform\\MemoryManager.cpp"
+  ],
+  "callees": [
+   "0x143767990",
+   "0x1437d09b0",
+   "0x143769010",
+   "0x143767e40",
+   "0x143b49ac0",
+   "0x143b49410",
+   "0x1437d0a00"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "mov qword ptr [rsp + 0x20], rsi",
+   "push rdi",
+   "push r12",
+   "push r13",
+   "push r14",
+   "push r15",
+   "sub rsp, 0x30",
+   "mov r15d, r9d"
+  ],
+  "callers": 3
+ },
+ {
+  "addr": "0x14379fdb0",
+  "sites": 2,
+  "region": "runner",
+  "size": 117,
+  "n_insns": 27,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1437664b0",
+   "0x1438464d0",
+   "0x14374ba30",
+   "0x143b44470"
+  ],
+  "first": [
+   "sub rsp, 0x58",
+   "mov rax, qword ptr [rip + 0x1e91e2d]",
+   "xor rax, rsp",
+   "mov qword ptr [rsp + 0x48], rax",
+   "mov rax, rdx",
+   "cmp ecx, 1",
+   "jl 0x14379fddb",
+   "mov rcx, qword ptr [rax]",
+   "xor edx, edx",
+   "call 0x1437664b0"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143973910",
+  "sites": 2,
+  "region": "runner",
+  "size": 49,
+  "n_insns": 13,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "xor r8d, r8d",
+   "lea rax, [rip + 0x98793e]",
+   "mov qword ptr [rcx], rax",
+   "lea eax, [rdx + 1]",
+   "mov qword ptr [rcx + 0x10], r8",
+   "mov qword ptr [rcx + 0x18], r8",
+   "mov qword ptr [rcx + 0x20], r8",
+   "mov dword ptr [rcx + 0x28], r8d",
+   "mov dword ptr [rcx + 0x2c], edx",
+   "mov dword ptr [rip + 0x2063557], eax"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x1438b0da0",
+  "sites": 2,
+  "region": "runner",
+  "size": 220,
+  "n_insns": 62,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143767920",
+   "0x143b49410",
+   "0x143b62d98",
+   "0x143788810"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rbp",
+   "push rdi",
+   "sub rsp, 0x20",
+   "xor eax, eax",
+   "mov rdi, rdx",
+   "mov qword ptr [rcx], rax",
+   "mov rbx, rcx",
+   "mov qword ptr [rcx + 0x10], rax",
+   "mov qword ptr [rcx + 0x18], rax"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x1439a4880",
+  "sites": 2,
+  "region": "runner",
+  "size": 97,
+  "n_insns": 19,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a7ed0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "mov qword ptr [rsp + 0x28], rax",
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rsp + 0x20], rax",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax], 0",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax + 8], 0"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143b46a38",
+  "sites": 2,
+  "region": "crt",
+  "size": 132,
+  "n_insns": 36,
+  "inputs": [
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b47188"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov r10, rdx",
+   "mov rbx, rcx",
+   "xor ecx, ecx",
+   "mov dword ptr [rsp + 0x48], ecx",
+   "test r9d, r9d",
+   "je 0x143b46a80",
+   "lea rax, [rip + 0x7ea9ce]"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143b5a818",
+  "sites": 2,
+  "region": "crt",
+  "size": 17,
+  "n_insns": 5,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov eax, ecx",
+   "lea rcx, [rip + 0x1ad744f]",
+   "imul rax, rax, 0x58",
+   "add rax, rcx",
+   "ret "
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143b46abc",
+  "sites": 2,
+  "region": "crt",
+  "size": 144,
+  "n_insns": 40,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143767920",
+   "0x143b46150"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "lea rax, [rip + 0x7ea978]",
+   "mov qword ptr [rcx], rax",
+   "mov ecx, 0x10",
+   "call 0x143767920",
+   "mov rdi, rax",
+   "test rax, rax"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143b46e68",
+  "sites": 2,
+  "region": "crt",
+  "size": 215,
+  "n_insns": 55,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b5a888"
+  ],
+  "first": [
+   "mov r11, rsp",
+   "mov qword ptr [r11 + 0x18], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov byte ptr [rcx + 0x71], 0",
+   "lea r10, [rcx + 8]",
+   "mov qword ptr [rcx + 0x18], r10",
+   "lea r9, [rcx + 0x28]",
+   "mov qword ptr [rcx + 0x38], r9",
+   "mov rbx, rcx"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143b88e40",
+  "sites": 2,
+  "region": "crt",
+  "size": 16,
+  "n_insns": 5,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "sub rsp, 8",
+   "stmxcsr dword ptr [rsp]",
+   "mov eax, dword ptr [rsp]",
+   "add rsp, 8",
+   "ret "
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143b72a10",
+  "sites": 2,
+  "region": "crt",
+  "size": 99,
+  "n_insns": 26,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov rax, qword ptr [rip + 0x1abf1d1]",
+   "mov rdx, qword ptr [rip + 0x1e6e412]",
+   "mov ecx, eax",
+   "xor rdx, rax",
+   "and ecx, 0x3f",
+   "ror rdx, cl",
+   "test rdx, rdx",
+   "setne al",
+   "ret ",
+   "mov qword ptr [rip + 0x1e6e3f9], rcx"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x143b81f04",
+  "sites": 2,
+  "region": "crt",
+  "size": 776,
+  "n_insns": 227,
+  "inputs": [
+   "r9",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b795c0",
+   "0x143b79504"
+  ],
+  "first": [
+   "mov rax, rsp",
+   "mov qword ptr [rax + 0x10], rbx",
+   "mov qword ptr [rax + 0x18], rsi",
+   "mov qword ptr [rax + 0x20], rdi",
+   "mov qword ptr [rax + 8], rcx",
+   "push rbp",
+   "mov rbp, rsp",
+   "sub rsp, 0x20",
+   "mov rbx, rdx",
+   "mov esi, r9d"
+  ],
+  "callers": 2
+ },
+ {
+  "addr": "0x14379fe30",
+  "sites": 1,
+  "region": "runner",
+  "size": 5,
+  "n_insns": 1,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x143847af0"
+  ],
+  "first": [
+   "jmp 0x143847af0"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437cdd50",
+  "sites": 1,
+  "region": "runner",
+  "size": 161,
+  "n_insns": 43,
+  "inputs": [
+   "rcx"
+  ],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1438b2700",
+   "0x143767e40",
+   "0x1438b12c0",
+   "0x143767970",
+   "0x143767920",
+   "0x1438b0e80"
+  ],
+  "first": [
+   "test rcx, rcx",
+   "je 0x1437cddf0",
+   "mov qword ptr [rsp + 0x10], rbx",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "cmp byte ptr [rcx], 0",
+   "je 0x1437cdde1",
+   "xor edi, edi"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x12bb4044d",
+  "sites": 1,
+  "region": "game",
+  "size": 0,
+  "n_insns": 0,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [],
+  "callers": 1
+ },
+ {
+  "addr": "0x12bb75259",
+  "sites": 1,
+  "region": "game",
+  "size": 0,
+  "n_insns": 0,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [],
+  "callers": 1
+ },
+ {
+  "addr": "0x12c283eb5",
+  "sites": 1,
+  "region": "game",
+  "size": 0,
+  "n_insns": 0,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [],
+  "callers": 1
+ },
+ {
+  "addr": "0x12c291ebd",
+  "sites": 1,
+  "region": "game",
+  "size": 0,
+  "n_insns": 0,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [],
+  "callers": 1
+ },
+ {
+  "addr": "0x12c2d01c5",
+  "sites": 1,
+  "region": "game",
+  "size": 0,
+  "n_insns": 0,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [],
+  "callers": 1
+ },
+ {
+  "addr": "0x12c2de1cd",
+  "sites": 1,
+  "region": "game",
+  "size": 0,
+  "n_insns": 0,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [],
+  "callers": 1
+ },
+ {
+  "addr": "0x12c2ebed5",
+  "sites": 1,
+  "region": "game",
+  "size": 0,
+  "n_insns": 0,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [],
+  "first": [],
+  "callers": 1
+ },
+ {
+  "addr": "0x1439738d0",
+  "sites": 1,
+  "region": "runner",
+  "size": 59,
+  "n_insns": 14,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "xor r8d, r8d",
+   "lea eax, [rdx + 1]",
+   "mov qword ptr [rcx + 0x10], r8",
+   "mov qword ptr [rcx + 0x18], r8",
+   "mov qword ptr [rcx + 0x20], r8",
+   "mov dword ptr [rcx + 0x2c], edx",
+   "mov dword ptr [rip + 0x20635a5], eax",
+   "lea rax, [rip + 0x98799e]",
+   "mov qword ptr [rcx], rax",
+   "mov rax, rcx"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143876e10",
+  "sites": 1,
+  "region": "runner",
+  "size": 78,
+  "n_insns": 24,
+  "inputs": [
+   "rcx",
+   "xmm1"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143881210"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 0x10], rbx",
+   "push rdi",
+   "sub rsp, 0x20",
+   "xor edi, edi",
+   "xorps xmm1, xmm1",
+   "mov eax, edi",
+   "mov rbx, rcx",
+   "xchg qword ptr [rcx], rax",
+   "mov rax, qword ptr [rcx + 0x18]",
+   "nop "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143880400",
+  "sites": 1,
+  "region": "runner",
+  "size": 630,
+  "n_insns": 194,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [
+   "TARGET_HOST",
+   "x86/I386",
+   "R3000",
+   "R4000",
+   "R10000",
+   "WCEMIPSV2"
+  ],
+  "callees": [],
+  "first": [
+   "cmp ecx, 0x14c",
+   "jg 0x143880423",
+   "je 0x14388041b",
+   "cmp ecx, 1",
+   "jne 0x143880577",
+   "lea rax, [rip + 0xa271be]",
+   "ret ",
+   "lea rax, [rip + 0xa271c6]",
+   "ret ",
+   "cmp ecx, 0x266"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437d0930",
+  "sites": 1,
+  "region": "runner",
+  "size": 45,
+  "n_insns": 13,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b5936c"
+  ],
+  "first": [
+   "push rbx",
+   "sub rsp, 0x20",
+   "mov rbx, rcx",
+   "mov ecx, 0x28",
+   "call 0x143b5936c",
+   "mov edx, 0x80000400",
+   "mov qword ptr [rbx], rax",
+   "mov rcx, rax",
+   "call qword ptr [rip + 0x9cb924]",
+   "mov rax, rbx"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1438e0370",
+  "sites": 1,
+  "region": "runner",
+  "size": 609,
+  "n_insns": 165,
+  "inputs": [
+   "r8",
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "unordered_map/set too long"
+  ],
+  "callees": [
+   "0x143767920",
+   "0x1438e1620",
+   "0x143b45090"
+  ],
+  "first": [
+   "cmp rdx, r8",
+   "je 0x1438e05c3",
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "push rdi",
+   "push r12",
+   "push r13",
+   "push r14",
+   "push r15"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1439a4440",
+  "sites": 1,
+  "region": "runner",
+  "size": 134,
+  "n_insns": 28,
+  "inputs": [
+   "rcx",
+   "xmm0"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a38a0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x78",
+   "xorps xmm0, xmm0",
+   "movss dword ptr [rsp + 0x34], xmm0",
+   "lea rax, [rsp + 0x38]",
+   "mov qword ptr [rsp + 0x48], rax",
+   "lea rax, [rsp + 0x34]",
+   "mov qword ptr [rsp + 0x50], rax",
+   "lea rax, [rsp + 0x20]",
+   "mov qword ptr [rsp + 0x40], rax"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1439a4540",
+  "sites": 1,
+  "region": "runner",
+  "size": 97,
+  "n_insns": 19,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a7ed0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "mov qword ptr [rsp + 0x28], rax",
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rsp + 0x20], rax",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax], 0",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax + 8], 0"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1439a41b0",
+  "sites": 1,
+  "region": "runner",
+  "size": 72,
+  "n_insns": 17,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a43b0",
+   "0x1439a3d70"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "mov rcx, rax",
+   "call 0x1439a43b0",
+   "nop ",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "add rax, 0x40",
+   "mov qword ptr [rsp + 0x20], rax",
+   "mov rax, qword ptr [rsp + 0x20]"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1439a44d0",
+  "sites": 1,
+  "region": "runner",
+  "size": 97,
+  "n_insns": 19,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a7ed0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "mov qword ptr [rsp + 0x28], rax",
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rsp + 0x20], rax",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax], 0",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax + 8], 0"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1439a45b0",
+  "sites": 1,
+  "region": "runner",
+  "size": 97,
+  "n_insns": 19,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a7ed0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "mov qword ptr [rsp + 0x28], rax",
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rsp + 0x20], rax",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax], 0",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax + 8], 0"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1439a4810",
+  "sites": 1,
+  "region": "runner",
+  "size": 97,
+  "n_insns": 19,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1439a7ed0"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov rax, qword ptr [rsp + 0x40]",
+   "mov qword ptr [rsp + 0x28], rax",
+   "mov rax, qword ptr [rsp + 0x28]",
+   "mov qword ptr [rsp + 0x20], rax",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax], 0",
+   "mov rax, qword ptr [rsp + 0x20]",
+   "mov qword ptr [rax + 8], 0"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143b2e930",
+  "sites": 1,
+  "region": "crt",
+  "size": 611,
+  "n_insns": 152,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143880b80"
+  ],
+  "first": [
+   "mov r11, rsp",
+   "mov qword ptr [r11 + 8], rcx",
+   "push rbx",
+   "push rbp",
+   "push rsi",
+   "push rdi",
+   "push r14",
+   "push r15",
+   "sub rsp, 0x48",
+   "mov rdi, rcx"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143b47de8",
+  "sites": 1,
+  "region": "crt",
+  "size": 107,
+  "n_insns": 25,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov r9, qword ptr [rip + 0x1e98bb1]",
+   "lea r8, [rip + 0x1e9894a]",
+   "mov qword ptr [rip + 0x1e98bab], r8",
+   "mov r10, rcx",
+   "test r9, r9",
+   "je 0x143b47e18",
+   "mov rax, qword ptr [r9]",
+   "movsxd rdx, dword ptr [rax + 4]",
+   "mov qword ptr [rdx + r9 + 0x50], r8",
+   "mov r8, qword ptr [rip + 0x1e98b90]"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143765f50",
+  "sites": 1,
+  "region": "runner",
+  "size": 437,
+  "n_insns": 124,
+  "inputs": [
+   "rcx",
+   "rdx"
+  ],
+  "result": "rax",
+  "strings": [
+   "D:\\a\\GameMaker\\GameMaker\\GameMaker\\Runner\\GMS2-Runner-Main\\VC_Runner\\Files\\Code\\Code_Main.cpp"
+  ],
+  "callees": [
+   "0x143763c70",
+   "0x143767990",
+   "0x143b49410",
+   "0x143767e40",
+   "0x1402f7910",
+   "0x14375ff90"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rbp",
+   "mov qword ptr [rsp + 0x18], rsi",
+   "mov qword ptr [rsp + 0x20], rdi",
+   "push r12",
+   "push r14",
+   "push r15",
+   "sub rsp, 0x30",
+   "mov r15, rcx",
+   "mov eax, dword ptr [rdx + 0xc]"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x14376158b",
+  "sites": 1,
+  "region": "runner",
+  "size": 8,
+  "n_insns": 4,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "xor eax, eax",
+   "add rsp, 0x20",
+   "pop rsi",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437879e4",
+  "sites": 1,
+  "region": "runner",
+  "size": 14,
+  "n_insns": 5,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov rax, rbx",
+   "mov rbx, qword ptr [rsp + 0x38]",
+   "add rsp, 0x20",
+   "pop rdi",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437921c1",
+  "sites": 1,
+  "region": "runner",
+  "size": 22,
+  "n_insns": 8,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x143789a30"
+  ],
+  "first": [
+   "lea r8, [rsp + 0x50]",
+   "mov rdx, rax",
+   "call 0x143789a30",
+   "add rsp, 0x20",
+   "pop r14",
+   "pop rbp",
+   "pop rbx",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1437a1b9e",
+  "sites": 1,
+  "region": "runner",
+  "size": 62,
+  "n_insns": 23,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x1438acbf0"
+  ],
+  "first": [
+   "cmp ecx, 1",
+   "jne 0x1437a1bca",
+   "xor ebx, ebx",
+   "mov ecx, ebx",
+   "call 0x1438acbf0",
+   "cmp al, 1",
+   "je 0x1437a1bc2",
+   "inc ebx",
+   "cmp ebx, 0xff",
+   "jle 0x1437a1ba5"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1438bbb81",
+  "sites": 1,
+  "region": "runner",
+  "size": 22,
+  "n_insns": 8,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1438b7ce0"
+  ],
+  "first": [
+   "lea r8, [rsp + 0x50]",
+   "mov rdx, rax",
+   "call 0x1438b7ce0",
+   "add rsp, 0x20",
+   "pop r14",
+   "pop rbp",
+   "pop rbx",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x1438e1421",
+  "sites": 1,
+  "region": "runner",
+  "size": 22,
+  "n_insns": 8,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1438e02e0"
+  ],
+  "first": [
+   "lea r8, [rsp + 0x50]",
+   "mov rdx, rax",
+   "call 0x1438e02e0",
+   "add rsp, 0x20",
+   "pop r14",
+   "pop rbp",
+   "pop rbx",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143947991",
+  "sites": 1,
+  "region": "runner",
+  "size": 22,
+  "n_insns": 8,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x143946be0"
+  ],
+  "first": [
+   "lea r8, [rsp + 0x50]",
+   "mov rdx, rax",
+   "call 0x143946be0",
+   "add rsp, 0x20",
+   "pop r14",
+   "pop rbp",
+   "pop rbx",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143977dc1",
+  "sites": 1,
+  "region": "runner",
+  "size": 22,
+  "n_insns": 8,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x1439772a0"
+  ],
+  "first": [
+   "lea r8, [rsp + 0x50]",
+   "mov rdx, rax",
+   "call 0x1439772a0",
+   "add rsp, 0x20",
+   "pop r14",
+   "pop rbp",
+   "pop rbx",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143a601c1",
+  "sites": 1,
+  "region": "runner",
+  "size": 22,
+  "n_insns": 8,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x143a5cc30"
+  ],
+  "first": [
+   "lea r8, [rsp + 0x50]",
+   "mov rdx, rax",
+   "call 0x143a5cc30",
+   "add rsp, 0x20",
+   "pop r14",
+   "pop rbp",
+   "pop rbx",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143ae9781",
+  "sites": 1,
+  "region": "runner",
+  "size": 22,
+  "n_insns": 8,
+  "inputs": [],
+  "result": null,
+  "strings": [],
+  "callees": [
+   "0x143ae89a0"
+  ],
+  "first": [
+   "lea r8, [rsp + 0x50]",
+   "mov rdx, rax",
+   "call 0x143ae89a0",
+   "add rsp, 0x20",
+   "pop r14",
+   "pop rbp",
+   "pop rbx",
+   "ret "
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143b446e0",
+  "sites": 1,
+  "region": "crt",
+  "size": 210,
+  "n_insns": 38,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b448d4",
+   "0x143b446ac"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rcx",
+   "sub rsp, 0x38",
+   "mov ecx, 0x17",
+   "call qword ptr [rip + 0x657e34]",
+   "test eax, eax",
+   "je 0x143b446ff",
+   "mov ecx, 2",
+   "int 0x29",
+   "lea rcx, [rip + 0x1e9b46a]",
+   "call 0x143b448d4"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143b78e2c",
+  "sites": 1,
+  "region": "crt",
+  "size": 200,
+  "n_insns": 57,
+  "inputs": [],
+  "result": "rax",
+  "strings": [],
+  "callees": [
+   "0x143b7a654",
+   "0x143b7a65c",
+   "0x143b7a0dc",
+   "0x143b772e0",
+   "0x143b78a64"
+  ],
+  "first": [
+   "mov qword ptr [rsp + 8], rbx",
+   "mov qword ptr [rsp + 0x10], rsi",
+   "push rdi",
+   "sub rsp, 0x20",
+   "call qword ptr [rip + 0x62344f]",
+   "mov ecx, dword ptr [rip + 0x1ab9009]",
+   "xor esi, esi",
+   "mov ebx, eax",
+   "cmp ecx, -1",
+   "je 0x143b78e6d"
+  ],
+  "callers": 1
+ },
+ {
+  "addr": "0x143b72a38",
+  "sites": 1,
+  "region": "crt",
+  "size": 59,
+  "n_insns": 15,
+  "inputs": [
+   "rcx"
+  ],
+  "result": "rax",
+  "strings": [],
+  "callees": [],
+  "first": [
+   "mov rax, qword ptr [rip + 0x1abf1a9]",
+   "mov r8, rcx",
+   "mov rdx, qword ptr [rip + 0x1e6e3e7]",
+   "mov ecx, eax",
+   "and ecx, 0x3f",
+   "xor rdx, rax",
+   "ror rdx, cl",
+   "test rdx, rdx",
+   "jne 0x143b72a5c",
+   "xor eax, eax"
+  ],
+  "callers": 1
+ }
+]
